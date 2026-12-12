@@ -12,5 +12,19 @@
     "title": "Vie marine",
     "description": "Animaux et algues de la mer : reconnaître et classer.",
     "language": "fr"
+  },
+  {
+    "id": "conjugaison-ce1-ce2",
+    "file": "conjugaison-ce1-ce2.fr.json",
+    "title": "Conjugaison",
+    "description": "Présent, futur, imparfait et passé composé (CE1-CE2).",
+    "language": "fr"
+  },
+  {
+    "id": "grammaire-ce1-ce2",
+    "file": "grammaire-ce1-ce2.fr.json",
+    "title": "Grammaire",
+    "description": "Homophones, accords, nature des mots et pluriel des noms (CE1-CE2).",
+    "language": "fr"
   }
 ]

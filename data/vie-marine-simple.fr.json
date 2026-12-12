@@ -566,6 +566,223 @@
    }
   },
   {
+   "id": "Q271004",
+   "name": "poisson-papillon",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Bep_chaetodon_auriga_pemba.jpg/500px-Bep_chaetodon_auriga_pemba.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bep_chaetodon_auriga_pemba.jpg",
+    "credit": "Bernard E. Picton BernardP — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Bep chaetodon auriga pemba.jpg"
+   },
+   "group": "Poissons",
+   "fact": "Beaucoup de poissons-papillons ont une fausse tache en forme d'œil près de la queue, pour tromper leurs ennemis.",
+   "wikidata": {
+    "P225": [
+     "Chaetodontidae"
+    ],
+    "P18": [
+     "Bep chaetodon auriga pemba.jpg",
+     "Chaetodon lunula in Kona 2008.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q664165",
+   "name": "poisson-vache",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Lactoria_cornuta_SeaDonuts1.jpg/500px-Lactoria_cornuta_SeaDonuts1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lactoria_cornuta_SeaDonuts1.jpg",
+    "credit": "Totti — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Lactoria cornuta SeaDonuts1.jpg"
+   },
+   "group": "Poissons",
+   "fact": "Il porte deux petites cornes sur la tête, comme une vache : c'est ce qui lui a donné son nom.",
+   "wikidata": {
+    "P225": [
+     "Lactoria cornuta"
+    ],
+    "P18": [
+     "Pez cofre cornudo (Lactoria cornuta), Mauricio, 2025-09-23, DD 117.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q587799",
+   "name": "poisson-coffre",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Kofferfisch_%28Ostracion_cubicus%29_02.jpg/500px-Kofferfisch_%28Ostracion_cubicus%29_02.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kofferfisch_(Ostracion_cubicus)_02.jpg",
+    "credit": "Norbert Potensky — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Kofferfisch (Ostracion cubicus) 02.jpg"
+   },
+   "group": "Poissons",
+   "fact": "Son corps est enfermé dans une carapace rigide en forme de boîte : seules ses nageoires bougent quand il nage.",
+   "wikidata": {
+    "P225": [
+     "Ostracion cubicus"
+    ],
+    "P18": [
+     "Kofferfisch (Ostracion cubicus) 02.jpg",
+     "Ostracion cubicus.JPG"
+    ]
+   }
+  },
+  {
+   "id": "Q320913",
+   "name": "poisson-ange",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Pez_%C3%A1ngel_emperador_%28Pomacanthus_imperator%29%2C_mar_Rojo%2C_Egipto%2C_2023-04-17%2C_DD_104.jpg/500px-Pez_%C3%A1ngel_emperador_%28Pomacanthus_imperator%29%2C_mar_Rojo%2C_Egipto%2C_2023-04-17%2C_DD_104.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pez_%C3%A1ngel_emperador_(Pomacanthus_imperator),_mar_Rojo,_Egipto,_2023-04-17,_DD_104.jpg",
+    "credit": "Diego Delso — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Pez ángel emperador (Pomacanthus imperator), mar Rojo, Egipto, 2023-04-17, DD 104.jpg"
+   },
+   "group": "Poissons",
+   "fact": "Le jeune poisson-ange a des couleurs très différentes de l'adulte : on croirait deux poissons différents.",
+   "wikidata": {
+    "P225": [
+     "Pomacanthidae"
+    ],
+    "P18": [
+     "Pomacanthus paru3.jpg",
+     "Pygoplites diacanthus by Jacek Madejski.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q824672",
+   "name": "poisson-lion",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Pterois_volitans_Manado-e_edit.jpg/500px-Pterois_volitans_Manado-e_edit.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pterois_volitans_Manado-e_edit.jpg",
+    "credit": "Photo by Jens Petersen , Edited by User:Olegiwit (cloned in part of fins) and Fir0002 (removed spots and noise) — CC BY 2.5, via Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "file": "Pterois volitans Manado-e edit.jpg"
+   },
+   "group": "Poissons",
+   "fact": "Ses longues nageoires en éventail cachent des épines venimeuses : mieux vaut ne pas le toucher.",
+   "wikidata": {
+    "P225": [
+     "Pterois volitans"
+    ],
+    "P18": [
+     "Pterois volitans Manado-e edit.jpg",
+     "Red Lionfish Pterois volitans Left Side 2460px.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q2330446",
+   "name": "poisson-pierre",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Synanceia_verrucosa_Prague_2011_2.jpg/500px-Synanceia_verrucosa_Prague_2011_2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Synanceia_verrucosa_Prague_2011_2.jpg",
+    "credit": "Karelj — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Synanceia verrucosa Prague 2011 2.jpg"
+   },
+   "group": "Poissons",
+   "fact": "Immobile sur le fond, il ressemble à un caillou ; c'est l'un des poissons les plus venimeux du monde.",
+   "wikidata": {
+    "P225": [
+     "Synanceia verrucosa"
+    ],
+    "P18": [
+     "Synanceia verrucosa Prague 2011 2.jpg",
+     "Synanceia verrucosa.jpg",
+     "Synanceia verrucosa2.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q1331593",
+   "name": "baliste Picasso",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Picasso.triggerfish.arp.jpg/500px-Picasso.triggerfish.arp.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Picasso.triggerfish.arp.jpg",
+    "credit": "Arpingstone — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Picasso.triggerfish.arp.jpg"
+   },
+   "group": "Poissons",
+   "fact": "Il doit son nom à ses motifs colorés, qui font penser à un tableau du peintre Picasso.",
+   "wikidata": {
+    "P225": [
+     "Rhinecanthus aculeatus"
+    ],
+    "P18": [
+     "Picasso.triggerfish.arp.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q179377",
+   "name": "napoléon",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Cheilinus_undulatus_-_R_Vasconcellos_-_582969181.jpeg/500px-Cheilinus_undulatus_-_R_Vasconcellos_-_582969181.jpeg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cheilinus_undulatus_-_R_Vasconcellos_-_582969181.jpeg",
+    "credit": "R Vasconcellos — CC BY 4.0, via Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "file": "Cheilinus undulatus - R Vasconcellos - 582969181.jpeg"
+   },
+   "group": "Poissons",
+   "fact": "Il peut dépasser 2 mètres ; la bosse sur son front rappelle le chapeau de Napoléon.",
+   "wikidata": {
+    "P225": [
+     "Cheilinus undulatus"
+    ],
+    "P18": [
+     "Cheilinus undulatus - R Vasconcellos - 582969181.jpeg"
+    ]
+   }
+  },
+  {
+   "id": "Q501644",
+   "name": "dragon de mer feuillu",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Leafy_Seadragon_Phycodurus_eques_2500px_PLW_edit.jpg/500px-Leafy_Seadragon_Phycodurus_eques_2500px_PLW_edit.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Leafy_Seadragon_Phycodurus_eques_2500px_PLW_edit.jpg",
+    "credit": "Photo by and (C)2007 Derek Ramsey ( Ram-Man ); derivative edit by Papa Lima Whiskey — CC BY-SA 2.5, via Wikimedia Commons",
+    "license": "CC BY-SA 2.5",
+    "file": "Leafy Seadragon Phycodurus eques 2500px PLW edit.jpg"
+   },
+   "group": "Poissons",
+   "fact": "Son corps est couvert de lambeaux qui ressemblent à des algues ; comme chez l'hippocampe, c'est le papa qui porte les œufs.",
+   "wikidata": {
+    "P225": [
+     "Phycodurus eques"
+    ],
+    "P18": [
+     "Leafy Seadragon Phycodurus eques 2500px PLW edit.jpg",
+     "Leafydragon.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q239771",
+   "name": "rémora",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Echeneis_naucrates.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Echeneis_naucrates.jpg",
+    "credit": "Richard ling — CC BY 2.0, via Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "file": "Echeneis naucrates.jpg"
+   },
+   "group": "Poissons",
+   "fact": "Grâce à une ventouse sur le dessus de la tête, il s'accroche aux requins, aux raies ou aux tortues pour voyager.",
+   "wikidata": {
+    "P225": [
+     "Echeneidae"
+    ],
+    "P18": [
+     "Echeneis naucrates.jpg"
+    ]
+   }
+  },
+  {
    "id": "Q215760",
    "name": "dauphin",
    "image": {

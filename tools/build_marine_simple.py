@@ -47,6 +47,16 @@ ITEMS = [
     ("saumon", "Q188879", "Poissons", "Le saumon grandit en mer, puis remonte la rivière où il est né pour pondre."),
     ("cabillaud", "Q199788", "Poissons", "Le cabillaud et la morue sont le même poisson : on dit « morue » quand il est salé et séché."),
     ("anguille", "Q26387", "Poissons", "Les anguilles d'Europe traversent l'océan Atlantique pour aller pondre dans la mer des Sargasses."),
+    ("poisson-papillon", "Q271004", "Poissons", "Beaucoup de poissons-papillons ont une fausse tache en forme d'œil près de la queue, pour tromper leurs ennemis."),
+    ("poisson-vache", "Q664165", "Poissons", "Il porte deux petites cornes sur la tête, comme une vache : c'est ce qui lui a donné son nom."),
+    ("poisson-coffre", "Q587799", "Poissons", "Son corps est enfermé dans une carapace rigide en forme de boîte : seules ses nageoires bougent quand il nage."),
+    ("poisson-ange", "Q320913", "Poissons", "Le jeune poisson-ange a des couleurs très différentes de l'adulte : on croirait deux poissons différents."),
+    ("poisson-lion", "Q824672", "Poissons", "Ses longues nageoires en éventail cachent des épines venimeuses : mieux vaut ne pas le toucher."),
+    ("poisson-pierre", "Q2330446", "Poissons", "Immobile sur le fond, il ressemble à un caillou ; c'est l'un des poissons les plus venimeux du monde."),
+    ("baliste Picasso", "Q1331593", "Poissons", "Il doit son nom à ses motifs colorés, qui font penser à un tableau du peintre Picasso."),
+    ("napoléon", "Q179377", "Poissons", "Il peut dépasser 2 mètres ; la bosse sur son front rappelle le chapeau de Napoléon."),
+    ("dragon de mer feuillu", "Q501644", "Poissons", "Son corps est couvert de lambeaux qui ressemblent à des algues ; comme chez l'hippocampe, c'est le papa qui porte les œufs."),
+    ("rémora", "Q239771", "Poissons", "Grâce à une ventouse sur le dessus de la tête, il s'accroche aux requins, aux raies ou aux tortues pour voyager."),
     # Marine mammals
     ("dauphin", "Q215760", "Mammifères marins", "Le dauphin respire de l'air par un évent sur le dessus de la tête : c'est un mammifère, pas un poisson."),
     ("baleine", "Q168366", "Mammifères marins", "La baleine bleue est le plus grand animal ayant jamais vécu sur Terre."),
@@ -129,6 +139,8 @@ ITEMS = [
 
 # Hand-picked Commons photo when the Wikidata one is unsuitable (drawing, unhelpful angle…).
 IMAGE_OVERRIDES = {
+    "Q320913": "Pez ángel emperador (Pomacanthus imperator), mar Rojo, Egipto, 2023-04-17, DD 104.jpg",  # angelfish: adult emperor angelfish
+    "Q664165": "Lactoria cornuta SeaDonuts1.jpg",  # longhorn cowfish: horns clearly visible
     "Q460286": "Serpiente marina de hocico ancho (Laticauda colubrina), Anilao, Filipinas, 2023-08-23, DD 08.jpg",  # sea snake
     "Q147256": "Anémona magnífica (Radianthus magnifica), Zanzíbar, Tanzania, 2024-05-29, DD 51.jpg",  # sea anemone
     "Q201701": "Arothron hispidus is kissing my camera at Big Island of Hawaii.jpg",  # pufferfish

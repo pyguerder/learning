@@ -90,7 +90,8 @@ function pickCompanions(ds, target, pool, count, accept, onTake, pick) {
   if (g && target[g] != null) {
     const same = pool.filter((it) => it[g] === target[g]);
     const other = pool.filter((it) => it[g] !== target[g]);
-    take(same, Math.max(0, count - 1));
+    // With a single companion (2 choices), it comes from the same group: it is the closest trap.
+    take(same, count >= 2 ? count - 1 : count);
     take(other, count - out.length);
   }
   take(pool, count - out.length);
@@ -157,7 +158,7 @@ function buildSingle(ds, qt, candidates, ctx, settings, category) {
   const gKey = valueKey(ds, qt.given, target[qt.given]);
   const correctKeys = qt.answersByGiven.get(gKey);
   const tKey = valueKey(ds, qt.find, target[qt.find]);
-  const n = settings.choices;
+  const n = qt.choices || settings.choices; // a question type may fix its number of choices
 
   // Possible additional correct answers (e.g. family → several animals).
   const extraCorrect = [];
@@ -202,7 +203,7 @@ function buildMatch(ds, qt, targets, candidates, ctx, settings, category) {
   const usedGiven = new Set([valueKey(ds, qt.given, target[qt.given])]);
   const usedFind = new Set([valueKey(ds, qt.find, target[qt.find])]);
   const others = pickCompanions(
-    ds, target, candidates, settings.choices - 1,
+    ds, target, candidates, (qt.choices || settings.choices) - 1,
     (it) => !usedGiven.has(valueKey(ds, qt.given, it[qt.given])) && !usedFind.has(valueKey(ds, qt.find, it[qt.find])),
     (it) => {
       usedGiven.add(valueKey(ds, qt.given, it[qt.given]));

@@ -240,10 +240,13 @@ function record(game, qt, item, correct) {
 
 function feedbackArea(game, ok, cards) {
   const next = h("button", { class: "btn primary big", onclick: () => nextQuestion(game) }, game.index >= game.settings.sequenceLength ? "Voir le bilan" : "Suivant");
+  // The message and the "next" button sit in a bar that sticks to the bottom of the screen,
+  // so the player never has to scroll past the cards to continue.
   const area = h("div", { class: "feedback " + (ok ? "ok" : "ko") },
-    h("p", { class: "feedback-msg" }, ok ? "Bravo !" : "Raté…"),
     cards?.length ? h("div", { class: "cards" + (cards.length > 1 ? " cards-pair" : "") }, ...cards) : null,
-    h("div", { class: "actions" }, next));
+    h("div", { class: "feedback-bar" },
+      h("p", { class: "feedback-msg" }, ok ? "Bravo !" : "Raté…"),
+      next));
   setKeys((e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); nextQuestion(game); } });
   next.focus({ preventScroll: true });
   if (ok) {

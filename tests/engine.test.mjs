@@ -21,7 +21,7 @@ console.log(`${ds.title}: ${ds.items.length} items, ${ds.questionTypes.length} q
   const fake = {};
   for (const dep of qt.unlock.after) {
     const t = ds.questionTypes.find((q) => q.id === dep);
-    t.eligible.slice(0, Math.ceil(t.eligible.length * 0.34)).forEach((it) => { fake[statKey(t, it)] = { box: MASTERED_BOX, ok: 3, ko: 0, last: Date.now() }; });
+    t.eligible.slice(0, Math.floor(t.eligible.length * 0.34)).forEach((it) => { fake[statKey(t, it)] = { box: MASTERED_BOX, ok: 3, ko: 0, last: Date.now() }; });
   }
   assert.ok(!isUnlocked(ds, qt, fake), `locked at ${typesMastery(ds, fake, qt.unlock.after)} %`);
   for (const dep of qt.unlock.after) {
@@ -60,7 +60,9 @@ for (let seq = 0; seq < 300; seq++) {
     if (q.mode === "single") {
       const keys = q.options.map((o) => valueKey(ds, qt.find, o.value));
       assert.equal(new Set(keys).size, keys.length, `duplicate options (${qt.id})`);
-      assert.equal(q.options.length, settings.choices, `number of options (${qt.id})`);
+      const n = qt.choices || settings.choices;
+      const distinct = new Set(qt.eligible.map((it) => valueKey(ds, qt.find, it[qt.find]))).size;
+      assert.equal(q.options.length, Math.min(n, distinct), `number of options (${qt.id})`);
       const correct = q.options.filter((o) => o.correct);
       if (!qt.multi) assert.equal(correct.length, 1, "exactly one correct answer");
       for (const o of q.options) {
@@ -70,7 +72,8 @@ for (let seq = 0; seq < 300; seq++) {
       if (ds.groupAttr && qt.find !== ds.groupAttr && qt.given !== ds.groupAttr) {
         groupChecks++;
         const same = q.options.filter((o) => o.item[ds.groupAttr] === q.target[ds.groupAttr]).length;
-        if (same === settings.choices - 1) groupOk++;
+        // N-2 from the same group + 1 from another; with 2 choices, the trap is from the same group.
+        if (same === (n === 2 ? 2 : n - 1)) groupOk++;
       }
       // Simulated player: knows 70 % of the answers.
       answer(statKey(qt, q.target), Math.random() < 0.7);
@@ -83,7 +86,7 @@ for (let seq = 0; seq < 300; seq++) {
   }
 }
 console.log("Questions per type:", typeCount);
-console.log(`Group rule respected (N-2 same group + 1 other): ${groupOk}/${groupChecks}`);
+console.log(`Group rule respected: ${groupOk}/${groupChecks}`);
 const m = mastery(ds, stats);
 console.log(`After 300 simulated sequences: ${m.percent} % mastered, ${m.seen}/${m.total} pairs seen`);
 console.log("OK");

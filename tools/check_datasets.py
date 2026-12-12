@@ -36,6 +36,11 @@ def check_structure(ds, problems):
         for k in ("given", "find"):
             if qt.get(k) not in attrs:
                 problems.append(f"Question type {qt.get('id')}: unknown attribute {qt.get(k)!r}")
+        for a in (qt.get("where") or {}):
+            if a not in attrs:
+                problems.append(f"Question type {qt.get('id')}: filter on unknown attribute {a!r}")
+        if "choices" in qt and not (isinstance(qt["choices"], int) and qt["choices"] >= 2):
+            problems.append(f"Question type {qt.get('id')}: invalid choices {qt['choices']!r}")
         if qt.get("mode", "single") not in ("single", "match"):
             problems.append(f"Question type {qt.get('id')}: unknown mode {qt.get('mode')!r}")
     qt_ids = {qt.get("id") for qt in ds.get("questionTypes", [])}

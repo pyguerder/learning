@@ -9,7 +9,9 @@ Available datasets:
 | Dataset | File | Contents |
 |---|---|---|
 | Pays du monde (countries of the world) | `data/pays-du-monde.fr.json` | 197 countries: name, flag, silhouette, capital, region |
-| Vie marine (simple) (marine life) | `data/vie-marine-simple.fr.json` | 89 marine living things (animals, algae and plants) in 12 groups: name, photo, group, « Le savais-tu ? » (did you know?) |
+| Conjugaison (conjugation, CE1-CE2) | `data/conjugaison-ce1-ce2.fr.json` | 15 verbs (être, avoir, -er verbs, frequent irregular verbs) × présent, futur, imparfait, passé composé × 6 persons: sentence to complete, infinitive, tense |
+| Grammaire (grammar, CE1-CE2) | `data/grammaire-ce1-ce2.fr.json` | Grammatical homophones (a/à, et/est, son/sont, then on/ont, ou/où, ces/ses), adjective agreement, parts of speech, noun plurals |
+| Vie marine (simple) (marine life) | `data/vie-marine-simple.fr.json` | 99 marine living things (animals, algae and plants) in 12 groups: name, photo, group, « Le savais-tu ? » (did you know?) |
 | Biologie marine (complexe) (marine biology, advanced) | coming soon | exact species, lists provided by the author |
 
 ## Running the game
@@ -59,7 +61,8 @@ A question links a given value (`given`) to an answer (`find`):
 **Grouping rule**: if an attribute has the `group` role (e.g. the world region), the
 options include the correct answer, N-2 items from the **same group** and 1 item from
 **another group**. If the group does not have enough items, the rest is filled at random. The rule does
-not apply to questions about the group itself.
+not apply to questions about the group itself. With only 2 choices, the wrong option comes from the
+same group (e.g. homophones: « a » versus « à »).
 
 An item missing an attribute is simply excluded from the question types that need it.
 
@@ -171,6 +174,12 @@ the language appears in the file name (`*.fr.json`) and in the `language` field.
   then an item within that group. Without it, items are drawn one by one and large
   groups dominate (54 African countries versus 6 in East Asia). Enabled for countries, not for
   marine life, where the single sponge would come up as often as all 22 fish combined.
+- **`"where"` on a question type**: `{"where": {"tense": ["présent"]}}` restricts the type to the
+  items whose attribute has one of these values (e.g. one question type per tense, unlocked one after the other).
+- **`"choices"` on a question type**: fixed number of options for this type, overriding the
+  player's setting (e.g. `2` for homophones).
+- **No invented words** in language datasets: every option is a real form (another person of the
+  same verb, another form of the same adjective, the other homophone) or a rule.
 - **`"square": true` option** on an image attribute: displayed cropped to a square (photos).
 - **`wikidata`**: snapshot of the Wikidata values at generation time, compared every
   week by the check script.
@@ -195,6 +204,8 @@ Commons. Each image stores its URL and credits.
 | Command | Purpose |
 |---|---|
 | `python3 tools/build_countries.py` | Regenerates the « Pays du monde » dataset from Wikidata and Commons (`--skip-silhouettes` to avoid re-downloading existing outlines) |
+| `python3 tools/build_conjugaison.py` | Regenerates « Conjugaison »: conjugation tables, sentences and reminders written by hand in the script (no external source) |
+| `python3 tools/build_grammaire.py` | Regenerates « Grammaire »: homophone sentences, adjectives, parts of speech and plurals written by hand in the script |
 | `python3 tools/build_marine_simple.py` | Regenerates « Vie marine »: list of items, groups and « Le savais-tu ? » in the script; Wikidata P18 photo or a hand-picked Commons file (`IMAGE_OVERRIDES`); no images copied into the repository |
 | `python3 tools/check_datasets.py` | Check: structure, licenses, dead URLs, missing local files, changed Wikidata values (`--no-urls`, `--no-wikidata`, or a dataset id to target one) |
 | `node tests/engine.test.mjs [dataset.json]` | Simulation of 300 sequences: uniqueness of options, group rule, multiple answers, matching |

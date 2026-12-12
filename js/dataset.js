@@ -62,7 +62,10 @@ export function prepare(ds) {
     const mode = qt.mode === "match" ? "match" : "single";
     const q = { ...qt, mode, prompt: qt.prompt || "" };
     if (!q.prompt) q.prompt = defaultPrompt(ds, q);
-    q.eligible = ds.items.filter((it) => hasValue(it, q.given) && hasValue(it, q.find));
+    // Optional filter: `where: {attribute: [allowed values]}` restricts the type to some items.
+    const where = Object.entries(q.where || {}).map(([a, vals]) => [a, new Set([].concat(vals))]);
+    q.eligible = ds.items.filter((it) => hasValue(it, q.given) && hasValue(it, q.find)
+      && where.every(([a, vals]) => vals.has(it[a])));
     // Several correct answers are possible when one given value maps to several distinct answers.
     const answersByGiven = new Map();
     for (const it of q.eligible) {
