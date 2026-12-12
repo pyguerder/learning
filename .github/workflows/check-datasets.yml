@@ -1,0 +1,33 @@
+name: Dataset check
+
+on:
+  schedule:
+    - cron: "0 6 * * 1" # every Monday at 06:00 UTC
+  workflow_dispatch:
+  push:
+    paths:
+      - "data/**"
+      - "js/**"
+      - "tests/**"
+      - "tools/**"
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Simulate the engine on each dataset
+        run: for f in data/*.fr.json; do node tests/engine.test.mjs "$f" || exit 1; done
+
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check URLs and Wikidata values
+        run: python3 tools/check_datasets.py

@@ -1,0 +1,6461 @@
+{
+ "id": "pays-du-monde",
+ "title": "Pays du monde",
+ "description": "Drapeaux, silhouettes, capitales et régions des pays du monde.",
+ "language": "fr",
+ "itemLabel": "pays",
+ "balanceGroups": true,
+ "attributes": {
+  "name": {
+   "label": "Nom",
+   "type": "text",
+   "role": "title"
+  },
+  "flag": {
+   "label": "Drapeau",
+   "type": "image",
+   "border": true
+  },
+  "silhouette": {
+   "label": "Silhouette",
+   "type": "image"
+  },
+  "capital": {
+   "label": "Capitale",
+   "type": "text"
+  },
+  "region": {
+   "label": "Région du monde",
+   "type": "text",
+   "role": "group"
+  }
+ },
+ "questionTypes": [
+  {
+   "id": "flag>name",
+   "given": "flag",
+   "find": "name",
+   "mode": "single",
+   "prompt": "À quel pays appartient ce drapeau ?"
+  },
+  {
+   "id": "silhouette>name",
+   "given": "silhouette",
+   "find": "name",
+   "mode": "single",
+   "prompt": "Quel est ce pays ?"
+  },
+  {
+   "id": "name>flag",
+   "given": "name",
+   "find": "flag",
+   "mode": "single",
+   "prompt": "Quel est le drapeau de ce pays ?"
+  },
+  {
+   "id": "name>silhouette",
+   "given": "name",
+   "find": "silhouette",
+   "mode": "single",
+   "prompt": "Quelle est la forme de ce pays ?"
+  },
+  {
+   "id": "name>capital",
+   "given": "name",
+   "find": "capital",
+   "mode": "single",
+   "prompt": "Quelle est la capitale de ce pays ?"
+  },
+  {
+   "id": "capital>name",
+   "given": "capital",
+   "find": "name",
+   "mode": "single",
+   "prompt": "De quel pays est-ce la capitale ?"
+  },
+  {
+   "id": "silhouette>capital",
+   "given": "silhouette",
+   "find": "capital",
+   "mode": "single",
+   "prompt": "Quelle est la capitale de ce pays ?",
+   "unlock": {
+    "after": [
+     "name>capital",
+     "silhouette>name"
+    ],
+    "mastery": 35
+   }
+  },
+  {
+   "id": "capital>flag",
+   "given": "capital",
+   "find": "flag",
+   "mode": "single",
+   "prompt": "Quel est le drapeau du pays de cette capitale ?",
+   "unlock": {
+    "after": [
+     "name>capital",
+     "flag>name"
+    ],
+    "mastery": 35
+   }
+  },
+  {
+   "id": "name>region",
+   "given": "name",
+   "find": "region",
+   "mode": "single",
+   "prompt": "Dans quelle région du monde se trouve ce pays ?"
+  },
+  {
+   "id": "flag<>name",
+   "given": "flag",
+   "find": "name",
+   "mode": "match",
+   "prompt": "Associez chaque drapeau à son pays"
+  },
+  {
+   "id": "name<>capital",
+   "given": "name",
+   "find": "capital",
+   "mode": "match",
+   "prompt": "Associez chaque pays à sa capitale",
+   "unlock": {
+    "after": [
+     "name>capital",
+     "capital>name"
+    ],
+    "mastery": 35
+   }
+  },
+  {
+   "id": "capital<>silhouette",
+   "given": "capital",
+   "find": "silhouette",
+   "mode": "match",
+   "prompt": "Associez chaque capitale à la forme de son pays",
+   "unlock": {
+    "after": [
+     "silhouette>capital",
+     "name>silhouette",
+     "silhouette>name"
+    ],
+    "mastery": 35
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "Q889",
+   "name": "Afghanistan",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_the_Taliban.svg/330px-Flag_of_the_Taliban.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Taliban.svg",
+    "credit": "Original: Taliban Vector: Lexicon — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of the Taliban.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/af.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Afghanistan.map",
+    "credit": "Contour d'après Data:Afghanistan.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Afghanistan.map"
+   },
+   "capital": "Kaboul",
+   "region": "Asie du Sud",
+   "wikidata": {
+    "label": "Afghanistan",
+    "P36": [
+     "Q5838"
+    ],
+    "P41": [
+     "Flag of the Taliban.svg"
+    ],
+    "P3896": [
+     "Data:Afghanistan.map"
+    ]
+   }
+  },
+  {
+   "id": "Q258",
+   "name": "Afrique du Sud",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Flag_of_South_Africa.svg/330px-Flag_of_South_Africa.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Africa.svg",
+    "credit": "Flag design by Frederick Brownell , image by Wikimedia Commons users — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of South Africa.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/za.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:South_Africa.map",
+    "credit": "Contour d'après Data:South Africa.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:South Africa.map"
+   },
+   "capital": "Pretoria",
+   "region": "Afrique australe",
+   "wikidata": {
+    "label": "Afrique du Sud",
+    "P36": [
+     "Q37701",
+     "Q3926",
+     "Q5465"
+    ],
+    "P41": [
+     "Flag of South Africa.svg"
+    ],
+    "P3896": [
+     "Data:South Africa.map"
+    ]
+   }
+  },
+  {
+   "id": "Q222",
+   "name": "Albanie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Flag_of_Albania.svg/330px-Flag_of_Albania.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Albania.svg",
+    "credit": "Sadik Kaceli — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Albania.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/al.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Albania.map",
+    "credit": "Contour d'après Data:Albania.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Albania.map"
+   },
+   "capital": "Tirana",
+   "region": "Europe du Sud",
+   "wikidata": {
+    "label": "Albanie",
+    "P36": [
+     "Q19689"
+    ],
+    "P41": [
+     "Flag of Albania.svg"
+    ],
+    "P3896": [
+     "Data:Albania.map"
+    ]
+   }
+  },
+  {
+   "id": "Q262",
+   "name": "Algérie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_Algeria.svg/330px-Flag_of_Algeria.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Algeria.svg",
+    "credit": "Original: National Liberation Front of Algeria Vector: SKopp — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Algeria.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/dz.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Algeria.map",
+    "credit": "Contour d'après Data:Algeria.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Algeria.map"
+   },
+   "capital": "Alger",
+   "region": "Afrique du Nord",
+   "wikidata": {
+    "label": "Algérie",
+    "P36": [
+     "Q3561"
+    ],
+    "P41": [
+     "Flag of Algeria.svg"
+    ],
+    "P3896": [
+     "Data:Algeria.map"
+    ]
+   }
+  },
+  {
+   "id": "Q183",
+   "name": "Allemagne",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Germany.svg/330px-Flag_of_Germany.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Germany.svg",
+    "credit": "User:SKopp , User:Madden , and other users — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Germany.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/de.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Germany.map",
+    "credit": "Contour d'après Data:Germany.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Germany.map"
+   },
+   "capital": "Berlin",
+   "region": "Europe de l'Ouest",
+   "wikidata": {
+    "label": "Allemagne",
+    "P36": [
+     "Q64"
+    ],
+    "P41": [
+     "Flag of Germany.svg"
+    ],
+    "P3896": [
+     "Data:Germany.map"
+    ]
+   }
+  },
+  {
+   "id": "Q228",
+   "name": "Andorre",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Flag_of_Andorra.svg/330px-Flag_of_Andorra.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Andorra.svg",
+    "credit": "Original: Napoleon III Vector: HansenBCN — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Andorra.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ad.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Andorra.map",
+    "credit": "Contour d'après Data:Andorra.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Andorra.map"
+   },
+   "capital": "Andorre-la-Vieille",
+   "region": "Europe du Sud",
+   "wikidata": {
+    "label": "Andorre",
+    "P36": [
+     "Q1863"
+    ],
+    "P41": [
+     "Flag of Andorra.svg"
+    ],
+    "P3896": [
+     "Data:Andorra.map"
+    ]
+   }
+  },
+  {
+   "id": "Q916",
+   "name": "Angola",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Flag_of_Angola.svg/330px-Flag_of_Angola.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Angola.svg",
+    "credit": "Original: Henrique de Carvalho Santos Vector: SKopp — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Angola.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ao.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Angola.map",
+    "credit": "Contour d'après Data:Angola.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Angola.map"
+   },
+   "capital": "Luanda",
+   "region": "Afrique centrale",
+   "wikidata": {
+    "label": "Angola",
+    "P36": [
+     "Q3897"
+    ],
+    "P41": [
+     "Flag of Angola.svg"
+    ],
+    "P3896": [
+     "Data:Angola.map"
+    ]
+   }
+  },
+  {
+   "id": "Q781",
+   "name": "Antigua-et-Barbuda",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Flag_of_Antigua_and_Barbuda.svg/330px-Flag_of_Antigua_and_Barbuda.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Antigua_and_Barbuda.svg",
+    "credit": "Original: Sir Reginald Samuel Vector: David Benbennick — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Antigua and Barbuda.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ag.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Antigua_and_Barbuda.map",
+    "credit": "Contour d'après Data:Antigua and Barbuda.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Antigua and Barbuda.map"
+   },
+   "capital": "Saint John's",
+   "region": "Caraïbes",
+   "wikidata": {
+    "label": "Antigua-et-Barbuda",
+    "P36": [
+     "Q36262"
+    ],
+    "P41": [
+     "Flag of Antigua and Barbuda.svg"
+    ],
+    "P3896": [
+     "Data:Antigua and Barbuda.map"
+    ]
+   }
+  },
+  {
+   "id": "Q851",
+   "name": "Arabie saoudite",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Flag_of_Saudi_Arabia.svg/330px-Flag_of_Saudi_Arabia.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Saudi_Arabia.svg",
+    "credit": "The Shura Council — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Saudi Arabia.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/sa.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Saudi_Arabia.map",
+    "credit": "Contour d'après Data:Saudi Arabia.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Saudi Arabia.map"
+   },
+   "capital": "Riyad",
+   "region": "Moyen-Orient",
+   "wikidata": {
+    "label": "Arabie saoudite",
+    "P36": [
+     "Q3692"
+    ],
+    "P41": [
+     "Flag of Saudi Arabia.svg"
+    ],
+    "P3896": [
+     "Data:Saudi Arabia.map"
+    ]
+   }
+  },
+  {
+   "id": "Q414",
+   "name": "Argentine",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/330px-Flag_of_Argentina.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Argentina.svg",
+    "credit": "Manuel Belgrano — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Argentina.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ar.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Argentina.map",
+    "credit": "Contour d'après Data:Argentina.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Argentina.map"
+   },
+   "capital": "Buenos Aires",
+   "region": "Amérique du Sud",
+   "wikidata": {
+    "label": "Argentine",
+    "P36": [
+     "Q1486"
+    ],
+    "P41": [
+     "Flag of Argentina.svg"
+    ],
+    "P3896": [
+     "Data:Argentina.map"
+    ]
+   }
+  },
+  {
+   "id": "Q399",
+   "name": "Arménie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Flag_of_Armenia.svg/330px-Flag_of_Armenia.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Armenia.svg",
+    "credit": "Original: Stepan Malkhasyants Vector: SKopp — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Armenia.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/am.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Armenia.map",
+    "credit": "Contour d'après Data:Armenia.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Armenia.map"
+   },
+   "capital": "Erevan",
+   "region": "Asie centrale et Caucase",
+   "wikidata": {
+    "label": "Arménie",
+    "P36": [
+     "Q1953"
+    ],
+    "P41": [
+     "Flag of Armenia.svg"
+    ],
+    "P3896": [
+     "Data:Armenia.map"
+    ]
+   }
+  },
+  {
+   "id": "Q408",
+   "name": "Australie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Flag_of_Australia_%28converted%29.svg/330px-Flag_of_Australia_%28converted%29.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Australia_(converted).svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Australia (converted).svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/au.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Australia.map",
+    "credit": "Contour d'après Data:Australia.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Australia.map"
+   },
+   "capital": "Canberra",
+   "region": "Océanie",
+   "wikidata": {
+    "label": "Australie",
+    "P36": [
+     "Q3114"
+    ],
+    "P41": [
+     "Flag of Australia (converted).svg"
+    ],
+    "P3896": [
+     "Data:Australia.map"
+    ]
+   }
+  },
+  {
+   "id": "Q40",
+   "name": "Autriche",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_Austria.svg/330px-Flag_of_Austria.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Austria.svg",
+    "credit": "Bundesministerium für Landesverteidigung — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Austria.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/at.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Austria.map",
+    "credit": "Contour d'après Data:Austria.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Austria.map"
+   },
+   "capital": "Vienne",
+   "region": "Europe de l'Ouest",
+   "wikidata": {
+    "label": "Autriche",
+    "P36": [
+     "Q1741"
+    ],
+    "P41": [
+     "Flag of Austria.svg"
+    ],
+    "P3896": [
+     "Data:Austria.map"
+    ]
+   }
+  },
+  {
+   "id": "Q227",
+   "name": "Azerbaïdjan",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Flag_of_Azerbaijan.svg/330px-Flag_of_Azerbaijan.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Azerbaijan.svg",
+    "credit": "SKopp and others — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Azerbaijan.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/az.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Azerbaijan.map",
+    "credit": "Contour d'après Data:Azerbaijan.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Azerbaijan.map"
+   },
+   "capital": "Bakou",
+   "region": "Asie centrale et Caucase",
+   "wikidata": {
+    "label": "Azerbaïdjan",
+    "P36": [
+     "Q9248"
+    ],
+    "P41": [
+     "Flag of Azerbaijan.svg"
+    ],
+    "P3896": [
+     "Data:Azerbaijan.map"
+    ]
+   }
+  },
+  {
+   "id": "Q778",
+   "name": "Bahamas",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Flag_of_the_Bahamas.svg/330px-Flag_of_the_Bahamas.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Bahamas.svg",
+    "credit": "Government of Bahamas — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of the Bahamas.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/bs.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Bahamas.map",
+    "credit": "Contour d'après Data:Bahamas.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Bahamas.map"
+   },
+   "capital": "Nassau",
+   "region": "Caraïbes",
+   "wikidata": {
+    "label": "Bahamas",
+    "P36": [
+     "Q2467"
+    ],
+    "P41": [
+     "Flag of the Bahamas.svg"
+    ],
+    "P3896": [
+     "Data:Bahamas.map"
+    ]
+   }
+  },
+  {
+   "id": "Q398",
+   "name": "Bahreïn",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Flag_of_Bahrain.svg/330px-Flag_of_Bahrain.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Bahrain.svg",
+    "credit": "Source: Drawn by SKopp , rewritten by Zscout370 — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Bahrain.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/bh.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Bahrain.map",
+    "credit": "Contour d'après Data:Bahrain.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Bahrain.map"
+   },
+   "capital": "Manama",
+   "region": "Moyen-Orient",
+   "wikidata": {
+    "label": "Bahreïn",
+    "P36": [
+     "Q3882"
+    ],
+    "P41": [
+     "Flag of Bahrain.svg"
+    ],
+    "P3896": [
+     "Data:Bahrain.map"
+    ]
+   }
+  },
+  {
+   "id": "Q902",
+   "name": "Bangladesh",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Flag_of_Bangladesh.svg/330px-Flag_of_Bangladesh.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Bangladesh.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Bangladesh.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/bd.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Bangladesh.map",
+    "credit": "Contour d'après Data:Bangladesh.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Bangladesh.map"
+   },
+   "capital": "Dacca",
+   "region": "Asie du Sud",
+   "wikidata": {
+    "label": "Bangladesh",
+    "P36": [
+     "Q1354"
+    ],
+    "P41": [
+     "Flag of Bangladesh.svg"
+    ],
+    "P3896": [
+     "Data:Bangladesh.map"
+    ]
+   }
+  },
+  {
+   "id": "Q244",
+   "name": "Barbade",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Flag_of_Barbados.svg/330px-Flag_of_Barbados.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Barbados.svg",
+    "credit": "User:Denelson83 — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Barbados.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/bb.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Barbados.map",
+    "credit": "Contour d'après Data:Barbados.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Barbados.map"
+   },
+   "capital": "Bridgetown",
+   "region": "Caraïbes",
+   "wikidata": {
+    "label": "Barbade",
+    "P36": [
+     "Q36168"
+    ],
+    "P41": [
+     "Flag of Barbados.svg"
+    ],
+    "P3896": [
+     "Data:Barbados.map"
+    ]
+   }
+  },
+  {
+   "id": "Q31",
+   "name": "Belgique",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Flag_of_Belgium.svg/330px-Flag_of_Belgium.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Belgium.svg",
+    "credit": "Dbenbenn and others — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Belgium.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/be.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Belgium.map",
+    "credit": "Contour d'après Data:Belgium.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Belgium.map"
+   },
+   "capital": "Bruxelles",
+   "region": "Europe de l'Ouest",
+   "wikidata": {
+    "label": "Belgique",
+    "P36": [
+     "Q239"
+    ],
+    "P41": [
+     "Flag of Belgium.svg"
+    ],
+    "P3896": [
+     "Data:Belgium.map"
+    ]
+   }
+  },
+  {
+   "id": "Q242",
+   "name": "Belize",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Flag_of_Belize.svg/330px-Flag_of_Belize.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Belize.svg",
+    "credit": "Caleb Moore — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Belize.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/bz.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Belize.map",
+    "credit": "Contour d'après Data:Belize.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Belize.map"
+   },
+   "capital": "Belmopan",
+   "region": "Amérique du Nord et centrale",
+   "wikidata": {
+    "label": "Belize",
+    "P36": [
+     "Q3043"
+    ],
+    "P41": [
+     "Flag of Belize.svg"
+    ],
+    "P3896": [
+     "Data:Belize.map"
+    ]
+   }
+  },
+  {
+   "id": "Q962",
+   "name": "Bénin",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Flag_of_Benin.svg/330px-Flag_of_Benin.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Benin.svg",
+    "credit": "Drawn by User:SKopp , rewritten by User:Gabbe — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Benin.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/bj.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Benin.map",
+    "credit": "Contour d'après Data:Benin.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Benin.map"
+   },
+   "capital": "Porto-Novo",
+   "region": "Afrique de l'Ouest",
+   "wikidata": {
+    "label": "Bénin",
+    "P36": [
+     "Q3799"
+    ],
+    "P41": [
+     "Flag of Benin.svg"
+    ],
+    "P3896": [
+     "Data:Benin.map"
+    ]
+   }
+  },
+  {
+   "id": "Q917",
+   "name": "Bhoutan",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Flag_of_Bhutan.svg/330px-Flag_of_Bhutan.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Bhutan.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Bhutan.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/bt.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Bhutan.map",
+    "credit": "Contour d'après Data:Bhutan.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Bhutan.map"
+   },
+   "capital": "Thimphou",
+   "region": "Asie du Sud",
+   "wikidata": {
+    "label": "Bhoutan",
+    "P36": [
+     "Q9270"
+    ],
+    "P41": [
+     "Flag of Bhutan.svg"
+    ],
+    "P3896": [
+     "Data:Bhutan.map"
+    ]
+   }
+  },
+  {
+   "id": "Q184",
+   "name": "Biélorussie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Flag_of_Belarus.svg/330px-Flag_of_Belarus.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Belarus.svg",
+    "credit": "Nikolai Gusev — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Belarus.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/by.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Belarus.map",
+    "credit": "Contour d'après Data:Belarus.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Belarus.map"
+   },
+   "capital": "Minsk",
+   "region": "Europe de l'Est",
+   "wikidata": {
+    "label": "Biélorussie",
+    "P36": [
+     "Q2280"
+    ],
+    "P41": [
+     "Flag of Belarus.svg"
+    ],
+    "P3896": [
+     "Data:Belarus.map"
+    ]
+   }
+  },
+  {
+   "id": "Q836",
+   "name": "Birmanie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Flag_of_Myanmar.svg/330px-Flag_of_Myanmar.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Myanmar.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Myanmar.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/mm.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Myanmar.map",
+    "credit": "Contour d'après Data:Myanmar.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Myanmar.map"
+   },
+   "capital": "Naypyidaw",
+   "region": "Asie du Sud-Est",
+   "wikidata": {
+    "label": "Birmanie",
+    "P36": [
+     "Q37400"
+    ],
+    "P41": [
+     "Flag of Myanmar.svg"
+    ],
+    "P3896": [
+     "Data:Myanmar.map"
+    ]
+   }
+  },
+  {
+   "id": "Q750",
+   "name": "Bolivie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Bolivia.svg/330px-Flag_of_Bolivia.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Bolivia.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Bolivia.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/bo.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Bolivia.map",
+    "credit": "Contour d'après Data:Bolivia.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Bolivia.map"
+   },
+   "capital": "Sucre",
+   "region": "Amérique du Sud",
+   "wikidata": {
+    "label": "Bolivie",
+    "P36": [
+     "Q1491",
+     "Q2907"
+    ],
+    "P41": [
+     "Flag of Bolivia.svg"
+    ],
+    "P3896": [
+     "Data:Bolivia.map"
+    ]
+   }
+  },
+  {
+   "id": "Q225",
+   "name": "Bosnie-Herzégovine",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Flag_of_Bosnia_and_Herzegovina.svg/330px-Flag_of_Bosnia_and_Herzegovina.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Bosnia_and_Herzegovina.svg",
+    "credit": "Mladen Kolobarić — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Bosnia and Herzegovina.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ba.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Bosnia.map",
+    "credit": "Contour d'après Data:Bosnia.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Bosnia.map"
+   },
+   "capital": "Sarajevo",
+   "region": "Europe du Sud",
+   "wikidata": {
+    "label": "Bosnie-Herzégovine",
+    "P36": [
+     "Q11194"
+    ],
+    "P41": [
+     "Flag of Bosnia and Herzegovina.svg"
+    ],
+    "P3896": [
+     "Data:Bosnia.map"
+    ]
+   }
+  },
+  {
+   "id": "Q963",
+   "name": "Botswana",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_Botswana.svg/330px-Flag_of_Botswana.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Botswana.svg",
+    "credit": "SKopp , Gabbe , Madden — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Botswana.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/bw.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Botswana.map",
+    "credit": "Contour d'après Data:Botswana.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Botswana.map"
+   },
+   "capital": "Gaborone",
+   "region": "Afrique australe",
+   "wikidata": {
+    "label": "Botswana",
+    "P36": [
+     "Q3919"
+    ],
+    "P41": [
+     "Flag of Botswana.svg"
+    ],
+    "P3896": [
+     "Data:Botswana.map"
+    ]
+   }
+  },
+  {
+   "id": "Q155",
+   "name": "Brésil",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/330px-Flag_of_Brazil.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Brazil.svg",
+    "credit": "Raimundo Teixeira Mendes — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Brazil.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/br.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Brazil.map",
+    "credit": "Contour d'après Data:Brazil.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Brazil.map"
+   },
+   "capital": "Brasilia",
+   "region": "Amérique du Sud",
+   "wikidata": {
+    "label": "Brésil",
+    "P36": [
+     "Q2844"
+    ],
+    "P41": [
+     "Flag of Brazil.svg"
+    ],
+    "P3896": [
+     "Data:Brazil.map"
+    ]
+   }
+  },
+  {
+   "id": "Q921",
+   "name": "Brunei",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Flag_of_Brunei.svg/330px-Flag_of_Brunei.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Brunei.svg",
+    "credit": "Nightstallion — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Brunei.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/bn.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Brunei.map",
+    "credit": "Contour d'après Data:Brunei.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Brunei.map"
+   },
+   "capital": "Bandar Seri Begawan",
+   "region": "Asie du Sud-Est",
+   "wikidata": {
+    "label": "Brunei",
+    "P36": [
+     "Q9279"
+    ],
+    "P41": [
+     "Flag of Brunei.svg"
+    ],
+    "P3896": [
+     "Data:Brunei.map"
+    ]
+   }
+  },
+  {
+   "id": "Q219",
+   "name": "Bulgarie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Bulgaria.svg/330px-Flag_of_Bulgaria.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Bulgaria.svg",
+    "credit": "SKopp — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Bulgaria.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/bg.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Bulgaria.map",
+    "credit": "Contour d'après Data:Bulgaria.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Bulgaria.map"
+   },
+   "capital": "Sofia",
+   "region": "Europe de l'Est",
+   "wikidata": {
+    "label": "Bulgarie",
+    "P36": [
+     "Q472"
+    ],
+    "P41": [
+     "Flag of Bulgaria.svg"
+    ],
+    "P3896": [
+     "Data:Bulgaria.map"
+    ]
+   }
+  },
+  {
+   "id": "Q965",
+   "name": "Burkina Faso",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Flag_of_Burkina_Faso.svg/330px-Flag_of_Burkina_Faso.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Burkina_Faso.svg",
+    "credit": "Drawn by SKopp , rewritten by Gabbe and Андрей Перцев — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Burkina Faso.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/bf.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Burkina_Faso.map",
+    "credit": "Contour d'après Data:Burkina Faso.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Burkina Faso.map"
+   },
+   "capital": "Ouagadougou",
+   "region": "Afrique de l'Ouest",
+   "wikidata": {
+    "label": "Burkina Faso",
+    "P36": [
+     "Q3777"
+    ],
+    "P41": [
+     "Flag of Burkina Faso.svg"
+    ],
+    "P3896": [
+     "Data:Burkina Faso.map"
+    ]
+   }
+  },
+  {
+   "id": "Q967",
+   "name": "Burundi",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Flag_of_Burundi.svg/330px-Flag_of_Burundi.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Burundi.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Burundi.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/bi.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Burundi.map",
+    "credit": "Contour d'après Data:Burundi.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Burundi.map"
+   },
+   "capital": "Gitega",
+   "region": "Afrique de l'Est",
+   "wikidata": {
+    "label": "Burundi",
+    "P36": [
+     "Q167551"
+    ],
+    "P41": [
+     "Flag of Burundi.svg"
+    ],
+    "P3896": [
+     "Data:Burundi.map"
+    ]
+   }
+  },
+  {
+   "id": "Q424",
+   "name": "Cambodge",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_Cambodia.svg/330px-Flag_of_Cambodia.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Cambodia.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Cambodia.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/kh.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Cambodia.map",
+    "credit": "Contour d'après Data:Cambodia.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Cambodia.map"
+   },
+   "capital": "Phnom Penh",
+   "region": "Asie du Sud-Est",
+   "wikidata": {
+    "label": "Cambodge",
+    "P36": [
+     "Q1850"
+    ],
+    "P41": [
+     "Flag of Cambodia.svg"
+    ],
+    "P3896": [
+     "Data:Cambodia.map"
+    ]
+   }
+  },
+  {
+   "id": "Q1009",
+   "name": "Cameroun",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Flag_of_Cameroon.svg/330px-Flag_of_Cameroon.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Cameroon.svg",
+    "credit": "(of code) -xfi- — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Cameroon.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/cm.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Cameroon.map",
+    "credit": "Contour d'après Data:Cameroon.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Cameroon.map"
+   },
+   "capital": "Yaoundé",
+   "region": "Afrique centrale",
+   "wikidata": {
+    "label": "Cameroun",
+    "P36": [
+     "Q3808"
+    ],
+    "P41": [
+     "Flag of Cameroon.svg"
+    ],
+    "P3896": [
+     "Data:Cameroon.map"
+    ]
+   }
+  },
+  {
+   "id": "Q16",
+   "name": "Canada",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Canada_%28Pantone%29.svg/330px-Flag_of_Canada_%28Pantone%29.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Canada_(Pantone).svg",
+    "credit": "Original: George F. G. Stanley Modified by: The original uploader was Illegitimate Barrister at Wikimedia Commons . T… — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Canada (Pantone).svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ca.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Canada.map",
+    "credit": "Contour d'après Data:Canada.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Canada.map"
+   },
+   "capital": "Ottawa",
+   "region": "Amérique du Nord et centrale",
+   "wikidata": {
+    "label": "Canada",
+    "P36": [
+     "Q1930"
+    ],
+    "P41": [
+     "Flag of Canada (Pantone).svg"
+    ],
+    "P3896": [
+     "Data:Canada.map"
+    ]
+   }
+  },
+  {
+   "id": "Q1011",
+   "name": "Cap-Vert",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Flag_of_Cape_Verde_%2810-17%29.svg/330px-Flag_of_Cape_Verde_%2810-17%29.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Cape_Verde_(10-17).svg",
+    "credit": "Original: Pedro Gregório Vector: SKopp — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Cape Verde (10-17).svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/cv.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Cape_Verde.map",
+    "credit": "Contour d'après Data:Cape Verde.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Cape Verde.map"
+   },
+   "capital": "Praia",
+   "region": "Afrique de l'Ouest",
+   "wikidata": {
+    "label": "Cap-Vert",
+    "P36": [
+     "Q3751"
+    ],
+    "P41": [
+     "Flag of Cape Verde (10-17).svg"
+    ],
+    "P3896": [
+     "Data:Cape Verde.map"
+    ]
+   }
+  },
+  {
+   "id": "Q298",
+   "name": "Chili",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Flag_of_Chile.svg/330px-Flag_of_Chile.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Chile.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Chile.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/cl.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Chile.map",
+    "credit": "Contour d'après Data:Chile.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Chile.map"
+   },
+   "capital": "Santiago",
+   "region": "Amérique du Sud",
+   "wikidata": {
+    "label": "Chili",
+    "P36": [
+     "Q2887"
+    ],
+    "P41": [
+     "Flag of Chile.svg"
+    ],
+    "P3896": [
+     "Data:Chile.map"
+    ]
+   }
+  },
+  {
+   "id": "Q148",
+   "name": "Chine",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/330px-Flag_of_the_People%27s_Republic_of_China.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_People%27s_Republic_of_China.svg",
+    "credit": "Zeng Liansong — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of the People's Republic of China.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/cn.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:China.map",
+    "credit": "Contour d'après Data:China.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:China.map"
+   },
+   "capital": "Pékin",
+   "region": "Asie de l'Est",
+   "wikidata": {
+    "label": "République populaire de Chine",
+    "P36": [
+     "Q956"
+    ],
+    "P41": [
+     "Flag of the People's Republic of China.svg"
+    ],
+    "P3896": [
+     "Data:China.map"
+    ]
+   }
+  },
+  {
+   "id": "Q229",
+   "name": "Chypre",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Flag_of_Cyprus.svg/330px-Flag_of_Cyprus.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Cyprus.svg",
+    "credit": "İsmet Güney , SVG by User:Vzb83~commonswiki — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Cyprus.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/cy.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Cyprus.map",
+    "credit": "Contour d'après Data:Cyprus.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Cyprus.map"
+   },
+   "capital": "Nicosie",
+   "region": "Europe du Sud",
+   "wikidata": {
+    "label": "Chypre",
+    "P36": [
+     "Q3856"
+    ],
+    "P41": [
+     "Flag of Cyprus.svg"
+    ],
+    "P3896": [
+     "Data:Cyprus.map"
+    ]
+   }
+  },
+  {
+   "id": "Q739",
+   "name": "Colombie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Colombia.svg/330px-Flag_of_Colombia.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Colombia.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Colombia.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/co.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Colombia.map",
+    "credit": "Contour d'après Data:Colombia.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Colombia.map"
+   },
+   "capital": "Bogota",
+   "region": "Amérique du Sud",
+   "wikidata": {
+    "label": "Colombie",
+    "P36": [
+     "Q2841"
+    ],
+    "P41": [
+     "Flag of Colombia.svg"
+    ],
+    "P3896": [
+     "Data:Colombia.map"
+    ]
+   }
+  },
+  {
+   "id": "Q970",
+   "name": "Comores",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Flag_of_the_Comoros.svg/330px-Flag_of_the_Comoros.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Comoros.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of the Comoros.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/km.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Comoros.map",
+    "credit": "Contour d'après Data:Comoros.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Comoros.map"
+   },
+   "capital": "Moroni",
+   "region": "Afrique de l'Est",
+   "wikidata": {
+    "label": "Comores",
+    "P36": [
+     "Q3901"
+    ],
+    "P41": [
+     "Flag of the Comoros.svg"
+    ],
+    "P3896": [
+     "Data:Comoros.map"
+    ]
+   }
+  },
+  {
+   "id": "Q423",
+   "name": "Corée du Nord",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_North_Korea_%28Naenara_Oct_2026%29.svg/330px-Flag_of_North_Korea_%28Naenara_Oct_2026%29.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_North_Korea_(Naenara_Oct_2026).svg",
+    "credit": "Original: Government of North Korea Vector: Victor Bing — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of North Korea (Naenara Oct 2026).svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/kp.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:North_Korea.map",
+    "credit": "Contour d'après Data:North Korea.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:North Korea.map"
+   },
+   "capital": "Pyongyang",
+   "region": "Asie de l'Est",
+   "wikidata": {
+    "label": "Corée du Nord",
+    "P36": [
+     "Q18808"
+    ],
+    "P41": [
+     "Flag of North Korea (Naenara Oct 2026).svg"
+    ],
+    "P3896": [
+     "Data:North Korea.map"
+    ]
+   }
+  },
+  {
+   "id": "Q884",
+   "name": "Corée du Sud",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Flag_of_South_Korea.svg/330px-Flag_of_South_Korea.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea.svg",
+    "credit": "Original: Government of the Republic of Korea Vector: Great Brightstar and others — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of South Korea.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/kr.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:South_Korea.map",
+    "credit": "Contour d'après Data:South Korea.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:South Korea.map"
+   },
+   "capital": "Séoul",
+   "region": "Asie de l'Est",
+   "wikidata": {
+    "label": "Corée du Sud",
+    "P36": [
+     "Q8684"
+    ],
+    "P41": [
+     "Flag of South Korea.svg"
+    ],
+    "P3896": [
+     "Data:South Korea.map"
+    ]
+   }
+  },
+  {
+   "id": "Q800",
+   "name": "Costa Rica",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Flag_of_Costa_Rica.svg/330px-Flag_of_Costa_Rica.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Costa_Rica.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Costa Rica.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/cr.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Costa_Rica.map",
+    "credit": "Contour d'après Data:Costa Rica.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Costa Rica.map"
+   },
+   "capital": "San José",
+   "region": "Amérique du Nord et centrale",
+   "wikidata": {
+    "label": "Costa Rica",
+    "P36": [
+     "Q3070"
+    ],
+    "P41": [
+     "Flag of Costa Rica.svg"
+    ],
+    "P3896": [
+     "Data:Costa Rica.map"
+    ]
+   }
+  },
+  {
+   "id": "Q1008",
+   "name": "Côte d'Ivoire",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_C%C3%B4te_d%27Ivoire.svg/330px-Flag_of_C%C3%B4te_d%27Ivoire.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_C%C3%B4te_d%27Ivoire.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Côte d'Ivoire.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ci.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Ivory_Coast.map",
+    "credit": "Contour d'après Data:Ivory Coast.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Ivory Coast.map"
+   },
+   "capital": "Yamoussoukro",
+   "region": "Afrique de l'Ouest",
+   "wikidata": {
+    "label": "Côte d'Ivoire",
+    "P36": [
+     "Q3768"
+    ],
+    "P41": [
+     "Flag of Côte d'Ivoire.svg"
+    ],
+    "P3896": [
+     "Data:Ivory Coast.map"
+    ]
+   }
+  },
+  {
+   "id": "Q224",
+   "name": "Croatie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Flag_of_Croatia.svg/330px-Flag_of_Croatia.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Croatia.svg",
+    "credit": "Nightstallion, Elephantus, Neoneo13, Denelson83, Rainman, R-41, Minestrone, Lupo, Zscout370, Ma Ga (based on Decision… — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Croatia.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/hr.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Croatia.map",
+    "credit": "Contour d'après Data:Croatia.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Croatia.map"
+   },
+   "capital": "Zagreb",
+   "region": "Europe du Sud",
+   "wikidata": {
+    "label": "Croatie",
+    "P36": [
+     "Q1435"
+    ],
+    "P41": [
+     "Flag of Croatia.svg"
+    ],
+    "P3896": [
+     "Data:Croatia.map"
+    ]
+   }
+  },
+  {
+   "id": "Q241",
+   "name": "Cuba",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Flag_of_Cuba.svg/330px-Flag_of_Cuba.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Cuba.svg",
+    "credit": "Miguel Teurbe Tolón and Narciso López — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Cuba.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/cu.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Cuba.map",
+    "credit": "Contour d'après Data:Cuba.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Cuba.map"
+   },
+   "capital": "La Havane",
+   "region": "Caraïbes",
+   "wikidata": {
+    "label": "Cuba",
+    "P36": [
+     "Q1563"
+    ],
+    "P41": [
+     "Flag of Cuba.svg"
+    ],
+    "P3896": [
+     "Data:Cuba.map"
+    ]
+   }
+  },
+  {
+   "id": "Q35",
+   "name": "Danemark",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Flag_of_Denmark.svg/330px-Flag_of_Denmark.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Denmark.svg",
+    "credit": "Madden and others — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Denmark.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/dk.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Denmark.map",
+    "credit": "Contour d'après Data:Denmark.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Denmark.map"
+   },
+   "capital": "Copenhague",
+   "region": "Europe du Nord",
+   "wikidata": {
+    "label": "Danemark",
+    "P36": [
+     "Q1748"
+    ],
+    "P41": [
+     "Flag of Denmark.svg"
+    ],
+    "P3896": [
+     "Data:Denmark.map"
+    ]
+   }
+  },
+  {
+   "id": "Q977",
+   "name": "Djibouti",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Flag_of_Djibouti.svg/330px-Flag_of_Djibouti.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Djibouti.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Djibouti.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/dj.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Djibouti.map",
+    "credit": "Contour d'après Data:Djibouti.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Djibouti.map"
+   },
+   "capital": "Djibouti",
+   "region": "Afrique de l'Est",
+   "wikidata": {
+    "label": "Djibouti",
+    "P36": [
+     "Q3604"
+    ],
+    "P41": [
+     "Flag of Djibouti.svg"
+    ],
+    "P3896": [
+     "Data:Djibouti.map"
+    ]
+   }
+  },
+  {
+   "id": "Q784",
+   "name": "Dominique",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Flag_of_Dominica.svg/330px-Flag_of_Dominica.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Dominica.svg",
+    "credit": "Alwin Bully — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Dominica.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/dm.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Dominica.map",
+    "credit": "Contour d'après Data:Dominica.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Dominica.map"
+   },
+   "capital": "Roseau",
+   "region": "Caraïbes",
+   "wikidata": {
+    "label": "Dominique",
+    "P36": [
+     "Q36281"
+    ],
+    "P41": [
+     "Flag of Dominica.svg"
+    ],
+    "P3896": [
+     "Data:Dominica.map"
+    ]
+   }
+  },
+  {
+   "id": "Q79",
+   "name": "Égypte",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Egypt.svg/330px-Flag_of_Egypt.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Egypt.svg",
+    "credit": "ErrrrrWhat — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Egypt.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/eg.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Egypt.map",
+    "credit": "Contour d'après Data:Egypt.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Egypt.map"
+   },
+   "capital": "Le Caire",
+   "region": "Afrique du Nord",
+   "wikidata": {
+    "label": "Égypte",
+    "P36": [
+     "Q85"
+    ],
+    "P41": [
+     "Flag of Egypt.svg"
+    ],
+    "P3896": [
+     "Data:Egypt.map"
+    ]
+   }
+  },
+  {
+   "id": "Q878",
+   "name": "Émirats arabes unis",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Flag_of_the_United_Arab_Emirates.svg/330px-Flag_of_the_United_Arab_Emirates.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Arab_Emirates.svg",
+    "credit": "Abdulla Mohammed Al Maainah — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of the United Arab Emirates.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ae.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:United_Arab_Emirates.map",
+    "credit": "Contour d'après Data:United Arab Emirates.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:United Arab Emirates.map"
+   },
+   "capital": "Abou Dabi",
+   "region": "Moyen-Orient",
+   "wikidata": {
+    "label": "Émirats arabes unis",
+    "P36": [
+     "Q1519"
+    ],
+    "P41": [
+     "Flag of the United Arab Emirates.svg"
+    ],
+    "P3896": [
+     "Data:United Arab Emirates.map"
+    ]
+   }
+  },
+  {
+   "id": "Q736",
+   "name": "Équateur",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Flag_of_Ecuador.svg/330px-Flag_of_Ecuador.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Ecuador.svg",
+    "credit": "President of the Republic of Ecuador, first uploaded by Denelson83 as Flag of Ecuador.svg, modifications by Husunqu, … — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Ecuador.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ec.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Ecuador.map",
+    "credit": "Contour d'après Data:Ecuador.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Ecuador.map"
+   },
+   "capital": "Quito",
+   "region": "Amérique du Sud",
+   "wikidata": {
+    "label": "Équateur",
+    "P36": [
+     "Q2900"
+    ],
+    "P41": [
+     "Flag of Ecuador.svg"
+    ],
+    "P3896": [
+     "Data:Ecuador.map"
+    ]
+   }
+  },
+  {
+   "id": "Q986",
+   "name": "Érythrée",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Flag_of_Eritrea.svg/330px-Flag_of_Eritrea.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Eritrea.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Eritrea.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/er.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Eritrea.map",
+    "credit": "Contour d'après Data:Eritrea.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Eritrea.map"
+   },
+   "capital": "Asmara",
+   "region": "Afrique de l'Est",
+   "wikidata": {
+    "label": "Érythrée",
+    "P36": [
+     "Q3642"
+    ],
+    "P41": [
+     "Flag of Eritrea.svg"
+    ],
+    "P3896": [
+     "Data:Eritrea.map"
+    ]
+   }
+  },
+  {
+   "id": "Q29",
+   "name": "Espagne",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Spain.svg/330px-Flag_of_Spain.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Spain.svg",
+    "credit": "RelShot 263 , Echando una mano ; earlier version was Pedro A. Gracia Fajardo, escudo de Manual de Imagen Instituciona… — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Spain.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/es.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Spain.map",
+    "credit": "Contour d'après Data:Spain.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Spain.map"
+   },
+   "capital": "Madrid",
+   "region": "Europe du Sud",
+   "wikidata": {
+    "label": "Espagne",
+    "P36": [
+     "Q2807"
+    ],
+    "P41": [
+     "Flag of Spain.svg"
+    ],
+    "P3896": [
+     "Data:Spain.map"
+    ]
+   }
+  },
+  {
+   "id": "Q191",
+   "name": "Estonie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Flag_of_Estonia.svg/330px-Flag_of_Estonia.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Estonia.svg",
+    "credit": "Auteur inconnu — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Estonia.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ee.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Estonia.map",
+    "credit": "Contour d'après Data:Estonia.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Estonia.map"
+   },
+   "capital": "Tallinn",
+   "region": "Europe du Nord",
+   "wikidata": {
+    "label": "Estonie",
+    "P36": [
+     "Q1770"
+    ],
+    "P41": [
+     "Flag of Estonia.svg"
+    ],
+    "P3896": [
+     "Data:Estonia.map"
+    ]
+   }
+  },
+  {
+   "id": "Q1050",
+   "name": "Eswatini",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Flag_of_Eswatini.svg/330px-Flag_of_Eswatini.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Eswatini.svg",
+    "credit": "Sobhuza II — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Eswatini.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/sz.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Eswatini.map",
+    "credit": "Contour d'après Data:Eswatini.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Eswatini.map"
+   },
+   "capital": "Mbabane",
+   "region": "Afrique australe",
+   "wikidata": {
+    "label": "Eswatini",
+    "P36": [
+     "Q101418",
+     "Q3904"
+    ],
+    "P41": [
+     "Flag of Eswatini.svg"
+    ],
+    "P3896": [
+     "Data:Eswatini.map"
+    ]
+   }
+  },
+  {
+   "id": "Q30",
+   "name": "États-Unis",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg/330px-Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(DDD-F-416E_specifications).svg",
+    "credit": "Vector file created by Dbenbenn , Zscout370 , Jacobolus , Indolences , and Technion . — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of the United States (DDD-F-416E specifications).svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/us.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:United_States.map",
+    "credit": "Contour d'après Data:United States.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:United States.map"
+   },
+   "capital": "Washington",
+   "region": "Amérique du Nord et centrale",
+   "wikidata": {
+    "label": "États-Unis",
+    "P36": [
+     "Q61"
+    ],
+    "P41": [
+     "Flag of the United States (DDD-F-416E specifications).svg"
+    ],
+    "P3896": [
+     "Data:United States.map"
+    ]
+   }
+  },
+  {
+   "id": "Q115",
+   "name": "Éthiopie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Flag_of_Ethiopia.svg/330px-Flag_of_Ethiopia.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Ethiopia.svg",
+    "credit": "Drawn by User:SKopp — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Ethiopia.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/et.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Ethiopia.map",
+    "credit": "Contour d'après Data:Ethiopia.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Ethiopia.map"
+   },
+   "capital": "Addis-Abeba",
+   "region": "Afrique de l'Est",
+   "wikidata": {
+    "label": "Éthiopie",
+    "P36": [
+     "Q3624"
+    ],
+    "P41": [
+     "Flag of Ethiopia.svg"
+    ],
+    "P3896": [
+     "Data:Ethiopia.map"
+    ]
+   }
+  },
+  {
+   "id": "Q712",
+   "name": "Fidji",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Fiji.svg/330px-Flag_of_Fiji.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Fiji.svg",
+    "credit": "Tessa Mackenzie — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Fiji.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/fj.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Fiji.map",
+    "credit": "Contour d'après Data:Fiji.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Fiji.map"
+   },
+   "capital": "Suva",
+   "region": "Océanie",
+   "wikidata": {
+    "label": "Fidji",
+    "P36": [
+     "Q38807"
+    ],
+    "P41": [
+     "Flag of Fiji.svg"
+    ],
+    "P3896": [
+     "Data:Fiji.map"
+    ]
+   }
+  },
+  {
+   "id": "Q33",
+   "name": "Finlande",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Finland.svg/330px-Flag_of_Finland.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Finland.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Finland.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/fi.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Finland.map",
+    "credit": "Contour d'après Data:Finland.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Finland.map"
+   },
+   "capital": "Helsinki",
+   "region": "Europe du Nord",
+   "wikidata": {
+    "label": "Finlande",
+    "P36": [
+     "Q1757"
+    ],
+    "P41": [
+     "Flag of Finland.svg"
+    ],
+    "P3896": [
+     "Data:Finland.map"
+    ]
+   }
+  },
+  {
+   "id": "Q142",
+   "name": "France",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/330px-Flag_of_France.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_France.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of France.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/fr.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:France.map",
+    "credit": "Contour d'après Data:France.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:France.map"
+   },
+   "capital": "Paris",
+   "region": "Europe de l'Ouest",
+   "wikidata": {
+    "label": "France",
+    "P36": [
+     "Q90"
+    ],
+    "P41": [
+     "Flag of France.svg"
+    ],
+    "P3896": [
+     "Data:France.map"
+    ]
+   }
+  },
+  {
+   "id": "Q1000",
+   "name": "Gabon",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Flag_of_Gabon.svg/330px-Flag_of_Gabon.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Gabon.svg",
+    "credit": "Léon Augé and Pierre Claver Eyeghe — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Gabon.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ga.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Gabon.map",
+    "credit": "Contour d'après Data:Gabon.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Gabon.map"
+   },
+   "capital": "Libreville",
+   "region": "Afrique centrale",
+   "wikidata": {
+    "label": "Gabon",
+    "P36": [
+     "Q3825"
+    ],
+    "P41": [
+     "Flag of Gabon.svg"
+    ],
+    "P3896": [
+     "Data:Gabon.map"
+    ]
+   }
+  },
+  {
+   "id": "Q1005",
+   "name": "Gambie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_The_Gambia.svg/330px-Flag_of_The_Gambia.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_The_Gambia.svg",
+    "credit": "Vzb83 i The source code of the previous SVG was invalid due to 39 errors. — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of The Gambia.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/gm.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:The_Gambia.map",
+    "credit": "Contour d'après Data:The Gambia.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:The Gambia.map"
+   },
+   "capital": "Banjul",
+   "region": "Afrique de l'Ouest",
+   "wikidata": {
+    "label": "Gambie",
+    "P36": [
+     "Q3726"
+    ],
+    "P41": [
+     "Flag of The Gambia.svg"
+    ],
+    "P3896": [
+     "Data:The Gambia.map"
+    ]
+   }
+  },
+  {
+   "id": "Q230",
+   "name": "Géorgie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Flag_of_Georgia.svg/330px-Flag_of_Georgia.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Georgia.svg",
+    "credit": "Last update by MapGrid SKopp — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Georgia.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ge.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Georgia.map",
+    "credit": "Contour d'après Data:Georgia.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Georgia.map"
+   },
+   "capital": "Tbilissi",
+   "region": "Asie centrale et Caucase",
+   "wikidata": {
+    "label": "Géorgie",
+    "P36": [
+     "Q994"
+    ],
+    "P41": [
+     "Flag of Georgia.svg"
+    ],
+    "P3896": [
+     "Data:Georgia.map"
+    ]
+   }
+  },
+  {
+   "id": "Q117",
+   "name": "Ghana",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Flag_of_Ghana.svg/330px-Flag_of_Ghana.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Ghana.svg",
+    "credit": "Theodosia Okoh — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Ghana.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/gh.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Ghana.map",
+    "credit": "Contour d'après Data:Ghana.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Ghana.map"
+   },
+   "capital": "Accra",
+   "region": "Afrique de l'Ouest",
+   "wikidata": {
+    "label": "Ghana",
+    "P36": [
+     "Q3761"
+    ],
+    "P41": [
+     "Flag of Ghana.svg"
+    ],
+    "P3896": [
+     "Data:Ghana.map"
+    ]
+   }
+  },
+  {
+   "id": "Q41",
+   "name": "Grèce",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_Greece.svg/330px-Flag_of_Greece.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Greece.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Greece.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/gr.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Greece.map",
+    "credit": "Contour d'après Data:Greece.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Greece.map"
+   },
+   "capital": "Athènes",
+   "region": "Europe du Sud",
+   "wikidata": {
+    "label": "Grèce",
+    "P36": [
+     "Q1524"
+    ],
+    "P41": [
+     "Flag of Greece.svg"
+    ],
+    "P3896": [
+     "Data:Greece.map"
+    ]
+   }
+  },
+  {
+   "id": "Q769",
+   "name": "Grenade",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Grenada.svg/330px-Flag_of_Grenada.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Grenada.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Grenada.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/gd.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Grenada.map",
+    "credit": "Contour d'après Data:Grenada.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Grenada.map"
+   },
+   "capital": "Saint-Georges",
+   "region": "Caraïbes",
+   "wikidata": {
+    "label": "Grenade",
+    "P36": [
+     "Q41547"
+    ],
+    "P41": [
+     "Flag of Grenada.svg"
+    ],
+    "P3896": [
+     "Data:Grenada.map"
+    ]
+   }
+  },
+  {
+   "id": "Q774",
+   "name": "Guatemala",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Flag_of_Guatemala.svg/330px-Flag_of_Guatemala.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Guatemala.svg",
+    "credit": "K21edgo — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Guatemala.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/gt.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Guatemala.map",
+    "credit": "Contour d'après Data:Guatemala.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Guatemala.map"
+   },
+   "capital": "Guatemala",
+   "region": "Amérique du Nord et centrale",
+   "wikidata": {
+    "label": "Guatemala",
+    "P36": [
+     "Q1555"
+    ],
+    "P41": [
+     "Flag of Guatemala.svg"
+    ],
+    "P3896": [
+     "Data:Guatemala.map"
+    ]
+   }
+  },
+  {
+   "id": "Q1006",
+   "name": "Guinée",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Flag_of_Guinea.svg/330px-Flag_of_Guinea.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Guinea.svg",
+    "credit": "Auteur inconnu — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Guinea.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/gn.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Guinea.map",
+    "credit": "Contour d'après Data:Guinea.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Guinea.map"
+   },
+   "capital": "Conakry",
+   "region": "Afrique de l'Ouest",
+   "wikidata": {
+    "label": "Guinée",
+    "P36": [
+     "Q3733"
+    ],
+    "P41": [
+     "Flag of Guinea.svg"
+    ],
+    "P3896": [
+     "Data:Guinea.map"
+    ]
+   }
+  },
+  {
+   "id": "Q983",
+   "name": "Guinée équatoriale",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Flag_of_Equatorial_Guinea.svg/330px-Flag_of_Equatorial_Guinea.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Equatorial_Guinea.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Equatorial Guinea.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/gq.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Equatorial_Guinea.map",
+    "credit": "Contour d'après Data:Equatorial Guinea.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Equatorial Guinea.map"
+   },
+   "capital": "Ciudad de la Paz",
+   "region": "Afrique centrale",
+   "wikidata": {
+    "label": "Guinée équatoriale",
+    "P36": [
+     "Q1140136"
+    ],
+    "P41": [
+     "Flag of Equatorial Guinea.svg"
+    ],
+    "P3896": [
+     "Data:Equatorial Guinea.map"
+    ]
+   }
+  },
+  {
+   "id": "Q1007",
+   "name": "Guinée-Bissau",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Flag_of_Guinea-Bissau.svg/330px-Flag_of_Guinea-Bissau.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Guinea-Bissau.svg",
+    "credit": "Auteur inconnu — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Guinea-Bissau.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/gw.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Guinea-Bissau.map",
+    "credit": "Contour d'après Data:Guinea-Bissau.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Guinea-Bissau.map"
+   },
+   "capital": "Bissau",
+   "region": "Afrique de l'Ouest",
+   "wikidata": {
+    "label": "Guinée-Bissau",
+    "P36": [
+     "Q3739"
+    ],
+    "P41": [
+     "Flag of Guinea-Bissau.svg"
+    ],
+    "P3896": [
+     "Data:Guinea-Bissau.map"
+    ]
+   }
+  },
+  {
+   "id": "Q734",
+   "name": "Guyana",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Flag_of_Guyana.svg/330px-Flag_of_Guyana.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Guyana.svg",
+    "credit": "Whitney Smith — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Guyana.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/gy.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Guyana.map",
+    "credit": "Contour d'après Data:Guyana.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Guyana.map"
+   },
+   "capital": "Georgetown",
+   "region": "Amérique du Sud",
+   "wikidata": {
+    "label": "Guyana",
+    "P36": [
+     "Q10717"
+    ],
+    "P41": [
+     "Flag of Guyana.svg"
+    ],
+    "P3896": [
+     "Data:Guyana.map"
+    ]
+   }
+  },
+  {
+   "id": "Q790",
+   "name": "Haïti",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Flag_of_Haiti.svg/330px-Flag_of_Haiti.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Haiti.svg",
+    "credit": "(colours and size changes of the now deleted versions) Madden , Vzb83 , Denelson83 , Chanheigeorge , Zscout370 and Ni… — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Haiti.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ht.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Haiti.map",
+    "credit": "Contour d'après Data:Haiti.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Haiti.map"
+   },
+   "capital": "Port-au-Prince",
+   "region": "Caraïbes",
+   "wikidata": {
+    "label": "Haïti",
+    "P36": [
+     "Q34261"
+    ],
+    "P41": [
+     "Flag of Haiti.svg"
+    ],
+    "P3896": [
+     "Data:Haiti.map"
+    ]
+   }
+  },
+  {
+   "id": "Q783",
+   "name": "Honduras",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Flag_of_Honduras_%281949%E2%80%932022%2C_2026%E2%80%93present%29.svg/330px-Flag_of_Honduras_%281949%E2%80%932022%2C_2026%E2%80%93present%29.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Honduras_(1949%E2%80%932022,_2026%E2%80%93present).svg",
+    "credit": "Kes47 — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Honduras (1949–2022, 2026–present).svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/hn.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Honduras.map",
+    "credit": "Contour d'après Data:Honduras.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Honduras.map"
+   },
+   "capital": "Tegucigalpa",
+   "region": "Amérique du Nord et centrale",
+   "wikidata": {
+    "label": "Honduras",
+    "P36": [
+     "Q3238"
+    ],
+    "P41": [
+     "Flag of Honduras (1949–2022, 2026–present).svg"
+    ],
+    "P3896": [
+     "Data:Honduras.map"
+    ]
+   }
+  },
+  {
+   "id": "Q28",
+   "name": "Hongrie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Flag_of_Hungary.svg/330px-Flag_of_Hungary.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Hungary.svg",
+    "credit": "SKopp — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Hungary.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/hu.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Hungary.map",
+    "credit": "Contour d'après Data:Hungary.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Hungary.map"
+   },
+   "capital": "Budapest",
+   "region": "Europe de l'Est",
+   "wikidata": {
+    "label": "Hongrie",
+    "P36": [
+     "Q1781"
+    ],
+    "P41": [
+     "Flag of Hungary.svg"
+    ],
+    "P3896": [
+     "Data:Hungary.map"
+    ]
+   }
+  },
+  {
+   "id": "Q709",
+   "name": "Îles Marshall",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Flag_of_the_Marshall_Islands.svg/330px-Flag_of_the_Marshall_Islands.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Marshall_Islands.svg",
+    "credit": "No machine-readable author provided. SKopp assumed (based on copyright claims). — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of the Marshall Islands.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/mh.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Marshall_Islands.map",
+    "credit": "Contour d'après Data:Marshall Islands.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Marshall Islands.map"
+   },
+   "capital": "Majuro",
+   "region": "Océanie",
+   "wikidata": {
+    "label": "Îles Marshall",
+    "P36": [
+     "Q12919"
+    ],
+    "P41": [
+     "Flag of the Marshall Islands.svg"
+    ],
+    "P3896": [
+     "Data:Marshall Islands.map"
+    ]
+   }
+  },
+  {
+   "id": "Q685",
+   "name": "Îles Salomon",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Flag_of_the_Solomon_Islands.svg/330px-Flag_of_the_Solomon_Islands.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Solomon_Islands.svg",
+    "credit": "User:SKopp — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of the Solomon Islands.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/sb.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Solomon_Islands.map",
+    "credit": "Contour d'après Data:Solomon Islands.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Solomon Islands.map"
+   },
+   "capital": "Honiara",
+   "region": "Océanie",
+   "wikidata": {
+    "label": "Îles Salomon",
+    "P36": [
+     "Q40921"
+    ],
+    "P41": [
+     "Flag of the Solomon Islands.svg"
+    ],
+    "P3896": [
+     "Data:Solomon Islands.map"
+    ]
+   }
+  },
+  {
+   "id": "Q668",
+   "name": "Inde",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_India.svg/330px-Flag_of_India.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_India.svg",
+    "credit": "Government of India — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of India.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/in.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:India_outline.map",
+    "credit": "Contour d'après Data:India outline.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:India outline.map"
+   },
+   "capital": "New Delhi",
+   "region": "Asie du Sud",
+   "wikidata": {
+    "label": "Inde",
+    "P36": [
+     "Q987"
+    ],
+    "P41": [
+     "Flag of India.svg"
+    ],
+    "P3896": [
+     "Data:India outline.map"
+    ]
+   }
+  },
+  {
+   "id": "Q252",
+   "name": "Indonésie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Indonesia.svg/330px-Flag_of_Indonesia.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Indonesia.svg",
+    "credit": "Jayakatwang — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Indonesia.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/id.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Indonesia.map",
+    "credit": "Contour d'après Data:Indonesia.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Indonesia.map"
+   },
+   "capital": "Jakarta",
+   "region": "Asie du Sud-Est",
+   "wikidata": {
+    "label": "Indonésie",
+    "P36": [
+     "Q3630"
+    ],
+    "P41": [
+     "Flag of Indonesia.svg"
+    ],
+    "P3896": [
+     "Data:Indonesia.map"
+    ]
+   }
+  },
+  {
+   "id": "Q796",
+   "name": "Irak",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Flag_of_Iraq.svg/330px-Flag_of_Iraq.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Iraq.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Iraq.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/iq.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Iraq.map",
+    "credit": "Contour d'après Data:Iraq.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Iraq.map"
+   },
+   "capital": "Bagdad",
+   "region": "Moyen-Orient",
+   "wikidata": {
+    "label": "Irak",
+    "P36": [
+     "Q1530"
+    ],
+    "P41": [
+     "Flag of Iraq.svg"
+    ],
+    "P3896": [
+     "Data:Iraq.map"
+    ]
+   }
+  },
+  {
+   "id": "Q794",
+   "name": "Iran",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Flag_of_Iran.svg/330px-Flag_of_Iran.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Iran.svg",
+    "credit": "SVG file: SiBr 4 Designer: Hamid Nadimi Construction: ISIRI — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Iran.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ir.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Iran.map",
+    "credit": "Contour d'après Data:Iran.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Iran.map"
+   },
+   "capital": "Téhéran",
+   "region": "Moyen-Orient",
+   "wikidata": {
+    "label": "Iran",
+    "P36": [
+     "Q3616"
+    ],
+    "P41": [
+     "Flag of Iran.svg"
+    ],
+    "P3896": [
+     "Data:Iran.map"
+    ]
+   }
+  },
+  {
+   "id": "Q27",
+   "name": "Irlande",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Flag_of_Ireland.svg/330px-Flag_of_Ireland.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Ireland.svg",
+    "credit": "Éire — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Ireland.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ie.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Ireland.map",
+    "credit": "Contour d'après Data:Ireland.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Ireland.map"
+   },
+   "capital": "Dublin",
+   "region": "Europe de l'Ouest",
+   "wikidata": {
+    "label": "Irlande",
+    "P36": [
+     "Q1761"
+    ],
+    "P41": [
+     "Flag of Ireland.svg"
+    ],
+    "P3896": [
+     "Data:Ireland.map"
+    ]
+   }
+  },
+  {
+   "id": "Q189",
+   "name": "Islande",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Flag_of_Iceland.svg/330px-Flag_of_Iceland.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Iceland.svg",
+    "credit": "Original: Matthías Þórðarson Vector: Árni Dagur and Magasjukur2 — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Iceland.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/is.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Iceland.map",
+    "credit": "Contour d'après Data:Iceland.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Iceland.map"
+   },
+   "capital": "Reykjavik",
+   "region": "Europe du Nord",
+   "wikidata": {
+    "label": "Islande",
+    "P36": [
+     "Q1764"
+    ],
+    "P41": [
+     "Flag of Iceland.svg"
+    ],
+    "P3896": [
+     "Data:Iceland.map"
+    ]
+   }
+  },
+  {
+   "id": "Q801",
+   "name": "Israël",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Flag_of_Israel.svg/330px-Flag_of_Israel.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Israel.svg",
+    "credit": "Israel Belkind and Fanny Abramovitch (original) “The Provisional Council of State Proclamation of the Flag of the Sta… — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Israel.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/il.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Israel.map",
+    "credit": "Contour d'après Data:Israel.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Israel.map"
+   },
+   "capital": "Jérusalem",
+   "region": "Moyen-Orient",
+   "wikidata": {
+    "label": "Israël",
+    "P36": [
+     "Q1218"
+    ],
+    "P41": [
+     "Flag of Israel.svg"
+    ],
+    "P3896": [
+     "Data:Israel.map"
+    ]
+   }
+  },
+  {
+   "id": "Q38",
+   "name": "Italie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Flag_of_Italy.svg/330px-Flag_of_Italy.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Italy.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Italy.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/it.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Italia.map",
+    "credit": "Contour d'après Data:Italia.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Italia.map"
+   },
+   "capital": "Rome",
+   "region": "Europe du Sud",
+   "wikidata": {
+    "label": "Italie",
+    "P36": [
+     "Q220"
+    ],
+    "P41": [
+     "Flag of Italy.svg"
+    ],
+    "P3896": [
+     "Data:Italia.map"
+    ]
+   }
+  },
+  {
+   "id": "Q766",
+   "name": "Jamaïque",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Flag_of_Jamaica.svg/330px-Flag_of_Jamaica.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Jamaica.svg",
+    "credit": "The SVG code is valid . This vector image was created with Inkscape by SKopp , and then manually edited by Zscout370 … — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Jamaica.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/jm.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Jamaica.map",
+    "credit": "Contour d'après Data:Jamaica.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Jamaica.map"
+   },
+   "capital": "Kingston",
+   "region": "Caraïbes",
+   "wikidata": {
+    "label": "Jamaïque",
+    "P36": [
+     "Q34692"
+    ],
+    "P41": [
+     "Flag of Jamaica.svg"
+    ],
+    "P3896": [
+     "Data:Jamaica.map"
+    ]
+   }
+  },
+  {
+   "id": "Q17",
+   "name": "Japon",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Flag_of_Japan.svg/330px-Flag_of_Japan.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Japan.svg",
+    "credit": "Various — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Japan.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/jp.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Japan.map",
+    "credit": "Contour d'après Data:Japan.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Japan.map"
+   },
+   "capital": "Tokyo",
+   "region": "Asie de l'Est",
+   "wikidata": {
+    "label": "Japon",
+    "P36": [
+     "Q1490"
+    ],
+    "P41": [
+     "Flag of Japan.svg"
+    ],
+    "P3896": [
+     "Data:Japan.map"
+    ]
+   }
+  },
+  {
+   "id": "Q810",
+   "name": "Jordanie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Flag_of_Jordan.svg/330px-Flag_of_Jordan.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Jordan.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Jordan.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/jo.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Jordan.map",
+    "credit": "Contour d'après Data:Jordan.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Jordan.map"
+   },
+   "capital": "Amman",
+   "region": "Moyen-Orient",
+   "wikidata": {
+    "label": "Jordanie",
+    "P36": [
+     "Q3805"
+    ],
+    "P41": [
+     "Flag of Jordan.svg"
+    ],
+    "P3896": [
+     "Data:Jordan.map"
+    ]
+   }
+  },
+  {
+   "id": "Q232",
+   "name": "Kazakhstan",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Flag_of_Kazakhstan.svg/330px-Flag_of_Kazakhstan.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Kazakhstan.svg",
+    "credit": "Shaken Niyazbekop — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Kazakhstan.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/kz.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Kazakhstan.map",
+    "credit": "Contour d'après Data:Kazakhstan.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Kazakhstan.map"
+   },
+   "capital": "Astana",
+   "region": "Asie centrale et Caucase",
+   "wikidata": {
+    "label": "Kazakhstan",
+    "P36": [
+     "Q1520"
+    ],
+    "P41": [
+     "Flag of Kazakhstan.svg"
+    ],
+    "P3896": [
+     "Data:Kazakhstan.map"
+    ]
+   }
+  },
+  {
+   "id": "Q114",
+   "name": "Kenya",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Flag_of_Kenya.svg/330px-Flag_of_Kenya.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Kenya.svg",
+    "credit": "User:Pumbaa80 — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Kenya.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ke.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Kenya.map",
+    "credit": "Contour d'après Data:Kenya.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Kenya.map"
+   },
+   "capital": "Nairobi",
+   "region": "Afrique de l'Est",
+   "wikidata": {
+    "label": "Kenya",
+    "P36": [
+     "Q3870"
+    ],
+    "P41": [
+     "Flag of Kenya.svg"
+    ],
+    "P3896": [
+     "Data:Kenya.map"
+    ]
+   }
+  },
+  {
+   "id": "Q813",
+   "name": "Kirghizistan",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Flag_of_Kyrgyzstan.svg/330px-Flag_of_Kyrgyzstan.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Kyrgyzstan.svg",
+    "credit": "Shakiev N.T., Primov U.B. — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Kyrgyzstan.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/kg.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Kyrgyzstan.map",
+    "credit": "Contour d'après Data:Kyrgyzstan.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Kyrgyzstan.map"
+   },
+   "capital": "Bichkek",
+   "region": "Asie centrale et Caucase",
+   "wikidata": {
+    "label": "Kirghizistan",
+    "P36": [
+     "Q9361"
+    ],
+    "P41": [
+     "Flag of Kyrgyzstan.svg"
+    ],
+    "P3896": [
+     "Data:Kyrgyzstan.map"
+    ]
+   }
+  },
+  {
+   "id": "Q710",
+   "name": "Kiribati",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Flag_of_Kiribati.svg/330px-Flag_of_Kiribati.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Kiribati.svg",
+    "credit": "User:Hanzlan — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Kiribati.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ki.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Kiribati.map",
+    "credit": "Contour d'après Data:Kiribati.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Kiribati.map"
+   },
+   "capital": "Tarawa-Sud",
+   "region": "Océanie",
+   "wikidata": {
+    "label": "Kiribati",
+    "P36": [
+     "Q131233"
+    ],
+    "P41": [
+     "Flag of Kiribati.svg"
+    ],
+    "P3896": [
+     "Data:Kiribati.map"
+    ]
+   }
+  },
+  {
+   "id": "Q1246",
+   "name": "Kosovo",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Flag_of_Kosovo.svg/330px-Flag_of_Kosovo.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Kosovo.svg",
+    "credit": "Cradel (current version), earlier version by Ningyou — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Kosovo.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/xk.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Kosovo.map",
+    "credit": "Contour d'après Data:Kosovo.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Kosovo.map"
+   },
+   "capital": "Pristina",
+   "region": "Europe du Sud",
+   "wikidata": {
+    "label": "Kosovo",
+    "P36": [
+     "Q25270"
+    ],
+    "P41": [
+     "Flag of Kosovo.svg"
+    ],
+    "P3896": [
+     "Data:Kosovo.map"
+    ]
+   }
+  },
+  {
+   "id": "Q817",
+   "name": "Koweït",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Flag_of_Kuwait.svg/330px-Flag_of_Kuwait.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Kuwait.svg",
+    "credit": "Auteur inconnu — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Kuwait.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/kw.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Kuwait.map",
+    "credit": "Contour d'après Data:Kuwait.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Kuwait.map"
+   },
+   "capital": "Koweït",
+   "region": "Moyen-Orient",
+   "wikidata": {
+    "label": "Koweït",
+    "P36": [
+     "Q35178"
+    ],
+    "P41": [
+     "Flag of Kuwait.svg"
+    ],
+    "P3896": [
+     "Data:Kuwait.map"
+    ]
+   }
+  },
+  {
+   "id": "Q819",
+   "name": "Laos",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Flag_of_Laos.svg/330px-Flag_of_Laos.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Laos.svg",
+    "credit": "SKopp — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Laos.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/la.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Laos.map",
+    "credit": "Contour d'après Data:Laos.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Laos.map"
+   },
+   "capital": "Vientiane",
+   "region": "Asie du Sud-Est",
+   "wikidata": {
+    "label": "Laos",
+    "P36": [
+     "Q9326"
+    ],
+    "P41": [
+     "Flag of Laos.svg"
+    ],
+    "P3896": [
+     "Data:Laos.map"
+    ]
+   }
+  },
+  {
+   "id": "Q1013",
+   "name": "Lesotho",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Flag_of_Lesotho.svg/330px-Flag_of_Lesotho.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Lesotho.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Lesotho.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ls.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Lesotho.map",
+    "credit": "Contour d'après Data:Lesotho.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Lesotho.map"
+   },
+   "capital": "Maseru",
+   "region": "Afrique australe",
+   "wikidata": {
+    "label": "Lesotho",
+    "P36": [
+     "Q3909"
+    ],
+    "P41": [
+     "Flag of Lesotho.svg"
+    ],
+    "P3896": [
+     "Data:Lesotho.map"
+    ]
+   }
+  },
+  {
+   "id": "Q211",
+   "name": "Lettonie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Flag_of_Latvia.svg/330px-Flag_of_Latvia.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Latvia.svg",
+    "credit": "Original: Ansis Cīrulis Vector: SKopp — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Latvia.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/lv.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Latvia.map",
+    "credit": "Contour d'après Data:Latvia.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Latvia.map"
+   },
+   "capital": "Riga",
+   "region": "Europe du Nord",
+   "wikidata": {
+    "label": "Lettonie",
+    "P36": [
+     "Q1773"
+    ],
+    "P41": [
+     "Flag of Latvia.svg"
+    ],
+    "P3896": [
+     "Data:Latvia.map"
+    ]
+   }
+  },
+  {
+   "id": "Q822",
+   "name": "Liban",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Flag_of_Lebanon.svg/330px-Flag_of_Lebanon.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Lebanon.svg",
+    "credit": "Henri Pharaon — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Lebanon.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/lb.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Lebanon.map",
+    "credit": "Contour d'après Data:Lebanon.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Lebanon.map"
+   },
+   "capital": "Beyrouth",
+   "region": "Moyen-Orient",
+   "wikidata": {
+    "label": "Liban",
+    "P36": [
+     "Q3820"
+    ],
+    "P41": [
+     "Flag of Lebanon.svg"
+    ],
+    "P3896": [
+     "Data:Lebanon.map"
+    ]
+   }
+  },
+  {
+   "id": "Q1014",
+   "name": "Liberia",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Flag_of_Liberia.svg/330px-Flag_of_Liberia.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Liberia.svg",
+    "credit": "Government of Liberia — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Liberia.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/lr.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Liberia.map",
+    "credit": "Contour d'après Data:Liberia.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Liberia.map"
+   },
+   "capital": "Monrovia",
+   "region": "Afrique de l'Ouest",
+   "wikidata": {
+    "label": "Liberia",
+    "P36": [
+     "Q3748"
+    ],
+    "P41": [
+     "Flag of Liberia.svg"
+    ],
+    "P3896": [
+     "Data:Liberia.map"
+    ]
+   }
+  },
+  {
+   "id": "Q1016",
+   "name": "Libye",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Libya.svg/330px-Flag_of_Libya.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Libya.svg",
+    "credit": "Various The SVG code is valid . This vector image was created with a text editor . — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Libya.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ly.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Libya.map",
+    "credit": "Contour d'après Data:Libya.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Libya.map"
+   },
+   "capital": "Tripoli",
+   "region": "Afrique du Nord",
+   "wikidata": {
+    "label": "Libye",
+    "P36": [
+     "Q3579"
+    ],
+    "P41": [
+     "Flag of Libya.svg"
+    ],
+    "P3896": [
+     "Data:Libya.map"
+    ]
+   }
+  },
+  {
+   "id": "Q347",
+   "name": "Liechtenstein",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Flag_of_Liechtenstein.svg/330px-Flag_of_Liechtenstein.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Liechtenstein.svg",
+    "credit": "Mnmazur and others — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Liechtenstein.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/li.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Liechtenstein.map",
+    "credit": "Contour d'après Data:Liechtenstein.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Liechtenstein.map"
+   },
+   "capital": "Vaduz",
+   "region": "Europe de l'Ouest",
+   "wikidata": {
+    "label": "Liechtenstein",
+    "P36": [
+     "Q1844"
+    ],
+    "P41": [
+     "Flag of Liechtenstein.svg"
+    ],
+    "P3896": [
+     "Data:Liechtenstein.map"
+    ]
+   }
+  },
+  {
+   "id": "Q37",
+   "name": "Lituanie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Lithuania.svg/330px-Flag_of_Lithuania.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Lithuania.svg",
+    "credit": "Original: Jonas Basanavičius, Tadas Daugirdas and Antanas Žmuidzinavičius Vector: SKopp The SVG code is valid . This … — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Lithuania.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/lt.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Lithuania.map",
+    "credit": "Contour d'après Data:Lithuania.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Lithuania.map"
+   },
+   "capital": "Vilnius",
+   "region": "Europe du Nord",
+   "wikidata": {
+    "label": "Lituanie",
+    "P36": [
+     "Q216"
+    ],
+    "P41": [
+     "Flag of Lithuania.svg"
+    ],
+    "P3896": [
+     "Data:Lithuania.map"
+    ]
+   }
+  },
+  {
+   "id": "Q32",
+   "name": "Luxembourg",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Flag_of_Luxembourg.svg/330px-Flag_of_Luxembourg.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Luxembourg.svg",
+    "credit": "Drawn by User:SKopp — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Luxembourg.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/lu.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:LuxembourgCountry.map",
+    "credit": "Contour d'après Data:LuxembourgCountry.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:LuxembourgCountry.map"
+   },
+   "capital": "Luxembourg",
+   "region": "Europe de l'Ouest",
+   "wikidata": {
+    "label": "Luxembourg",
+    "P36": [
+     "Q1842"
+    ],
+    "P41": [
+     "Flag of Luxembourg.svg"
+    ],
+    "P3896": [
+     "Data:LuxembourgCountry.map"
+    ]
+   }
+  },
+  {
+   "id": "Q221",
+   "name": "Macédoine du Nord",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Flag_of_North_Macedonia.svg/330px-Flag_of_North_Macedonia.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_North_Macedonia.svg",
+    "credit": "User:SKopp , redrawn by User:Gabbe — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of North Macedonia.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/mk.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Macedonia.map",
+    "credit": "Contour d'après Data:Macedonia.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Macedonia.map"
+   },
+   "capital": "Skopje",
+   "region": "Europe du Sud",
+   "wikidata": {
+    "label": "Macédoine du Nord",
+    "P36": [
+     "Q384"
+    ],
+    "P41": [
+     "Flag of North Macedonia.svg"
+    ],
+    "P3896": [
+     "Data:Macedonia.map"
+    ]
+   }
+  },
+  {
+   "id": "Q1019",
+   "name": "Madagascar",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Madagascar.svg/330px-Flag_of_Madagascar.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Madagascar.svg",
+    "credit": "Auteur inconnu — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Madagascar.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/mg.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Madagascar.map",
+    "credit": "Contour d'après Data:Madagascar.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Madagascar.map"
+   },
+   "capital": "Antananarivo",
+   "region": "Afrique de l'Est",
+   "wikidata": {
+    "label": "Madagascar",
+    "P36": [
+     "Q3915"
+    ],
+    "P41": [
+     "Flag of Madagascar.svg"
+    ],
+    "P3896": [
+     "Data:Madagascar.map"
+    ]
+   }
+  },
+  {
+   "id": "Q833",
+   "name": "Malaisie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Flag_of_Malaysia.svg/330px-Flag_of_Malaysia.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Malaysia.svg",
+    "credit": "MapGrid (old version SKopp , Zscout370 and Ranking Update ) — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Malaysia.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/my.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Malaysia.map",
+    "credit": "Contour d'après Data:Malaysia.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Malaysia.map"
+   },
+   "capital": "Kuala Lumpur",
+   "region": "Asie du Sud-Est",
+   "wikidata": {
+    "label": "Malaisie",
+    "P36": [
+     "Q1865"
+    ],
+    "P41": [
+     "Flag of Malaysia.svg"
+    ],
+    "P3896": [
+     "Data:Malaysia.map"
+    ]
+   }
+  },
+  {
+   "id": "Q1020",
+   "name": "Malawi",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Flag_of_Malawi.svg/330px-Flag_of_Malawi.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Malawi.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Malawi.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/mw.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Malawi.map",
+    "credit": "Contour d'après Data:Malawi.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Malawi.map"
+   },
+   "capital": "Lilongwe",
+   "region": "Afrique de l'Est",
+   "wikidata": {
+    "label": "Malawi",
+    "P36": [
+     "Q3876"
+    ],
+    "P41": [
+     "Flag of Malawi.svg"
+    ],
+    "P3896": [
+     "Data:Malawi.map"
+    ]
+   }
+  },
+  {
+   "id": "Q826",
+   "name": "Maldives",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Flag_of_Maldives.svg/330px-Flag_of_Maldives.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Maldives.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Maldives.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/mv.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Maldives.map",
+    "credit": "Contour d'après Data:Maldives.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Maldives.map"
+   },
+   "capital": "Malé",
+   "region": "Asie du Sud",
+   "wikidata": {
+    "label": "Maldives",
+    "P36": [
+     "Q9347"
+    ],
+    "P41": [
+     "Flag of Maldives.svg"
+    ],
+    "P3896": [
+     "Data:Maldives.map"
+    ]
+   }
+  },
+  {
+   "id": "Q912",
+   "name": "Mali",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Flag_of_Mali.svg/330px-Flag_of_Mali.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Mali.svg",
+    "credit": "SKopp — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Mali.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ml.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Mali.map",
+    "credit": "Contour d'après Data:Mali.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Mali.map"
+   },
+   "capital": "Bamako",
+   "region": "Afrique de l'Ouest",
+   "wikidata": {
+    "label": "Mali",
+    "P36": [
+     "Q3703"
+    ],
+    "P41": [
+     "Flag of Mali.svg"
+    ],
+    "P3896": [
+     "Data:Mali.map"
+    ]
+   }
+  },
+  {
+   "id": "Q233",
+   "name": "Malte",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Flag_of_Malta.svg/330px-Flag_of_Malta.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Malta.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Malta.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/mt.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Malta.map",
+    "credit": "Contour d'après Data:Malta.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Malta.map"
+   },
+   "capital": "La Valette",
+   "region": "Europe du Sud",
+   "wikidata": {
+    "label": "Malte",
+    "P36": [
+     "Q23800"
+    ],
+    "P41": [
+     "Flag of Malta.svg"
+    ],
+    "P3896": [
+     "Data:Malta.map"
+    ]
+   }
+  },
+  {
+   "id": "Q1028",
+   "name": "Maroc",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Flag_of_Morocco.svg/330px-Flag_of_Morocco.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Morocco.svg",
+    "credit": "Denelson83 , Zscout370 — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Morocco.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ma.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Morocco.map",
+    "credit": "Contour d'après Data:Morocco.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Morocco.map"
+   },
+   "capital": "Rabat",
+   "region": "Afrique du Nord",
+   "wikidata": {
+    "label": "Maroc",
+    "P36": [
+     "Q3551"
+    ],
+    "P41": [
+     "Flag of Morocco.svg"
+    ],
+    "P3896": [
+     "Data:Morocco.map"
+    ]
+   }
+  },
+  {
+   "id": "Q1027",
+   "name": "Maurice",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_Mauritius.svg/330px-Flag_of_Mauritius.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Mauritius.svg",
+    "credit": "Zscout370 — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Mauritius.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/mu.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Mauritius.map",
+    "credit": "Contour d'après Data:Mauritius.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Mauritius.map"
+   },
+   "capital": "Port-Louis",
+   "region": "Afrique de l'Est",
+   "wikidata": {
+    "label": "Maurice",
+    "P36": [
+     "Q3929"
+    ],
+    "P41": [
+     "Flag of Mauritius.svg"
+    ],
+    "P3896": [
+     "Data:Mauritius.map"
+    ]
+   }
+  },
+  {
+   "id": "Q1025",
+   "name": "Mauritanie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Flag_of_Mauritania.svg/330px-Flag_of_Mauritania.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Mauritania.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Mauritania.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/mr.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Mauritania.map",
+    "credit": "Contour d'après Data:Mauritania.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Mauritania.map"
+   },
+   "capital": "Nouakchott",
+   "region": "Afrique de l'Ouest",
+   "wikidata": {
+    "label": "Mauritanie",
+    "P36": [
+     "Q3688"
+    ],
+    "P41": [
+     "Flag of Mauritania.svg"
+    ],
+    "P3896": [
+     "Data:Mauritania.map"
+    ]
+   }
+  },
+  {
+   "id": "Q96",
+   "name": "Mexique",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/330px-Flag_of_Mexico.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Mexico.svg",
+    "credit": "Omar Alejandro Covarrubias Neri , 9 April 2006. Based on the 1968 arms by Francisco Eppens Helguera and Juan Manuel G… — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Mexico.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/mx.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Mexico.map",
+    "credit": "Contour d'après Data:Mexico.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Mexico.map"
+   },
+   "capital": "Mexico",
+   "region": "Amérique du Nord et centrale",
+   "wikidata": {
+    "label": "Mexique",
+    "P36": [
+     "Q1489"
+    ],
+    "P41": [
+     "Flag of Mexico.svg"
+    ],
+    "P3896": [
+     "Data:Mexico.map"
+    ]
+   }
+  },
+  {
+   "id": "Q702",
+   "name": "Micronésie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Flag_of_the_Federated_States_of_Micronesia.svg/330px-Flag_of_the_Federated_States_of_Micronesia.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Federated_States_of_Micronesia.svg",
+    "credit": "Auteur inconnu — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of the Federated States of Micronesia.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/fm.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Federated_States_of_Micronesia.map",
+    "credit": "Contour d'après Data:Federated States of Micronesia.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Federated States of Micronesia.map"
+   },
+   "capital": "Palikir",
+   "region": "Océanie",
+   "wikidata": {
+    "label": "États fédérés de Micronésie",
+    "P36": [
+     "Q42751"
+    ],
+    "P41": [
+     "Flag of the Federated States of Micronesia.svg"
+    ],
+    "P3896": [
+     "Data:Federated States of Micronesia.map"
+    ]
+   }
+  },
+  {
+   "id": "Q217",
+   "name": "Moldavie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Flag_of_Moldova.svg/330px-Flag_of_Moldova.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Moldova.svg",
+    "credit": "Gheorghe Vrabie — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Moldova.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/md.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Moldova.map",
+    "credit": "Contour d'après Data:Moldova.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Moldova.map"
+   },
+   "capital": "Chișinău",
+   "region": "Europe de l'Est",
+   "wikidata": {
+    "label": "Moldavie",
+    "P36": [
+     "Q21197"
+    ],
+    "P41": [
+     "Flag of Moldova.svg"
+    ],
+    "P3896": [
+     "Data:Moldova.map"
+    ]
+   }
+  },
+  {
+   "id": "Q235",
+   "name": "Monaco",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Flag_of_Monaco.svg/330px-Flag_of_Monaco.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Monaco.svg",
+    "credit": "Drawn by User:SKopp — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Monaco.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/mc.svg",
+    "source": "https://commons.wikimedia.org/wiki/Monaco.map",
+    "credit": "Contour d'après Monaco.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Monaco.map"
+   },
+   "capital": "Monaco",
+   "region": "Europe de l'Ouest",
+   "wikidata": {
+    "label": "Monaco",
+    "P36": [
+     "Q235"
+    ],
+    "P41": [
+     "Flag of Monaco.svg"
+    ],
+    "P3896": [
+     "Data:Monaco/Monaco.map"
+    ]
+   }
+  },
+  {
+   "id": "Q711",
+   "name": "Mongolie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Flag_of_Mongolia.svg/330px-Flag_of_Mongolia.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Mongolia.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Mongolia.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/mn.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:MN.map",
+    "credit": "Contour d'après Data:MN.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:MN.map"
+   },
+   "capital": "Oulan-Bator",
+   "region": "Asie de l'Est",
+   "wikidata": {
+    "label": "Mongolie",
+    "P36": [
+     "Q23430"
+    ],
+    "P41": [
+     "Flag of Mongolia.svg"
+    ],
+    "P3896": [
+     "Data:MN.map"
+    ]
+   }
+  },
+  {
+   "id": "Q236",
+   "name": "Monténégro",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Flag_of_Montenegro.svg/330px-Flag_of_Montenegro.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Montenegro.svg",
+    "credit": "B1mbo , Froztbyte , Great Brightstar — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Montenegro.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/me.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Montenegro.map",
+    "credit": "Contour d'après Data:Montenegro.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Montenegro.map"
+   },
+   "capital": "Podgorica",
+   "region": "Europe du Sud",
+   "wikidata": {
+    "label": "Monténégro",
+    "P36": [
+     "Q23564"
+    ],
+    "P41": [
+     "Flag of Montenegro.svg"
+    ],
+    "P3896": [
+     "Data:Montenegro.map"
+    ]
+   }
+  },
+  {
+   "id": "Q1029",
+   "name": "Mozambique",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Flag_of_Mozambique.svg/330px-Flag_of_Mozambique.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Mozambique.svg",
+    "credit": "FRELIMO — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Mozambique.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/mz.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Mozambique.map",
+    "credit": "Contour d'après Data:Mozambique.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Mozambique.map"
+   },
+   "capital": "Maputo",
+   "region": "Afrique de l'Est",
+   "wikidata": {
+    "label": "Mozambique",
+    "P36": [
+     "Q3889"
+    ],
+    "P41": [
+     "Flag of Mozambique.svg"
+    ],
+    "P3896": [
+     "Data:Mozambique.map"
+    ]
+   }
+  },
+  {
+   "id": "Q1030",
+   "name": "Namibie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Flag_of_Namibia.svg/330px-Flag_of_Namibia.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Namibia.svg",
+    "credit": "SVG by Vzb83~commonswiki et al. — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Namibia.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/na.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Namibia.map",
+    "credit": "Contour d'après Data:Namibia.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Namibia.map"
+   },
+   "capital": "Windhoek",
+   "region": "Afrique australe",
+   "wikidata": {
+    "label": "Namibie",
+    "P36": [
+     "Q3935"
+    ],
+    "P41": [
+     "Flag of Namibia.svg"
+    ],
+    "P3896": [
+     "Data:Namibia.map"
+    ]
+   }
+  },
+  {
+   "id": "Q697",
+   "name": "Nauru",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Flag_of_Nauru.svg/330px-Flag_of_Nauru.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Nauru.svg",
+    "credit": "User:Skimel — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Nauru.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/nr.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Nauru.map",
+    "credit": "Contour d'après Data:Nauru.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Nauru.map"
+   },
+   "capital": "Yaren",
+   "region": "Océanie",
+   "wikidata": {
+    "label": "Nauru",
+    "P36": [
+     "Q31026"
+    ],
+    "P41": [
+     "Flag of Nauru.svg"
+    ],
+    "P3896": [
+     "Data:Nauru.map"
+    ]
+   }
+  },
+  {
+   "id": "Q837",
+   "name": "Népal",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Flag_of_Nepal.svg/330px-Flag_of_Nepal.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Nepal.svg",
+    "credit": "Drawn by Pumbaa80 , Achim1999 — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Nepal.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/np.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Nepal.map",
+    "credit": "Contour d'après Data:Nepal.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Nepal.map"
+   },
+   "capital": "Katmandou",
+   "region": "Asie du Sud",
+   "wikidata": {
+    "label": "Népal",
+    "P36": [
+     "Q3037"
+    ],
+    "P41": [
+     "Flag of Nepal.svg"
+    ],
+    "P3896": [
+     "Data:Nepal.map"
+    ]
+   }
+  },
+  {
+   "id": "Q811",
+   "name": "Nicaragua",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Flag_of_Nicaragua.svg/330px-Flag_of_Nicaragua.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Nicaragua.svg",
+    "credit": "C records — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Nicaragua.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ni.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Nicaragua.map",
+    "credit": "Contour d'après Data:Nicaragua.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Nicaragua.map"
+   },
+   "capital": "Managua",
+   "region": "Amérique du Nord et centrale",
+   "wikidata": {
+    "label": "Nicaragua",
+    "P36": [
+     "Q131546626"
+    ],
+    "P41": [
+     "Flag of Nicaragua.svg"
+    ],
+    "P3896": [
+     "Data:Nicaragua.map"
+    ]
+   }
+  },
+  {
+   "id": "Q1032",
+   "name": "Niger",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Flag_of_Niger.svg/330px-Flag_of_Niger.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Niger.svg",
+    "credit": "Made by: Philippe Verdy User:verdy_p , see also fr:Utilisateur:verdy_p . — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Niger.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ne.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Niger.map",
+    "credit": "Contour d'après Data:Niger.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Niger.map"
+   },
+   "capital": "Niamey",
+   "region": "Afrique de l'Ouest",
+   "wikidata": {
+    "label": "Niger",
+    "P36": [
+     "Q3674"
+    ],
+    "P41": [
+     "Flag of Niger.svg"
+    ],
+    "P3896": [
+     "Data:Niger.map"
+    ]
+   }
+  },
+  {
+   "id": "Q1033",
+   "name": "Nigeria",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Flag_of_Nigeria.svg/330px-Flag_of_Nigeria.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Nigeria.svg",
+    "credit": "Jon Harald Søby . — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Nigeria.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ng.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Nigeria.map",
+    "credit": "Contour d'après Data:Nigeria.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Nigeria.map"
+   },
+   "capital": "Abuja",
+   "region": "Afrique de l'Ouest",
+   "wikidata": {
+    "label": "Nigeria",
+    "P36": [
+     "Q3787"
+    ],
+    "P41": [
+     "Flag of Nigeria.svg"
+    ],
+    "P3896": [
+     "Data:Nigeria.map"
+    ]
+   }
+  },
+  {
+   "id": "Q20",
+   "name": "Norvège",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Norway.svg/330px-Flag_of_Norway.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Norway.svg",
+    "credit": "Original: Fredrik Meltzer Vector: Gutten på Hemsen — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Norway.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/no.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Norway.map",
+    "credit": "Contour d'après Data:Norway.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Norway.map"
+   },
+   "capital": "Oslo",
+   "region": "Europe du Nord",
+   "wikidata": {
+    "label": "Norvège",
+    "P36": [
+     "Q585"
+    ],
+    "P41": [
+     "Flag of Norway.svg"
+    ],
+    "P3896": [
+     "Data:Norway.map"
+    ]
+   }
+  },
+  {
+   "id": "Q664",
+   "name": "Nouvelle-Zélande",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Flag_of_New_Zealand.svg/330px-Flag_of_New_Zealand.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_New_Zealand.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of New Zealand.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/nz.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:New_Zealand.map",
+    "credit": "Contour d'après Data:New Zealand.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:New Zealand.map"
+   },
+   "capital": "Wellington",
+   "region": "Océanie",
+   "wikidata": {
+    "label": "Nouvelle-Zélande",
+    "P36": [
+     "Q23661"
+    ],
+    "P41": [
+     "Flag of New Zealand.svg"
+    ],
+    "P3896": [
+     "Data:New Zealand.map"
+    ]
+   }
+  },
+  {
+   "id": "Q842",
+   "name": "Oman",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Flag_of_Oman.svg/330px-Flag_of_Oman.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Oman.svg",
+    "credit": "Contributeurs Wikimedia Commons — OGL-om 1.0, via Wikimedia Commons",
+    "license": "OGL-om 1.0",
+    "file": "Flag of Oman.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/om.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Oman.map",
+    "credit": "Contour d'après Data:Oman.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Oman.map"
+   },
+   "capital": "Mascate",
+   "region": "Moyen-Orient",
+   "wikidata": {
+    "label": "Oman",
+    "P36": [
+     "Q3826"
+    ],
+    "P41": [
+     "Flag of Oman.svg"
+    ],
+    "P3896": [
+     "Data:Oman.map"
+    ]
+   }
+  },
+  {
+   "id": "Q1036",
+   "name": "Ouganda",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Flag_of_Uganda.svg/330px-Flag_of_Uganda.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Uganda.svg",
+    "credit": "tobias — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Uganda.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ug.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Uganda.map",
+    "credit": "Contour d'après Data:Uganda.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Uganda.map"
+   },
+   "capital": "Kampala",
+   "region": "Afrique de l'Est",
+   "wikidata": {
+    "label": "Ouganda",
+    "P36": [
+     "Q3894"
+    ],
+    "P41": [
+     "Flag of Uganda.svg"
+    ],
+    "P3896": [
+     "Data:Uganda.map"
+    ]
+   }
+  },
+  {
+   "id": "Q265",
+   "name": "Ouzbékistan",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Flag_of_Uzbekistan.svg/330px-Flag_of_Uzbekistan.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Uzbekistan.svg",
+    "credit": "Farhod Yoʻldoshev — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Uzbekistan.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/uz.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Uzbekistan.map",
+    "credit": "Contour d'après Data:Uzbekistan.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Uzbekistan.map"
+   },
+   "capital": "Tachkent",
+   "region": "Asie centrale et Caucase",
+   "wikidata": {
+    "label": "Ouzbékistan",
+    "P36": [
+     "Q269"
+    ],
+    "P41": [
+     "Flag of Uzbekistan.svg"
+    ],
+    "P3896": [
+     "Data:Uzbekistan.map"
+    ]
+   }
+  },
+  {
+   "id": "Q843",
+   "name": "Pakistan",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Flag_of_Pakistan.svg/330px-Flag_of_Pakistan.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Pakistan.svg",
+    "credit": "User:Zscout370 — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Pakistan.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/pk.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Pakistan.map",
+    "credit": "Contour d'après Data:Pakistan.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Pakistan.map"
+   },
+   "capital": "Islamabad",
+   "region": "Asie du Sud",
+   "wikidata": {
+    "label": "Pakistan",
+    "P36": [
+     "Q1362"
+    ],
+    "P41": [
+     "Flag of Pakistan.svg"
+    ],
+    "P3896": [
+     "Data:Pakistan.map"
+    ]
+   }
+  },
+  {
+   "id": "Q695",
+   "name": "Palaos",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Palau.svg/330px-Flag_of_Palau.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Palau.svg",
+    "credit": "Original: John Blau Skebong Vector: Nightstallion — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Palau.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/pw.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Palau.map",
+    "credit": "Contour d'après Data:Palau.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Palau.map"
+   },
+   "capital": "Ngerulmud",
+   "region": "Océanie",
+   "wikidata": {
+    "label": "Palaos",
+    "P36": [
+     "Q515229"
+    ],
+    "P41": [
+     "Flag of Palau.svg"
+    ],
+    "P3896": [
+     "Data:Palau.map"
+    ]
+   }
+  },
+  {
+   "id": "Q219060",
+   "name": "Palestine",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Flag_of_Palestine.svg/330px-Flag_of_Palestine.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Palestine.svg",
+    "credit": "Orionist , previous versions by Makaristos , Mysid , etc. — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Palestine.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ps.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Palestinian_territories.map",
+    "credit": "Contour d'après Data:Palestinian territories.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Palestinian territories.map"
+   },
+   "capital": "Ramallah",
+   "region": "Moyen-Orient",
+   "wikidata": {
+    "label": "État de Palestine",
+    "P36": [
+     "Q158119",
+     "Q212938"
+    ],
+    "P41": [
+     "Flag of Palestine.svg"
+    ],
+    "P3896": [
+     "Data:Palestinian territories.map"
+    ]
+   }
+  },
+  {
+   "id": "Q804",
+   "name": "Panama",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Flag_of_Panama.svg/330px-Flag_of_Panama.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Panama.svg",
+    "credit": "Zscout370 et al. — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Panama.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/pa.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Panama.map",
+    "credit": "Contour d'après Data:Panama.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Panama.map"
+   },
+   "capital": "Panama",
+   "region": "Amérique du Nord et centrale",
+   "wikidata": {
+    "label": "Panama",
+    "P36": [
+     "Q3306"
+    ],
+    "P41": [
+     "Flag of Panama.svg"
+    ],
+    "P3896": [
+     "Data:Panama.map"
+    ]
+   }
+  },
+  {
+   "id": "Q691",
+   "name": "Papouasie-Nouvelle-Guinée",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Flag_of_Papua_New_Guinea.svg/330px-Flag_of_Papua_New_Guinea.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Papua_New_Guinea.svg",
+    "credit": "User:Nightstallion — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Papua New Guinea.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/pg.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Papua_New_Guinea.map",
+    "credit": "Contour d'après Data:Papua New Guinea.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Papua New Guinea.map"
+   },
+   "capital": "Port Moresby",
+   "region": "Océanie",
+   "wikidata": {
+    "label": "Papouasie-Nouvelle-Guinée",
+    "P36": [
+     "Q36526"
+    ],
+    "P41": [
+     "Flag of Papua New Guinea.svg"
+    ],
+    "P3896": [
+     "Data:Papua New Guinea.map"
+    ]
+   }
+  },
+  {
+   "id": "Q733",
+   "name": "Paraguay",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Flag_of_Paraguay.svg/330px-Flag_of_Paraguay.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Paraguay.svg",
+    "credit": "Republica del Paraguay — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Paraguay.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/py.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Paraguay.map",
+    "credit": "Contour d'après Data:Paraguay.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Paraguay.map"
+   },
+   "capital": "Asuncion",
+   "region": "Amérique du Sud",
+   "wikidata": {
+    "label": "Paraguay",
+    "P36": [
+     "Q2933"
+    ],
+    "P41": [
+     "Flag of Paraguay.svg"
+    ],
+    "P3896": [
+     "Data:Paraguay.map"
+    ]
+   }
+  },
+  {
+   "id": "Q29999",
+   "name": "Pays-Bas",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Flag_of_the_Netherlands.svg/330px-Flag_of_the_Netherlands.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Netherlands.svg",
+    "credit": "Zscout370 — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of the Netherlands.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/nl.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Nederland.map",
+    "credit": "Contour d'après Data:Nederland.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Nederland.map"
+   },
+   "capital": "Amsterdam",
+   "region": "Europe de l'Ouest",
+   "wikidata": {
+    "label": "Royaume des Pays-Bas",
+    "P36": [
+     "Q727"
+    ],
+    "P41": [
+     "Flag of the Netherlands.svg"
+    ],
+    "P3896": [
+     "Data:Nederland.map"
+    ]
+   }
+  },
+  {
+   "id": "Q419",
+   "name": "Pérou",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Flag_of_Peru.svg/330px-Flag_of_Peru.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Peru.svg",
+    "credit": "David Benbennick — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Peru.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/pe.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Peru.map",
+    "credit": "Contour d'après Data:Peru.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Peru.map"
+   },
+   "capital": "Lima",
+   "region": "Amérique du Sud",
+   "wikidata": {
+    "label": "Pérou",
+    "P36": [
+     "Q2868"
+    ],
+    "P41": [
+     "Flag of Peru.svg"
+    ],
+    "P3896": [
+     "Data:Peru.map"
+    ]
+   }
+  },
+  {
+   "id": "Q928",
+   "name": "Philippines",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Flag_of_the_Philippines.svg/330px-Flag_of_the_Philippines.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Philippines.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of the Philippines.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ph.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Philippines.map",
+    "credit": "Contour d'après Data:Philippines.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Philippines.map"
+   },
+   "capital": "Manille",
+   "region": "Asie du Sud-Est",
+   "wikidata": {
+    "label": "Philippines",
+    "P36": [
+     "Q1461"
+    ],
+    "P41": [
+     "Flag of the Philippines.svg"
+    ],
+    "P3896": [
+     "Data:Philippines.map"
+    ]
+   }
+  },
+  {
+   "id": "Q36",
+   "name": "Pologne",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Flag_of_Poland.svg/330px-Flag_of_Poland.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Poland.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Poland.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/pl.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Poland.map",
+    "credit": "Contour d'après Data:Poland.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Poland.map"
+   },
+   "capital": "Varsovie",
+   "region": "Europe de l'Est",
+   "wikidata": {
+    "label": "Pologne",
+    "P36": [
+     "Q270"
+    ],
+    "P41": [
+     "Flag of Poland.svg"
+    ],
+    "P3896": [
+     "Data:Poland.map"
+    ]
+   }
+  },
+  {
+   "id": "Q45",
+   "name": "Portugal",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Flag_of_Portugal_%28official%29.svg/330px-Flag_of_Portugal_%28official%29.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Portugal_(official).svg",
+    "credit": "Original: Columbano Bordalo Pinheiro Vector: Vítor Luís Rodrigues, António Martins-Tuválkin — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Portugal (official).svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/pt.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Portugal.map",
+    "credit": "Contour d'après Data:Portugal.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Portugal.map"
+   },
+   "capital": "Lisbonne",
+   "region": "Europe du Sud",
+   "wikidata": {
+    "label": "Portugal",
+    "P36": [
+     "Q597"
+    ],
+    "P41": [
+     "Flag of Portugal (official).svg"
+    ],
+    "P3896": [
+     "Data:Portugal.map"
+    ]
+   }
+  },
+  {
+   "id": "Q846",
+   "name": "Qatar",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Flag_of_Qatar.svg/330px-Flag_of_Qatar.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Qatar.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Qatar.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/qa.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Qatar.map",
+    "credit": "Contour d'après Data:Qatar.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Qatar.map"
+   },
+   "capital": "Doha",
+   "region": "Moyen-Orient",
+   "wikidata": {
+    "label": "Qatar",
+    "P36": [
+     "Q3861"
+    ],
+    "P41": [
+     "Flag of Qatar.svg"
+    ],
+    "P3896": [
+     "Data:Qatar.map"
+    ]
+   }
+  },
+  {
+   "id": "Q929",
+   "name": "République centrafricaine",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Flag_of_the_Central_African_Republic.svg/330px-Flag_of_the_Central_African_Republic.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Central_African_Republic.svg",
+    "credit": "Barthélemy Boganda — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of the Central African Republic.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/cf.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Central_African_Republic.map",
+    "credit": "Contour d'après Data:Central African Republic.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Central African Republic.map"
+   },
+   "capital": "Bangui",
+   "region": "Afrique centrale",
+   "wikidata": {
+    "label": "République centrafricaine",
+    "P36": [
+     "Q3832"
+    ],
+    "P41": [
+     "Flag of the Central African Republic.svg"
+    ],
+    "P3896": [
+     "Data:Central African Republic.map"
+    ]
+   }
+  },
+  {
+   "id": "Q974",
+   "name": "République démocratique du Congo",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Flag_of_the_Democratic_Republic_of_the_Congo.svg/330px-Flag_of_the_Democratic_Republic_of_the_Congo.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Democratic_Republic_of_the_Congo.svg",
+    "credit": "Nightstallion — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of the Democratic Republic of the Congo.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/cd.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:DR_Congo.map",
+    "credit": "Contour d'après Data:DR Congo.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:DR Congo.map"
+   },
+   "capital": "Kinshasa",
+   "region": "Afrique centrale",
+   "wikidata": {
+    "label": "République démocratique du Congo",
+    "P36": [
+     "Q3838"
+    ],
+    "P41": [
+     "Flag of the Democratic Republic of the Congo.svg"
+    ],
+    "P3896": [
+     "Data:DR Congo.map"
+    ]
+   }
+  },
+  {
+   "id": "Q786",
+   "name": "République dominicaine",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_the_Dominican_Republic.svg/330px-Flag_of_the_Dominican_Republic.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Dominican_Republic.svg",
+    "credit": "Juan Pablo Duarte — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of the Dominican Republic.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/do.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Dominican_Republic.map",
+    "credit": "Contour d'après Data:Dominican Republic.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Dominican Republic.map"
+   },
+   "capital": "Saint-Domingue",
+   "region": "Caraïbes",
+   "wikidata": {
+    "label": "République dominicaine",
+    "P36": [
+     "Q34820"
+    ],
+    "P41": [
+     "Flag of the Dominican Republic.svg"
+    ],
+    "P3896": [
+     "Data:Dominican Republic.map"
+    ]
+   }
+  },
+  {
+   "id": "Q971",
+   "name": "République du Congo",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Flag_of_the_Republic_of_the_Congo.svg/330px-Flag_of_the_Republic_of_the_Congo.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_the_Congo.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of the Republic of the Congo.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/cg.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Republic_of_Congo.map",
+    "credit": "Contour d'après Data:Republic of Congo.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Republic of Congo.map"
+   },
+   "capital": "Brazzaville",
+   "region": "Afrique centrale",
+   "wikidata": {
+    "label": "République du Congo",
+    "P36": [
+     "Q3844"
+    ],
+    "P41": [
+     "Flag of the Republic of the Congo.svg"
+    ],
+    "P3896": [
+     "Data:Republic of Congo.map"
+    ]
+   }
+  },
+  {
+   "id": "Q218",
+   "name": "Roumanie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Flag_of_Romania.svg/330px-Flag_of_Romania.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Romania.svg",
+    "credit": "AdiJapan — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Romania.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ro.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Romania.map",
+    "credit": "Contour d'après Data:Romania.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Romania.map"
+   },
+   "capital": "Bucarest",
+   "region": "Europe de l'Est",
+   "wikidata": {
+    "label": "Roumanie",
+    "P36": [
+     "Q19660"
+    ],
+    "P41": [
+     "Flag of Romania.svg"
+    ],
+    "P3896": [
+     "Data:Romania.map"
+    ]
+   }
+  },
+  {
+   "id": "Q145",
+   "name": "Royaume-Uni",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_the_United_Kingdom_%283-5%29.svg/330px-Flag_of_the_United_Kingdom_%283-5%29.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom_(3-5).svg",
+    "credit": "Original: Acts of Union 1800 Vector: Yaddah — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of the United Kingdom (3-5).svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/gb.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:United_Kingdom.map",
+    "credit": "Contour d'après Data:United Kingdom.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:United Kingdom.map"
+   },
+   "capital": "Londres",
+   "region": "Europe de l'Ouest",
+   "wikidata": {
+    "label": "Royaume-Uni",
+    "P36": [
+     "Q84"
+    ],
+    "P41": [
+     "Flag of the United Kingdom (3-5).svg"
+    ],
+    "P3896": [
+     "Data:United Kingdom.map"
+    ]
+   }
+  },
+  {
+   "id": "Q159",
+   "name": "Russie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Flag_of_Russia.svg/330px-Flag_of_Russia.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Russia.svg",
+    "credit": "Peter the Great — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Russia.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ru.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Russia.map",
+    "credit": "Contour d'après Data:Russia.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Russia.map"
+   },
+   "capital": "Moscou",
+   "region": "Europe de l'Est",
+   "wikidata": {
+    "label": "Russie",
+    "P36": [
+     "Q649"
+    ],
+    "P41": [
+     "Flag of Russia.svg"
+    ],
+    "P3896": [
+     "Data:Russia.map"
+    ]
+   }
+  },
+  {
+   "id": "Q1037",
+   "name": "Rwanda",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Flag_of_Rwanda.svg/330px-Flag_of_Rwanda.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Rwanda.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Rwanda.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/rw.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Rwanda.map",
+    "credit": "Contour d'après Data:Rwanda.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Rwanda.map"
+   },
+   "capital": "Kigali",
+   "region": "Afrique de l'Est",
+   "wikidata": {
+    "label": "Rwanda",
+    "P36": [
+     "Q3859"
+    ],
+    "P41": [
+     "Flag of Rwanda.svg"
+    ],
+    "P3896": [
+     "Data:Rwanda.map"
+    ]
+   }
+  },
+  {
+   "id": "Q763",
+   "name": "Saint-Christophe-et-Niévès",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Saint_Kitts_and_Nevis.svg/330px-Flag_of_Saint_Kitts_and_Nevis.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Kitts_and_Nevis.svg",
+    "credit": "Edrice Lewis — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Saint Kitts and Nevis.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/kn.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Saint_Kitts_and_Nevis.map",
+    "credit": "Contour d'après Data:Saint Kitts and Nevis.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Saint Kitts and Nevis.map"
+   },
+   "capital": "Basseterre",
+   "region": "Caraïbes",
+   "wikidata": {
+    "label": "Saint-Christophe-et-Niévès",
+    "P36": [
+     "Q41295"
+    ],
+    "P41": [
+     "Flag of Saint Kitts and Nevis.svg"
+    ],
+    "P3896": [
+     "Data:Saint Kitts and Nevis.map"
+    ]
+   }
+  },
+  {
+   "id": "Q238",
+   "name": "Saint-Marin",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Flag_of_San_Marino.svg/330px-Flag_of_San_Marino.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_San_Marino.svg",
+    "credit": "Zscout370 — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of San Marino.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/sm.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:San_Marino.map",
+    "credit": "Contour d'après Data:San Marino.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:San Marino.map"
+   },
+   "capital": "Saint-Marin",
+   "region": "Europe du Sud",
+   "wikidata": {
+    "label": "Saint-Marin",
+    "P36": [
+     "Q1848"
+    ],
+    "P41": [
+     "Flag of San Marino.svg"
+    ],
+    "P3896": [
+     "Data:San Marino.map"
+    ]
+   }
+  },
+  {
+   "id": "Q757",
+   "name": "Saint-Vincent-et-les-Grenadines",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Flag_of_Saint_Vincent_and_the_Grenadines.svg/330px-Flag_of_Saint_Vincent_and_the_Grenadines.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Vincent_and_the_Grenadines.svg",
+    "credit": "No machine-readable author provided. SKopp assumed (based on copyright claims). — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Saint Vincent and the Grenadines.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/vc.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Saint_Vincent.map",
+    "credit": "Contour d'après Data:Saint Vincent.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Saint Vincent.map"
+   },
+   "capital": "Kingstown",
+   "region": "Caraïbes",
+   "wikidata": {
+    "label": "Saint-Vincent-et-les-Grenadines",
+    "P36": [
+     "Q41474"
+    ],
+    "P41": [
+     "Flag of Saint Vincent and the Grenadines.svg"
+    ],
+    "P3896": [
+     "Data:Saint Vincent.map"
+    ]
+   }
+  },
+  {
+   "id": "Q760",
+   "name": "Sainte-Lucie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Saint_Lucia.svg/330px-Flag_of_Saint_Lucia.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Lucia.svg",
+    "credit": "Dunstan St Omer — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Saint Lucia.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/lc.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Saint_Lucia.map",
+    "credit": "Contour d'après Data:Saint Lucia.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Saint Lucia.map"
+   },
+   "capital": "Castries",
+   "region": "Caraïbes",
+   "wikidata": {
+    "label": "Sainte-Lucie",
+    "P36": [
+     "Q41699"
+    ],
+    "P41": [
+     "Flag of Saint Lucia.svg"
+    ],
+    "P3896": [
+     "Data:Saint Lucia.map"
+    ]
+   }
+  },
+  {
+   "id": "Q792",
+   "name": "Salvador",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Flag_of_El_Salvador.svg/330px-Flag_of_El_Salvador.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_El_Salvador.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of El Salvador.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/sv.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:El_Salvador.map",
+    "credit": "Contour d'après Data:El Salvador.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:El Salvador.map"
+   },
+   "capital": "San Salvador",
+   "region": "Amérique du Nord et centrale",
+   "wikidata": {
+    "label": "Salvador",
+    "P36": [
+     "Q3110"
+    ],
+    "P41": [
+     "Flag of El Salvador.svg"
+    ],
+    "P3896": [
+     "Data:El Salvador.map"
+    ]
+   }
+  },
+  {
+   "id": "Q683",
+   "name": "Samoa",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Flag_of_Samoa.svg/330px-Flag_of_Samoa.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Samoa.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Samoa.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ws.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Samoa.map",
+    "credit": "Contour d'après Data:Samoa.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Samoa.map"
+   },
+   "capital": "Apia",
+   "region": "Océanie",
+   "wikidata": {
+    "label": "Samoa",
+    "P36": [
+     "Q36260"
+    ],
+    "P41": [
+     "Flag of Samoa.svg"
+    ],
+    "P3896": [
+     "Data:Samoa.map"
+    ]
+   }
+  },
+  {
+   "id": "Q1039",
+   "name": "Sao Tomé-et-Principe",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Flag_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe.svg/330px-Flag_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of São Tomé and Príncipe.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/st.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Sao_Tome_and_Principe.map",
+    "credit": "Contour d'après Data:Sao Tome and Principe.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Sao Tome and Principe.map"
+   },
+   "capital": "São Tomé",
+   "region": "Afrique centrale",
+   "wikidata": {
+    "label": "Sao Tomé-et-Principe",
+    "P36": [
+     "Q3932"
+    ],
+    "P41": [
+     "Flag of São Tomé and Príncipe.svg"
+    ],
+    "P3896": [
+     "Data:Sao Tome and Principe.map"
+    ]
+   }
+  },
+  {
+   "id": "Q1041",
+   "name": "Sénégal",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Flag_of_Senegal.svg/330px-Flag_of_Senegal.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Senegal.svg",
+    "credit": "Original upload by Nightstallion — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Senegal.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/sn.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Senegal.map",
+    "credit": "Contour d'après Data:Senegal.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Senegal.map"
+   },
+   "capital": "Dakar",
+   "region": "Afrique de l'Ouest",
+   "wikidata": {
+    "label": "Sénégal",
+    "P36": [
+     "Q3718"
+    ],
+    "P41": [
+     "Flag of Senegal.svg"
+    ],
+    "P3896": [
+     "Data:Senegal.map"
+    ]
+   }
+  },
+  {
+   "id": "Q403",
+   "name": "Serbie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Flag_of_Serbia.svg/330px-Flag_of_Serbia.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Serbia.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Serbia.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/rs.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Serbia.map",
+    "credit": "Contour d'après Data:Serbia.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Serbia.map"
+   },
+   "capital": "Belgrade",
+   "region": "Europe du Sud",
+   "wikidata": {
+    "label": "Serbie",
+    "P36": [
+     "Q3711"
+    ],
+    "P41": [
+     "Flag of Serbia.svg"
+    ],
+    "P3896": [
+     "Data:Serbia.map"
+    ]
+   }
+  },
+  {
+   "id": "Q1042",
+   "name": "Seychelles",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Seychelles.svg/330px-Flag_of_Seychelles.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Seychelles.svg",
+    "credit": "User:Vxb83 — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Seychelles.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/sc.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Seychelles.map",
+    "credit": "Contour d'après Data:Seychelles.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Seychelles.map"
+   },
+   "capital": "Victoria",
+   "region": "Afrique de l'Est",
+   "wikidata": {
+    "label": "Seychelles",
+    "P36": [
+     "Q3940"
+    ],
+    "P41": [
+     "Flag of Seychelles.svg"
+    ],
+    "P3896": [
+     "Data:Seychelles.map"
+    ]
+   }
+  },
+  {
+   "id": "Q1044",
+   "name": "Sierra Leone",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Flag_of_Sierra_Leone.svg/330px-Flag_of_Sierra_Leone.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Sierra_Leone.svg",
+    "credit": "Zscout370 — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Sierra Leone.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/sl.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Sierra_Leone.map",
+    "credit": "Contour d'après Data:Sierra Leone.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Sierra Leone.map"
+   },
+   "capital": "Freetown",
+   "region": "Afrique de l'Ouest",
+   "wikidata": {
+    "label": "Sierra Leone",
+    "P36": [
+     "Q3780"
+    ],
+    "P41": [
+     "Flag of Sierra Leone.svg"
+    ],
+    "P3896": [
+     "Data:Sierra Leone.map"
+    ]
+   }
+  },
+  {
+   "id": "Q334",
+   "name": "Singapour",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Singapore.svg/330px-Flag_of_Singapore.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Singapore.svg",
+    "credit": "Original: Government of Singapore Vector: Zscout370 — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Singapore.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/sg.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Singapore.map",
+    "credit": "Contour d'après Data:Singapore.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Singapore.map"
+   },
+   "capital": "Singapour",
+   "region": "Asie du Sud-Est",
+   "wikidata": {
+    "label": "Singapour",
+    "P36": [
+     "Q334"
+    ],
+    "P41": [
+     "Flag of Singapore.svg"
+    ],
+    "P3896": [
+     "Data:Singapore.map"
+    ]
+   }
+  },
+  {
+   "id": "Q214",
+   "name": "Slovaquie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Flag_of_Slovakia.svg/330px-Flag_of_Slovakia.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Slovakia.svg",
+    "credit": "Original: Ladislav Čisárik and Ladislav Vrtel Vector: SKopp — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Slovakia.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/sk.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Slovakia.map",
+    "credit": "Contour d'après Data:Slovakia.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Slovakia.map"
+   },
+   "capital": "Bratislava",
+   "region": "Europe de l'Est",
+   "wikidata": {
+    "label": "Slovaquie",
+    "P36": [
+     "Q1780"
+    ],
+    "P41": [
+     "Flag of Slovakia.svg"
+    ],
+    "P3896": [
+     "Data:Slovakia.map"
+    ]
+   }
+  },
+  {
+   "id": "Q215",
+   "name": "Slovénie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Flag_of_Slovenia.svg/330px-Flag_of_Slovenia.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Slovenia.svg",
+    "credit": "Original: Marko Pogačnik Vector: Achim1999 — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Slovenia.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/si.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Slovenia.map",
+    "credit": "Contour d'après Data:Slovenia.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Slovenia.map"
+   },
+   "capital": "Ljubljana",
+   "region": "Europe du Sud",
+   "wikidata": {
+    "label": "Slovénie",
+    "P36": [
+     "Q437"
+    ],
+    "P41": [
+     "Flag of Slovenia.svg"
+    ],
+    "P3896": [
+     "Data:Slovenia.map"
+    ]
+   }
+  },
+  {
+   "id": "Q1045",
+   "name": "Somalie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Flag_of_Somalia.svg/330px-Flag_of_Somalia.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Somalia.svg",
+    "credit": "see upload history — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Somalia.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/so.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Somalia.map",
+    "credit": "Contour d'après Data:Somalia.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Somalia.map"
+   },
+   "capital": "Mogadiscio",
+   "region": "Afrique de l'Est",
+   "wikidata": {
+    "label": "Somalie",
+    "P36": [
+     "Q2449"
+    ],
+    "P41": [
+     "Flag of Somalia.svg"
+    ],
+    "P3896": [
+     "Data:Somalia.map"
+    ]
+   }
+  },
+  {
+   "id": "Q1049",
+   "name": "Soudan",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Flag_of_Sudan.svg/330px-Flag_of_Sudan.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Sudan.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Sudan.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/sd.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Sudan.map",
+    "credit": "Contour d'après Data:Sudan.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Sudan.map"
+   },
+   "capital": "Khartoum",
+   "region": "Afrique du Nord",
+   "wikidata": {
+    "label": "Soudan",
+    "P36": [
+     "Q1963"
+    ],
+    "P41": [
+     "Flag of Sudan.svg"
+    ],
+    "P3896": [
+     "Data:Sudan.map"
+    ]
+   }
+  },
+  {
+   "id": "Q958",
+   "name": "Soudan du Sud",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Flag_of_South_Sudan.svg/330px-Flag_of_South_Sudan.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Sudan.svg",
+    "credit": "Achim1999 — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of South Sudan.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ss.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:South_Sudan.map",
+    "credit": "Contour d'après Data:South Sudan.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:South Sudan.map"
+   },
+   "capital": "Djouba",
+   "region": "Afrique de l'Est",
+   "wikidata": {
+    "label": "Soudan du Sud",
+    "P36": [
+     "Q1947"
+    ],
+    "P41": [
+     "Flag of South Sudan.svg"
+    ],
+    "P3896": [
+     "Data:South Sudan.map"
+    ]
+   }
+  },
+  {
+   "id": "Q854",
+   "name": "Sri Lanka",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Sri_Lanka.svg/330px-Flag_of_Sri_Lanka.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Sri_Lanka.svg",
+    "credit": "Original: Sri Lanka Vectorization: Zscout370, Mike Rohsopht — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Sri Lanka.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/lk.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Sri_Lanka.map",
+    "credit": "Contour d'après Data:Sri Lanka.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Sri Lanka.map"
+   },
+   "capital": "Sri Jayawardenapura",
+   "region": "Asie du Sud",
+   "wikidata": {
+    "label": "Sri Lanka",
+    "P36": [
+     "Q35381",
+     "Q41963"
+    ],
+    "P41": [
+     "Flag of Sri Lanka.svg"
+    ],
+    "P3896": [
+     "Data:Sri Lanka.map"
+    ]
+   }
+  },
+  {
+   "id": "Q34",
+   "name": "Suède",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Flag_of_Sweden.svg/330px-Flag_of_Sweden.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Sweden.svg",
+    "credit": "Jon Harald Søby and others. — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Sweden.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/se.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Sweden.map",
+    "credit": "Contour d'après Data:Sweden.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Sweden.map"
+   },
+   "capital": "Stockholm",
+   "region": "Europe du Nord",
+   "wikidata": {
+    "label": "Suède",
+    "P36": [
+     "Q1754"
+    ],
+    "P41": [
+     "Flag of Sweden.svg"
+    ],
+    "P3896": [
+     "Data:Sweden.map"
+    ]
+   }
+  },
+  {
+   "id": "Q39",
+   "name": "Suisse",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Flag_of_Switzerland.svg/330px-Flag_of_Switzerland.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Switzerland.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Switzerland.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ch.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Switzerland.map",
+    "credit": "Contour d'après Data:Switzerland.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Switzerland.map"
+   },
+   "capital": "Berne",
+   "region": "Europe de l'Ouest",
+   "wikidata": {
+    "label": "Suisse",
+    "P36": [
+     "Q70"
+    ],
+    "P41": [
+     "Flag of Switzerland.svg"
+    ],
+    "P3896": [
+     "Data:Switzerland.map"
+    ]
+   }
+  },
+  {
+   "id": "Q730",
+   "name": "Suriname",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Flag_of_Suriname.svg/330px-Flag_of_Suriname.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Suriname.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Suriname.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/sr.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Suriname.map",
+    "credit": "Contour d'après Data:Suriname.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Suriname.map"
+   },
+   "capital": "Paramaribo",
+   "region": "Amérique du Sud",
+   "wikidata": {
+    "label": "Suriname",
+    "P36": [
+     "Q3001"
+    ],
+    "P41": [
+     "Flag of Suriname.svg"
+    ],
+    "P3896": [
+     "Data:Suriname.map"
+    ]
+   }
+  },
+  {
+   "id": "Q858",
+   "name": "Syrie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Flag_of_Syria_%282025-%29.svg/330px-Flag_of_Syria_%282025-%29.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Syria_(2025-).svg",
+    "credit": "Modification by AnonMoos of PD image File:Flag of Syria (1930–1958, 1961–1963).svg (previous non-vector versions were… — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Syria (2025-).svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/sy.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Syria.map",
+    "credit": "Contour d'après Data:Syria.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Syria.map"
+   },
+   "capital": "Damas",
+   "region": "Moyen-Orient",
+   "wikidata": {
+    "label": "Syrie",
+    "P36": [
+     "Q3766"
+    ],
+    "P41": [
+     "Flag of Syria (2025-).svg"
+    ],
+    "P3896": [
+     "Data:Syria.map"
+    ]
+   }
+  },
+  {
+   "id": "Q863",
+   "name": "Tadjikistan",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Flag_of_Tajikistan.svg/330px-Flag_of_Tajikistan.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Tajikistan.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Tajikistan.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/tj.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Tajikistan.map",
+    "credit": "Contour d'après Data:Tajikistan.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Tajikistan.map"
+   },
+   "capital": "Douchanbé",
+   "region": "Asie centrale et Caucase",
+   "wikidata": {
+    "label": "Tadjikistan",
+    "P36": [
+     "Q9365"
+    ],
+    "P41": [
+     "Flag of Tajikistan.svg"
+    ],
+    "P3896": [
+     "Data:Tajikistan.map"
+    ]
+   }
+  },
+  {
+   "id": "Q865",
+   "name": "Taïwan",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Flag_of_the_Republic_of_China.svg/330px-Flag_of_the_Republic_of_China.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_China.svg",
+    "credit": "Sun Yat-sen — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of the Republic of China.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/tw.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Taiwan.map",
+    "credit": "Contour d'après Data:Taiwan.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Taiwan.map"
+   },
+   "capital": "Taipei",
+   "region": "Asie de l'Est",
+   "wikidata": {
+    "label": "Taïwan",
+    "P36": [
+     "Q1867"
+    ],
+    "P41": [
+     "Flag of the Republic of China.svg"
+    ],
+    "P3896": [
+     "Data:Taiwan.map"
+    ]
+   }
+  },
+  {
+   "id": "Q924",
+   "name": "Tanzanie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Flag_of_Tanzania.svg/330px-Flag_of_Tanzania.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Tanzania.svg",
+    "credit": "Auteur inconnu — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Tanzania.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/tz.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Tanzania.map",
+    "credit": "Contour d'après Data:Tanzania.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Tanzania.map"
+   },
+   "capital": "Dodoma",
+   "region": "Afrique de l'Est",
+   "wikidata": {
+    "label": "Tanzanie",
+    "P36": [
+     "Q3866"
+    ],
+    "P41": [
+     "Flag of Tanzania.svg"
+    ],
+    "P3896": [
+     "Data:Tanzania.map"
+    ]
+   }
+  },
+  {
+   "id": "Q657",
+   "name": "Tchad",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Flag_of_Chad.svg/330px-Flag_of_Chad.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Chad.svg",
+    "credit": "SKopp & others (see upload log) — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Chad.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/td.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Chad.map",
+    "credit": "Contour d'après Data:Chad.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Chad.map"
+   },
+   "capital": "N'Djaména",
+   "region": "Afrique centrale",
+   "wikidata": {
+    "label": "Tchad",
+    "P36": [
+     "Q3659"
+    ],
+    "P41": [
+     "Flag of Chad.svg"
+    ],
+    "P3896": [
+     "Data:Chad.map"
+    ]
+   }
+  },
+  {
+   "id": "Q213",
+   "name": "Tchéquie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Flag_of_the_Czech_Republic.svg/330px-Flag_of_the_Czech_Republic.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Czech_Republic.svg",
+    "credit": "Jaroslav Kursa — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of the Czech Republic.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/cz.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Czechia.map",
+    "credit": "Contour d'après Data:Czechia.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Czechia.map"
+   },
+   "capital": "Prague",
+   "region": "Europe de l'Est",
+   "wikidata": {
+    "label": "Tchéquie",
+    "P36": [
+     "Q1085"
+    ],
+    "P41": [
+     "Flag of the Czech Republic.svg"
+    ],
+    "P3896": [
+     "Data:Czechia.map"
+    ]
+   }
+  },
+  {
+   "id": "Q869",
+   "name": "Thaïlande",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_Thailand.svg/330px-Flag_of_Thailand.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Thailand.svg",
+    "credit": "Zscout370 — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Thailand.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/th.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Thailand.map",
+    "credit": "Contour d'après Data:Thailand.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Thailand.map"
+   },
+   "capital": "Bangkok",
+   "region": "Asie du Sud-Est",
+   "wikidata": {
+    "label": "Thaïlande",
+    "P36": [
+     "Q1861"
+    ],
+    "P41": [
+     "Flag of Thailand.svg"
+    ],
+    "P3896": [
+     "Data:Thailand.map"
+    ]
+   }
+  },
+  {
+   "id": "Q574",
+   "name": "Timor oriental",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Flag_of_East_Timor.svg/330px-Flag_of_East_Timor.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_East_Timor.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of East Timor.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/tl.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:East_Timor.map",
+    "credit": "Contour d'après Data:East Timor.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:East Timor.map"
+   },
+   "capital": "Dili",
+   "region": "Asie du Sud-Est",
+   "wikidata": {
+    "label": "Timor oriental",
+    "P36": [
+     "Q9310"
+    ],
+    "P41": [
+     "Flag of East Timor.svg"
+    ],
+    "P3896": [
+     "Data:East Timor.map"
+    ]
+   }
+  },
+  {
+   "id": "Q945",
+   "name": "Togo",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Flag_of_Togo_%283-2%29.svg/330px-Flag_of_Togo_%283-2%29.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Togo_(3-2).svg",
+    "credit": "Sangjinhwa — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Togo (3-2).svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/tg.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Togo.map",
+    "credit": "Contour d'après Data:Togo.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Togo.map"
+   },
+   "capital": "Lomé",
+   "region": "Afrique de l'Ouest",
+   "wikidata": {
+    "label": "Togo",
+    "P36": [
+     "Q3792"
+    ],
+    "P41": [
+     "Flag of Togo (3-2).svg"
+    ],
+    "P3896": [
+     "Data:Togo.map"
+    ]
+   }
+  },
+  {
+   "id": "Q678",
+   "name": "Tonga",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Tonga.svg/330px-Flag_of_Tonga.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Tonga.svg",
+    "credit": "Uelingatoni Ngu Tupoumalohi — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Tonga.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/to.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Tonga.map",
+    "credit": "Contour d'après Data:Tonga.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Tonga.map"
+   },
+   "capital": "Nukuʻalofa",
+   "region": "Océanie",
+   "wikidata": {
+    "label": "Tonga",
+    "P36": [
+     "Q38834"
+    ],
+    "P41": [
+     "Flag of Tonga.svg"
+    ],
+    "P3896": [
+     "Data:Tonga.map"
+    ]
+   }
+  },
+  {
+   "id": "Q754",
+   "name": "Trinité-et-Tobago",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Flag_of_Trinidad_and_Tobago.svg/330px-Flag_of_Trinidad_and_Tobago.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Trinidad_and_Tobago.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Trinidad and Tobago.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/tt.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Trinidad_and_Tobago.map",
+    "credit": "Contour d'après Data:Trinidad and Tobago.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Trinidad and Tobago.map"
+   },
+   "capital": "Port-d'Espagne",
+   "region": "Caraïbes",
+   "wikidata": {
+    "label": "Trinité-et-Tobago",
+    "P36": [
+     "Q39178"
+    ],
+    "P41": [
+     "Flag of Trinidad and Tobago.svg"
+    ],
+    "P3896": [
+     "Data:Trinidad and Tobago.map"
+    ]
+   }
+  },
+  {
+   "id": "Q948",
+   "name": "Tunisie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Flag_of_Tunisia.svg/330px-Flag_of_Tunisia.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Tunisia.svg",
+    "credit": "Various Wikimedia Commons' contributors — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Tunisia.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/tn.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Tunisia.map",
+    "credit": "Contour d'après Data:Tunisia.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Tunisia.map"
+   },
+   "capital": "Tunis",
+   "region": "Afrique du Nord",
+   "wikidata": {
+    "label": "Tunisie",
+    "P36": [
+     "Q3572"
+    ],
+    "P41": [
+     "Flag of Tunisia.svg"
+    ],
+    "P3896": [
+     "Data:Tunisia.map"
+    ]
+   }
+  },
+  {
+   "id": "Q874",
+   "name": "Turkménistan",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Flag_of_Turkmenistan.svg/330px-Flag_of_Turkmenistan.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Turkmenistan.svg",
+    "credit": "Auteur inconnu — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Turkmenistan.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/tm.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Turkmenistan.map",
+    "credit": "Contour d'après Data:Turkmenistan.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Turkmenistan.map"
+   },
+   "capital": "Achgabat",
+   "region": "Asie centrale et Caucase",
+   "wikidata": {
+    "label": "Turkménistan",
+    "P36": [
+     "Q23438"
+    ],
+    "P41": [
+     "Flag of Turkmenistan.svg"
+    ],
+    "P3896": [
+     "Data:Turkmenistan.map"
+    ]
+   }
+  },
+  {
+   "id": "Q43",
+   "name": "Turquie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Flag_of_Turkey.svg/330px-Flag_of_Turkey.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Turkey.svg",
+    "credit": "David Benbennick (original author) — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Turkey.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/tr.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Turkey.map",
+    "credit": "Contour d'après Data:Turkey.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Turkey.map"
+   },
+   "capital": "Ankara",
+   "region": "Moyen-Orient",
+   "wikidata": {
+    "label": "Turquie",
+    "P36": [
+     "Q3640"
+    ],
+    "P41": [
+     "Flag of Turkey.svg"
+    ],
+    "P3896": [
+     "Data:Turkey.map"
+    ]
+   }
+  },
+  {
+   "id": "Q672",
+   "name": "Tuvalu",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Flag_of_Tuvalu.svg/330px-Flag_of_Tuvalu.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Tuvalu.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Tuvalu.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/tv.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Tuvalu.map",
+    "credit": "Contour d'après Data:Tuvalu.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Tuvalu.map"
+   },
+   "capital": "Funafuti",
+   "region": "Océanie",
+   "wikidata": {
+    "label": "Tuvalu",
+    "P36": [
+     "Q34126"
+    ],
+    "P41": [
+     "Flag of Tuvalu.svg"
+    ],
+    "P3896": [
+     "Data:Tuvalu.map"
+    ]
+   }
+  },
+  {
+   "id": "Q212",
+   "name": "Ukraine",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Flag_of_Ukraine.svg/330px-Flag_of_Ukraine.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Ukraine.svg",
+    "credit": "Government of Ukraine — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Ukraine.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ua.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Ukraine.map",
+    "credit": "Contour d'après Data:Ukraine.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Ukraine.map"
+   },
+   "capital": "Kiev",
+   "region": "Europe de l'Est",
+   "wikidata": {
+    "label": "Ukraine",
+    "P36": [
+     "Q1899"
+    ],
+    "P41": [
+     "Flag of Ukraine.svg"
+    ],
+    "P3896": [
+     "Data:Ukraine.map"
+    ]
+   }
+  },
+  {
+   "id": "Q77",
+   "name": "Uruguay",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Uruguay.svg/330px-Flag_of_Uruguay.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Uruguay.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Uruguay.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/uy.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Uruguay.map",
+    "credit": "Contour d'après Data:Uruguay.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Uruguay.map"
+   },
+   "capital": "Montevideo",
+   "region": "Amérique du Sud",
+   "wikidata": {
+    "label": "Uruguay",
+    "P36": [
+     "Q1335"
+    ],
+    "P41": [
+     "Flag of Uruguay.svg"
+    ],
+    "P3896": [
+     "Data:Uruguay.map"
+    ]
+   }
+  },
+  {
+   "id": "Q686",
+   "name": "Vanuatu",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Vanuatu.svg/330px-Flag_of_Vanuatu.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Vanuatu.svg",
+    "credit": "Kalontas Mahlon — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Vanuatu.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/vu.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Vanuatu.map",
+    "credit": "Contour d'après Data:Vanuatu.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Vanuatu.map"
+   },
+   "capital": "Port-Vila",
+   "region": "Océanie",
+   "wikidata": {
+    "label": "Vanuatu",
+    "P36": [
+     "Q37806"
+    ],
+    "P41": [
+     "Flag of Vanuatu.svg"
+    ],
+    "P3896": [
+     "Data:Vanuatu.map"
+    ]
+   }
+  },
+  {
+   "id": "Q237",
+   "name": "Vatican",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Flag_of_Vatican_City_%282023%E2%80%93present%29.svg/330px-Flag_of_Vatican_City_%282023%E2%80%93present%29.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Vatican_City_(2023%E2%80%93present).svg",
+    "credit": "Goran_tek-en — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Vatican City (2023–present).svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/va.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Vatican.map",
+    "credit": "Contour d'après Data:Vatican.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Vatican.map"
+   },
+   "capital": "Vatican",
+   "region": "Europe du Sud",
+   "wikidata": {
+    "label": "Vatican",
+    "P36": [
+     "Q237"
+    ],
+    "P41": [
+     "Flag of Vatican City (2023–present).svg"
+    ],
+    "P3896": [
+     "Data:Vatican.map"
+    ]
+   }
+  },
+  {
+   "id": "Q717",
+   "name": "Venezuela",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Flag_of_Venezuela.svg/330px-Flag_of_Venezuela.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Venezuela.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Venezuela.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ve.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Venezuela.map",
+    "credit": "Contour d'après Data:Venezuela.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Venezuela.map"
+   },
+   "capital": "Caracas",
+   "region": "Amérique du Sud",
+   "wikidata": {
+    "label": "Venezuela",
+    "P36": [
+     "Q1533"
+    ],
+    "P41": [
+     "Flag of Venezuela.svg"
+    ],
+    "P3896": [
+     "Data:Venezuela.map"
+    ]
+   }
+  },
+  {
+   "id": "Q881",
+   "name": "Vietnam",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Vietnam.svg/330px-Flag_of_Vietnam.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Vietnam.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Vietnam.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/vn.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Vietnam.map",
+    "credit": "Contour d'après Data:Vietnam.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Vietnam.map"
+   },
+   "capital": "Hanoï",
+   "region": "Asie du Sud-Est",
+   "wikidata": {
+    "label": "Vietnam",
+    "P36": [
+     "Q1858"
+    ],
+    "P41": [
+     "Flag of Vietnam.svg"
+    ],
+    "P3896": [
+     "Data:Vietnam.map"
+    ]
+   }
+  },
+  {
+   "id": "Q805",
+   "name": "Yémen",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Flag_of_Yemen.svg/330px-Flag_of_Yemen.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Yemen.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Yemen.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/ye.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Yemen.map",
+    "credit": "Contour d'après Data:Yemen.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Yemen.map"
+   },
+   "capital": "Sanaa",
+   "region": "Moyen-Orient",
+   "wikidata": {
+    "label": "Yémen",
+    "P36": [
+     "Q131694",
+     "Q2471"
+    ],
+    "P41": [
+     "Flag of Yemen.svg"
+    ],
+    "P3896": [
+     "Data:Yemen.map"
+    ]
+   }
+  },
+  {
+   "id": "Q953",
+   "name": "Zambie",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Flag_of_Zambia.svg/330px-Flag_of_Zambia.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Zambia.svg",
+    "credit": "Gabriel Ellison — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Zambia.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/zm.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Zambia.map",
+    "credit": "Contour d'après Data:Zambia.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Zambia.map"
+   },
+   "capital": "Lusaka",
+   "region": "Afrique de l'Est",
+   "wikidata": {
+    "label": "Zambie",
+    "P36": [
+     "Q3881"
+    ],
+    "P41": [
+     "Flag of Zambia.svg"
+    ],
+    "P3896": [
+     "Data:Zambia.map"
+    ]
+   }
+  },
+  {
+   "id": "Q954",
+   "name": "Zimbabwe",
+   "flag": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Flag_of_Zimbabwe.svg/330px-Flag_of_Zimbabwe.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Zimbabwe.svg",
+    "credit": "Contributeurs Wikimedia Commons — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Flag of Zimbabwe.svg"
+   },
+   "silhouette": {
+    "url": "data/images/pays/silhouettes/zw.svg",
+    "source": "https://commons.wikimedia.org/wiki/Data:Zimbabwe.map",
+    "credit": "Contour d'après Data:Zimbabwe.map (Wikimedia Commons, Natural Earth) — CC0",
+    "license": "CC0",
+    "file": "Data:Zimbabwe.map"
+   },
+   "capital": "Harare",
+   "region": "Afrique de l'Est",
+   "wikidata": {
+    "label": "Zimbabwe",
+    "P36": [
+     "Q3921"
+    ],
+    "P41": [
+     "Flag of Zimbabwe.svg"
+    ],
+    "P3896": [
+     "Data:Zimbabwe.map"
+    ]
+   }
+  }
+ ]
+}

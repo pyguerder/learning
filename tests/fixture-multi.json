@@ -1,0 +1,26 @@
+{
+  "id": "test-multi", "title": "Test multi", "language": "fr",
+  "attributes": {
+    "name": {"label": "Nom", "type": "text", "role": "title"},
+    "family": {"label": "Famille", "type": "text"},
+    "habitat": {"label": "Milieu", "type": "text", "role": "group"}
+  },
+  "questionTypes": [
+    {"id": "name>family", "given": "name", "find": "family", "mode": "single"},
+    {"id": "family>name", "given": "family", "find": "name", "mode": "single"},
+    {"id": "name<>family", "given": "name", "find": "family", "mode": "match"}
+  ],
+  "items": [
+    {"id": "1", "name": "Méduse", "family": "Cnidaire", "habitat": "Large"},
+    {"id": "2", "name": "Corail", "family": "Cnidaire", "habitat": "Récif"},
+    {"id": "3", "name": "Anémone", "family": "Cnidaire", "habitat": "Récif"},
+    {"id": "4", "name": "Étoile de mer", "family": "Échinoderme", "habitat": "Récif"},
+    {"id": "5", "name": "Oursin", "family": "Échinoderme", "habitat": "Récif"},
+    {"id": "6", "name": "Requin", "family": "Poisson", "habitat": "Large"},
+    {"id": "7", "name": "Raie", "family": "Poisson", "habitat": "Large"},
+    {"id": "8", "name": "Dauphin", "family": "Mammifère", "habitat": "Large"},
+    {"id": "9", "name": "Phoque", "family": "Mammifère", "habitat": "Côte"},
+    {"id": "10", "name": "Pieuvre", "family": "Mollusque", "habitat": "Récif"},
+    {"id": "11", "name": "Algue", "family": "Algue"}
+  ]
+}

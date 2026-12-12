@@ -1,0 +1,16 @@
+[
+  {
+    "id": "pays-du-monde",
+    "file": "pays-du-monde.fr.json",
+    "title": "Pays du monde",
+    "description": "Drapeaux, silhouettes, capitales et régions.",
+    "language": "fr"
+  },
+  {
+    "id": "vie-marine-simple",
+    "file": "vie-marine-simple.fr.json",
+    "title": "Vie marine",
+    "description": "Animaux et algues de la mer : reconnaître et classer.",
+    "language": "fr"
+  }
+]

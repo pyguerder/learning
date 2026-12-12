@@ -1,0 +1,2012 @@
+{
+ "id": "vie-marine-simple",
+ "title": "Vie marine",
+ "description": "Animaux et algues de la mer : reconnaître et classer.",
+ "language": "fr",
+ "itemLabel": "êtres vivants",
+ "attributes": {
+  "name": {
+   "label": "Nom",
+   "type": "text",
+   "role": "title"
+  },
+  "image": {
+   "label": "Photo",
+   "type": "image",
+   "square": true
+  },
+  "group": {
+   "label": "Groupe",
+   "type": "text",
+   "role": "group"
+  },
+  "fact": {
+   "label": "Le savais-tu ?",
+   "type": "text",
+   "role": "info"
+  }
+ },
+ "questionTypes": [
+  {
+   "id": "image>name",
+   "given": "image",
+   "find": "name",
+   "mode": "single",
+   "prompt": "Qui est-ce ?"
+  },
+  {
+   "id": "name>image",
+   "given": "name",
+   "find": "image",
+   "mode": "single",
+   "prompt": "Quelle est la bonne photo ?"
+  },
+  {
+   "id": "image>group",
+   "given": "image",
+   "find": "group",
+   "mode": "single",
+   "prompt": "À quel groupe appartient-il ?"
+  },
+  {
+   "id": "name>group",
+   "given": "name",
+   "find": "group",
+   "mode": "single",
+   "prompt": "À quel groupe appartient-il ?"
+  },
+  {
+   "id": "image<>name",
+   "given": "image",
+   "find": "name",
+   "mode": "match",
+   "prompt": "Associez chaque photo à son nom"
+  },
+  {
+   "id": "group>name",
+   "given": "group",
+   "find": "name",
+   "mode": "single",
+   "prompt": "Lesquels font partie de ce groupe ?",
+   "unlock": {
+    "after": [
+     "image>group",
+     "name>group"
+    ],
+    "mastery": 35
+   }
+  },
+  {
+   "id": "name<>group",
+   "given": "name",
+   "find": "group",
+   "mode": "match",
+   "prompt": "Associez chacun à son groupe",
+   "unlock": {
+    "after": [
+     "name>group"
+    ],
+    "mastery": 35
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "Q7372",
+   "name": "requin",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Great_white_shark_south_africa.jpg/500px-Great_white_shark_south_africa.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Great_white_shark_south_africa.jpg",
+    "credit": "Hermanus Backpackers — CC BY 2.0, via Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "file": "Great white shark south africa.jpg"
+   },
+   "group": "Poissons",
+   "fact": "Un requin perd et remplace des milliers de dents au cours de sa vie.",
+   "wikidata": {
+    "P225": [
+     "Selachimorpha"
+    ],
+    "P18": [
+     "Great white shark south africa.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q6495741",
+   "name": "raie",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Atlantic_mobula_lisbon.jpg/500px-Atlantic_mobula_lisbon.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Atlantic_mobula_lisbon.jpg",
+    "credit": "Patrik Neckman from Stockholm, Sweden — CC BY-SA 2.0, via Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "file": "Atlantic mobula lisbon.jpg"
+   },
+   "group": "Poissons",
+   "fact": "La raie est une cousine du requin : son squelette est en cartilage, pas en os.",
+   "wikidata": {
+    "P225": [
+     "Batomorphi"
+    ],
+    "P18": [
+     "Atlantic mobula lisbon.jpg",
+     "Raja clavata (BPNS).jpg",
+     "Ray.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q6193348",
+   "name": "poisson-clown",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Amphiprion_akindynos.jpg/500px-Amphiprion_akindynos.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Amphiprion_akindynos.jpg",
+    "credit": "Leonard Low from Australia — CC BY 2.0, via Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "file": "Amphiprion akindynos.jpg"
+   },
+   "group": "Poissons",
+   "fact": "Le poisson-clown vit caché dans une anémone de mer, dont les tentacules piquants le protègent.",
+   "wikidata": {
+    "P225": [
+     "Amphiprion"
+    ],
+    "P18": [
+     "Amphiprion akindynos.jpg",
+     "Ocellaris clownfish.JPG"
+    ]
+   }
+  },
+  {
+   "id": "Q74363",
+   "name": "hippocampe",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Hippocampus_hippocampus_%28on_Ascophyllum_nodosum%29.jpg/500px-Hippocampus_hippocampus_%28on_Ascophyllum_nodosum%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hippocampus_hippocampus_(on_Ascophyllum_nodosum).jpg",
+    "credit": "Hans Hillewaert — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Hippocampus hippocampus (on Ascophyllum nodosum).jpg"
+   },
+   "group": "Poissons",
+   "fact": "Chez l'hippocampe, c'est le mâle qui porte les œufs dans une poche sur son ventre.",
+   "wikidata": {
+    "P225": [
+     "Hippocampus"
+    ],
+    "P18": [
+     "Hippocampus hippocampus (on Ascophyllum nodosum).jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q2346039",
+   "name": "thon",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Fish4499_-_Flickr_-_NOAA_Photo_Library.jpg/500px-Fish4499_-_Flickr_-_NOAA_Photo_Library.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fish4499_-_Flickr_-_NOAA_Photo_Library.jpg",
+    "credit": "SEFSC Pascagoula Laboratory; Collection of Brandi Noble, NOAA/NMFS/SEFSC. — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Fish4499 - Flickr - NOAA Photo Library.jpg"
+   },
+   "group": "Poissons",
+   "fact": "Le thon doit nager en permanence pour respirer, et peut atteindre 70 km/h.",
+   "wikidata": {
+    "P225": [
+     "Thunnus"
+    ],
+    "P18": [
+     "Fish4499 - Flickr - NOAA Photo Library.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q208600",
+   "name": "sardine",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Sardina_pilchardus_Italy.jpg/500px-Sardina_pilchardus_Italy.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sardina_pilchardus_Italy.jpg",
+    "credit": "margherita_bg — CC0, via Wikimedia Commons",
+    "license": "CC0",
+    "file": "Sardina pilchardus Italy.jpg"
+   },
+   "group": "Poissons",
+   "fact": "Les sardines vivent en bancs de milliers de poissons pour se protéger des prédateurs.",
+   "wikidata": {
+    "P225": [
+     "Sardina pilchardus"
+    ],
+    "P18": [
+     "Sardina pilchardus Italy.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q192167",
+   "name": "mérou",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Mero_%28Epinephelus_marginatus%29%2C_Madeira%2C_Portugal%2C_2019-05-31%2C_DD_24.jpg/500px-Mero_%28Epinephelus_marginatus%29%2C_Madeira%2C_Portugal%2C_2019-05-31%2C_DD_24.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mero_(Epinephelus_marginatus),_Madeira,_Portugal,_2019-05-31,_DD_24.jpg",
+    "credit": "Diego Delso — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Mero (Epinephelus marginatus), Madeira, Portugal, 2019-05-31, DD 24.jpg"
+   },
+   "group": "Poissons",
+   "fact": "Le mérou naît femelle et peut devenir mâle en vieillissant.",
+   "wikidata": {
+    "P225": [
+     "Epinephelus marginatus"
+    ],
+    "P18": [
+     "Mero (Epinephelus marginatus), Madeira, Portugal, 2019-05-31, DD 24.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q35076",
+   "name": "murène",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Gymnothorax_meleagris_head_1.jpg/500px-Gymnothorax_meleagris_head_1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gymnothorax_meleagris_head_1.jpg",
+    "credit": "Matthew Hoelscher — CC BY-SA 2.0, via Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "file": "Gymnothorax meleagris head 1.jpg"
+   },
+   "group": "Poissons",
+   "fact": "La murène ouvre et ferme sans cesse la bouche : ce n'est pas pour menacer, c'est pour respirer.",
+   "wikidata": {
+    "P225": [
+     "Muraenidae"
+    ],
+    "P18": [
+     "Gymnothorax meleagris head 1.jpg",
+     "Moray eel.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q164327",
+   "name": "espadon",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Xiphias_gladius1.jpg/500px-Xiphias_gladius1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Xiphias_gladius1.jpg",
+    "credit": "Auteur inconnu — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Xiphias gladius1.jpg"
+   },
+   "group": "Poissons",
+   "fact": "L'espadon frappe ses proies avec son long rostre en forme d'épée.",
+   "wikidata": {
+    "P225": [
+     "Xiphias gladius"
+    ],
+    "P18": [
+     "Xiphias gladius 23056964.jpg",
+     "Xiphias gladius1.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q192285",
+   "name": "poisson-lune",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Mola_mola.jpg/500px-Mola_mola.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mola_mola.jpg",
+    "credit": "U.S. National Oceanic and Atmospheric Administration — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Mola mola.jpg"
+   },
+   "group": "Poissons",
+   "fact": "Le poisson-lune est l'un des poissons osseux les plus lourds : il peut dépasser 2 tonnes.",
+   "wikidata": {
+    "P225": [
+     "Mola mola"
+    ],
+    "P18": [
+     "Mola mola.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q30153",
+   "name": "maquereau",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Scomber_scombrus.jpg/500px-Scomber_scombrus.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Scomber_scombrus.jpg",
+    "credit": "Hans Hillewaert — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Scomber scombrus.jpg"
+   },
+   "group": "Poissons",
+   "fact": "Le maquereau n'a pas de vessie natatoire : il doit nager sans arrêt pour ne pas couler.",
+   "wikidata": {
+    "P225": [
+     "Scomber scombrus"
+    ],
+    "P18": [
+     "Scomber scombrus.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q27773",
+   "name": "sole",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Solea_solea_1.jpg/500px-Solea_solea_1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Solea_solea_1.jpg",
+    "credit": "Hans Hillewaert — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Solea solea 1.jpg"
+   },
+   "group": "Poissons",
+   "fact": "La jeune sole a un œil de chaque côté ; en grandissant, un œil se déplace et les deux se retrouvent du même côté.",
+   "wikidata": {
+    "P225": [
+     "Solea solea"
+    ],
+    "P18": [
+     "Solea solea 1.jpg",
+     "Sosol u0.gif"
+    ]
+   }
+  },
+  {
+   "id": "Q80378",
+   "name": "requin-baleine",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Whale_shark_Georgia_aquarium.jpg/500px-Whale_shark_Georgia_aquarium.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Whale_shark_Georgia_aquarium.jpg",
+    "credit": "User:Zac Wolf (original), en:User:Stefan (cropping) — CC BY-SA 2.5, via Wikimedia Commons",
+    "license": "CC BY-SA 2.5",
+    "file": "Whale shark Georgia aquarium.jpg"
+   },
+   "group": "Poissons",
+   "fact": "Le requin-baleine est le plus grand poisson du monde, mais il ne mange que du plancton.",
+   "wikidata": {
+    "P225": [
+     "Rhincodon typus"
+    ],
+    "P18": [
+     "Whale shark Georgia aquarium.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q208490",
+   "name": "requin-marteau",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Hammerhead_Shark_-_Marko_Dimitrijevic.jpg/500px-Hammerhead_Shark_-_Marko_Dimitrijevic.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hammerhead_Shark_-_Marko_Dimitrijevic.jpg",
+    "credit": "Marko Dimitrijevic — CC BY-SA 2.0, via Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "file": "Hammerhead Shark - Marko Dimitrijevic.jpg"
+   },
+   "group": "Poissons",
+   "fact": "Sa tête en forme de marteau, avec un œil à chaque bout, l'aide à repérer ses proies.",
+   "wikidata": {
+    "P225": [
+     "Sphyrnidae"
+    ],
+    "P18": [
+     "Hammerhead Shark - Marko Dimitrijevic.jpg",
+     "Hammerhead shark.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q201701",
+   "name": "poisson-globe",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Arothron_hispidus_is_kissing_my_camera_at_Big_Island_of_Hawaii.jpg/500px-Arothron_hispidus_is_kissing_my_camera_at_Big_Island_of_Hawaii.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Arothron_hispidus_is_kissing_my_camera_at_Big_Island_of_Hawaii.jpg",
+    "credit": "Brocken Inaglory — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Arothron hispidus is kissing my camera at Big Island of Hawaii.jpg"
+   },
+   "group": "Poissons",
+   "fact": "Quand il a peur, le poisson-globe se gonfle d'eau comme un ballon.",
+   "wikidata": {
+    "P225": [
+     "Tetraodontidae"
+    ],
+    "P18": [
+     "Canthigaster callisterna (Clown toado).jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q502220",
+   "name": "poisson-perroquet",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Quoy%27s_parrotfish_%28Scarus_quoyi%29_%2826887272167%29.jpg/500px-Quoy%27s_parrotfish_%28Scarus_quoyi%29_%2826887272167%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Quoy%27s_parrotfish_(Scarus_quoyi)_(26887272167).jpg",
+    "credit": "Rickard Zerpe — CC BY 2.0, via Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "file": "Quoy's parrotfish (Scarus quoyi) (26887272167).jpg"
+   },
+   "group": "Poissons",
+   "fact": "Le poisson-perroquet croque le corail ; ce qu'il rejette forme une partie du sable blanc des plages tropicales.",
+   "wikidata": {
+    "P225": [
+     "Scaridae"
+    ],
+    "P18": [
+     "Quoy's parrotfish (Scarus quoyi) (26887272167).jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q278307",
+   "name": "poisson-chirurgien",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Blue_tang_%28Paracanthurus_hepatus%29_02.jpg/500px-Blue_tang_%28Paracanthurus_hepatus%29_02.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Blue_tang_(Paracanthurus_hepatus)_02.jpg",
+    "credit": "Tewy — CC BY 2.5, via Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "file": "Blue tang (Paracanthurus hepatus) 02.jpg"
+   },
+   "group": "Poissons",
+   "fact": "Il porte de chaque côté de la queue une lame tranchante comme un scalpel : d'où son nom.",
+   "wikidata": {
+    "P225": [
+     "Paracanthurus hepatus"
+    ],
+    "P18": [
+     "Blue tang (Paracanthurus hepatus) 02.jpg",
+     "Paletten-Doktorfisch Münster.JPG"
+    ]
+   }
+  },
+  {
+   "id": "Q193921",
+   "name": "barracuda",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Great_Barracuda_off_the_Netherland_Antilles.jpg/500px-Great_Barracuda_off_the_Netherland_Antilles.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Great_Barracuda_off_the_Netherland_Antilles.jpg",
+    "credit": "The original uploader was Aquaimages at English Wikipedia . — CC BY-SA 2.5, via Wikimedia Commons",
+    "license": "CC BY-SA 2.5",
+    "file": "Great Barracuda off the Netherland Antilles.jpg"
+   },
+   "group": "Poissons",
+   "fact": "Le barracuda est un chasseur très rapide, aux dents pointues comme des aiguilles.",
+   "wikidata": {
+    "P225": [
+     "Sphyraena"
+    ],
+    "P18": [
+     "Great Barracuda off the Netherland Antilles.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q183686",
+   "name": "poisson volant",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Cheilopogon_melanurusPCCA20070623-3956B.jpg/500px-Cheilopogon_melanurusPCCA20070623-3956B.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cheilopogon_melanurusPCCA20070623-3956B.jpg",
+    "credit": "Patrick Coin ( Patrick Coin ) — CC BY-SA 2.5, via Wikimedia Commons",
+    "license": "CC BY-SA 2.5",
+    "file": "Cheilopogon melanurusPCCA20070623-3956B.jpg"
+   },
+   "group": "Poissons",
+   "fact": "Le poisson volant jaillit de l'eau et plane sur des dizaines de mètres grâce à ses grandes nageoires.",
+   "wikidata": {
+    "P225": [
+     "Exocoetidae"
+    ],
+    "P18": [
+     "Cheilopogon melanurusPCCA20070623-3956B.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q188879",
+   "name": "saumon",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Salmo_salar-Atlantic_Salmon-Atlanterhavsparken_Norway_%28cropped%29.JPG/500px-Salmo_salar-Atlantic_Salmon-Atlanterhavsparken_Norway_%28cropped%29.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Salmo_salar-Atlantic_Salmon-Atlanterhavsparken_Norway_(cropped).JPG",
+    "credit": "Hans-Petter Fjeld — CC BY-SA 2.5, via Wikimedia Commons",
+    "license": "CC BY-SA 2.5",
+    "file": "Salmo salar-Atlantic Salmon-Atlanterhavsparken Norway (cropped).JPG"
+   },
+   "group": "Poissons",
+   "fact": "Le saumon grandit en mer, puis remonte la rivière où il est né pour pondre.",
+   "wikidata": {
+    "P225": [
+     "Salmo salar"
+    ],
+    "P18": [
+     "202409 Atlantic Salmon.svg",
+     "Atlantic salmon fish.jpg",
+     "Atlantischer Lachs.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q199788",
+   "name": "cabillaud",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Atlantic_Cod%2C_Atlantischer_Kabeljau_%28Gadus_morhua%29.jpg/500px-Atlantic_Cod%2C_Atlantischer_Kabeljau_%28Gadus_morhua%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Atlantic_Cod,_Atlantischer_Kabeljau_(Gadus_morhua).jpg",
+    "credit": "Wilhelm Thomas Fiege — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Atlantic Cod, Atlantischer Kabeljau (Gadus morhua).jpg"
+   },
+   "group": "Poissons",
+   "fact": "Le cabillaud et la morue sont le même poisson : on dit « morue » quand il est salé et séché.",
+   "wikidata": {
+    "P225": [
+     "Gadus morhua"
+    ],
+    "P18": [
+     "Atlantic cod.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q26387",
+   "name": "anguille",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Anguilla_anguilla_Belgium_1.jpg/500px-Anguilla_anguilla_Belgium_1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Anguilla_anguilla_Belgium_1.jpg",
+    "credit": "vranken martin — CC BY 4.0, via Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "file": "Anguilla anguilla Belgium 1.jpg"
+   },
+   "group": "Poissons",
+   "fact": "Les anguilles d'Europe traversent l'océan Atlantique pour aller pondre dans la mer des Sargasses.",
+   "wikidata": {
+    "P225": [
+     "Anguilla anguilla"
+    ],
+    "P18": [
+     "Anguilla anguilla Belgium 1.jpg",
+     "Anguilla anguilla France 1.jpg",
+     "Anguillidae Anguilla anguilla 1.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q215760",
+   "name": "dauphin",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/PacificWhiteSidedDolphine.jpg/500px-PacificWhiteSidedDolphine.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:PacificWhiteSidedDolphine.jpg",
+    "credit": "Captain Budd Christman, NOAA Corps — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "PacificWhiteSidedDolphine.jpg"
+   },
+   "group": "Mammifères marins",
+   "fact": "Le dauphin respire de l'air par un évent sur le dessus de la tête : c'est un mammifère, pas un poisson.",
+   "wikidata": {
+    "P225": [
+     "Delphinidae"
+    ],
+    "P18": [
+     "PacificWhiteSidedDolphine.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q168366",
+   "name": "baleine",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Humpback_stellwagen_edit.jpg/500px-Humpback_stellwagen_edit.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Humpback_stellwagen_edit.jpg",
+    "credit": "Whit Welles Wwelles14 — CC BY 3.0, via Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "file": "Humpback stellwagen edit.jpg"
+   },
+   "group": "Mammifères marins",
+   "fact": "La baleine bleue est le plus grand animal ayant jamais vécu sur Terre.",
+   "wikidata": {
+    "P225": [
+     "Mysticeti"
+    ],
+    "P18": [
+     "Humpback stellwagen edit.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q26843",
+   "name": "orque",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/SRKW_breaching_1.jpg/500px-SRKW_breaching_1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:SRKW_breaching_1.jpg",
+    "credit": "NOAA Fisheries — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "SRKW breaching 1.jpg"
+   },
+   "group": "Mammifères marins",
+   "fact": "L'orque est le plus grand des dauphins.",
+   "wikidata": {
+    "P225": [
+     "Orcinus orca"
+    ],
+    "P18": [
+     "202402 Killer whale.svg",
+     "Anim1133 - Flickr - NOAA Photo Library.jpg",
+     "Killer Whale Types.jpg",
+     "Killerwhales jumping.jpg",
+     "Type C Orcas 2.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q81214",
+   "name": "cachalot",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Mother_and_baby_sperm_whale.jpg/500px-Mother_and_baby_sperm_whale.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mother_and_baby_sperm_whale.jpg",
+    "credit": "Gabriel Barathieu — CC BY-SA 2.0, via Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "file": "Mother and baby sperm whale.jpg"
+   },
+   "group": "Mammifères marins",
+   "fact": "Le cachalot plonge à plus de 1 000 m de profondeur pour chasser les calmars géants.",
+   "wikidata": {
+    "P225": [
+     "Physeter macrocephalus"
+    ],
+    "P18": [
+     "Mother and baby sperm whale.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q25587",
+   "name": "phoque",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Blanchon-idlm2006.jpg/500px-Blanchon-idlm2006.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Blanchon-idlm2006.jpg",
+    "credit": "Matthieu Godbout — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Blanchon-idlm2006.jpg"
+   },
+   "group": "Mammifères marins",
+   "fact": "Sur terre, le phoque rampe sur le ventre : ses pattes arrière ne peuvent pas se replier sous son corps.",
+   "wikidata": {
+    "P225": [
+     "Phocidae"
+    ],
+    "P18": [
+     "Blanchon-idlm2006.jpg",
+     "Halichoerus grypus young.jpg",
+     "Нерпичий взгляд.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q26700",
+   "name": "otarie",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Neophoca_cinerea.JPG/500px-Neophoca_cinerea.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Neophoca_cinerea.JPG",
+    "credit": "User Bmh ca on en.wikipedia — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Neophoca cinerea.JPG"
+   },
+   "group": "Mammifères marins",
+   "fact": "Contrairement au phoque, l'otarie a de petites oreilles visibles et peut « marcher » sur ses quatre nageoires.",
+   "wikidata": {
+    "P225": [
+     "Otariidae"
+    ],
+    "P18": [
+     "Neophoca cinerea.JPG"
+    ]
+   }
+  },
+  {
+   "id": "Q40994",
+   "name": "morse",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Walrus_in_the_Russian_Arctic_National_Park%2C_Novaya_Zemlya_2015-2.jpg/500px-Walrus_in_the_Russian_Arctic_National_Park%2C_Novaya_Zemlya_2015-2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Walrus_in_the_Russian_Arctic_National_Park,_Novaya_Zemlya_2015-2.jpg",
+    "credit": "Nixette — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Walrus in the Russian Arctic National Park, Novaya Zemlya 2015-2.jpg"
+   },
+   "group": "Mammifères marins",
+   "fact": "Le morse se sert de ses longues défenses pour se hisser sur la glace.",
+   "wikidata": {
+    "P225": [
+     "Odobenus rosmarus"
+    ],
+    "P18": [
+     "Walrus in the Russian Arctic National Park, Novaya Zemlya 2015-2.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q42797",
+   "name": "lamantin",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Endangered_Florida_manatee_%28Trichechus_manatus%29_%287636816484%29.jpg/500px-Endangered_Florida_manatee_%28Trichechus_manatus%29_%287636816484%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Endangered_Florida_manatee_(Trichechus_manatus)_(7636816484).jpg",
+    "credit": "U.S. Fish and Wildlife Service Headquarters — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Endangered Florida manatee (Trichechus manatus) (7636816484).jpg"
+   },
+   "group": "Mammifères marins",
+   "fact": "Le lamantin broute les herbes sous l'eau : on le surnomme « vache de mer ».",
+   "wikidata": {
+    "P225": [
+     "Trichechus"
+    ],
+    "P18": [
+     "Endangered Florida manatee (Trichechus manatus) (7636816484).jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q159426",
+   "name": "narval",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%D0%BB_%D0%B2_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B5.jpg/500px-%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%D0%BB_%D0%B2_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B5.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%D0%BB_%D0%B2_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B5.jpg",
+    "credit": "пресс-служба ПАО \"Газпром нефть\" — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Нарвал в российской Арктике.jpg"
+   },
+   "group": "Mammifères marins",
+   "fact": "La longue « corne » du narval est en fait une dent qui peut mesurer près de 3 mètres.",
+   "wikidata": {
+    "P225": [
+     "Monodon monoceros"
+    ],
+    "P18": [
+     "Нарвал в российской Арктике.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q41407",
+   "name": "loutre de mer",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Otter_in_Seward%2C_Alaska%2C_April_2017.jpg/500px-Otter_in_Seward%2C_Alaska%2C_April_2017.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Otter_in_Seward,_Alaska,_April_2017.jpg",
+    "credit": "Jami430 — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Otter in Seward, Alaska, April 2017.jpg"
+   },
+   "group": "Mammifères marins",
+   "fact": "La loutre de mer utilise des pierres comme outils pour casser les coquillages.",
+   "wikidata": {
+    "P225": [
+     "Enhydra lutris"
+    ],
+    "P18": [
+     "Otter in Seward, Alaska, April 2017.jpg",
+     "Sea Otters.jpg",
+     "Sea otter cropped.jpg",
+     "Sea otter nursing.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q27027",
+   "name": "marsouin",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Daan_Close_Up.PNG/500px-Daan_Close_Up.PNG",
+    "source": "https://commons.wikimedia.org/wiki/File:Daan_Close_Up.PNG",
+    "credit": "AVampireTear — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Daan Close Up.PNG"
+   },
+   "group": "Mammifères marins",
+   "fact": "Le marsouin ressemble au dauphin, mais il est plus petit et n'a pas de bec allongé.",
+   "wikidata": {
+    "P225": [
+     "Phocoena phocoena"
+    ],
+    "P18": [
+     "Daan Close Up.PNG",
+     "Marsvin (Phocoena phocoena).jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q132072",
+   "name": "béluga",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Beluga_oceanografic.jpg/500px-Beluga_oceanografic.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Beluga_oceanografic.jpg",
+    "credit": "Carquinyol from Badalona, Catalunya — CC BY-SA 2.0, via Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "file": "Beluga oceanografic.jpg"
+   },
+   "group": "Mammifères marins",
+   "fact": "Le béluga est une baleine blanche si bavarde qu'on la surnomme le « canari des mers ».",
+   "wikidata": {
+    "P225": [
+     "Delphinapterus leucas"
+    ],
+    "P18": [
+     "Beluga oceanografic.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q129544",
+   "name": "dugong",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Dugong_Marsa_Alam.jpg/500px-Dugong_Marsa_Alam.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dugong_Marsa_Alam.jpg",
+    "credit": "Julien Willem — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Dugong Marsa Alam.jpg"
+   },
+   "group": "Mammifères marins",
+   "fact": "Le dugong, cousin du lamantin, a une queue échancrée comme celle d'un dauphin.",
+   "wikidata": {
+    "P225": [
+     "Dugong dugon"
+    ],
+    "P18": [
+     "Dugong Marsa Alam.jpg",
+     "Dugong dugon.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q185231",
+   "name": "éléphant de mer",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Mirounga_leonina.jpg/500px-Mirounga_leonina.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mirounga_leonina.jpg",
+    "credit": "Butterfly austral - Serge Ouachée — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Mirounga leonina.jpg"
+   },
+   "group": "Mammifères marins",
+   "fact": "Le mâle éléphant de mer a un gros nez en forme de trompe qu'il gonfle pour impressionner ses rivaux.",
+   "wikidata": {
+    "P225": [
+     "Mirounga"
+    ],
+    "P18": [
+     "Mirounga leonina.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q219329",
+   "name": "tortue marine",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Lepidochelys-olivacea-K%C3%A9lonia-1.JPG/500px-Lepidochelys-olivacea-K%C3%A9lonia-1.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Lepidochelys-olivacea-K%C3%A9lonia-1.JPG",
+    "credit": "Thierry Caro — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Lepidochelys-olivacea-Kélonia-1.JPG"
+   },
+   "group": "Reptiles",
+   "fact": "La tortue marine revient souvent pondre sur la plage où elle est née.",
+   "wikidata": {
+    "P225": [
+     "Chelonioidea"
+    ],
+    "P18": [
+     "Lepidochelys-olivacea-Kélonia-1.JPG"
+    ]
+   }
+  },
+  {
+   "id": "Q460286",
+   "name": "serpent de mer",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Serpiente_marina_de_hocico_ancho_%28Laticauda_colubrina%29%2C_Anilao%2C_Filipinas%2C_2023-08-23%2C_DD_08.jpg/500px-Serpiente_marina_de_hocico_ancho_%28Laticauda_colubrina%29%2C_Anilao%2C_Filipinas%2C_2023-08-23%2C_DD_08.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Serpiente_marina_de_hocico_ancho_(Laticauda_colubrina),_Anilao,_Filipinas,_2023-08-23,_DD_08.jpg",
+    "credit": "Diego Delso — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Serpiente marina de hocico ancho (Laticauda colubrina), Anilao, Filipinas, 2023-08-23, DD 08.jpg"
+   },
+   "group": "Reptiles",
+   "fact": "Le serpent de mer respire de l'air mais peut rester longtemps sous l'eau ; certains respirent même un peu par la peau.",
+   "wikidata": {
+    "P225": [
+     "Hydrophiinae"
+    ],
+    "P18": [
+     "Aipysurus laevis.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q208796",
+   "name": "iguane marin",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Iguanamarina.jpg/500px-Iguanamarina.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Iguanamarina.jpg",
+    "credit": "Auteur inconnu — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Iguanamarina.jpg"
+   },
+   "group": "Reptiles",
+   "fact": "L'iguane marin des Galápagos est le seul lézard au monde qui se nourrit en mer : il broute les algues sous l'eau.",
+   "wikidata": {
+    "P225": [
+     "Amblyrhynchus cristatus"
+    ],
+    "P18": [
+     "Iguanamarina.jpg",
+     "Marine Iguana (Amblyrhynchus cristatus) feeding underwater off Fernandina Island, Galápagos Islands.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q182599",
+   "name": "crocodile marin",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Laurie%27s_crocodile_in_the_garden.jpg/500px-Laurie%27s_crocodile_in_the_garden.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Laurie%27s_crocodile_in_the_garden.jpg",
+    "credit": "Laubarr — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Laurie's crocodile in the garden.jpg"
+   },
+   "group": "Reptiles",
+   "fact": "Le crocodile marin est le plus grand reptile vivant : il peut atteindre 6 mètres.",
+   "wikidata": {
+    "P225": [
+     "Crocodylus porosus"
+    ],
+    "P18": [
+     "Laurie's crocodile in the garden.jpg",
+     "SaltwaterCrocodile('Maximo').jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q25634",
+   "name": "mouette",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Lachm%C3%B6we_Chroicocephalus_ridibundus.jpg/500px-Lachm%C3%B6we_Chroicocephalus_ridibundus.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lachm%C3%B6we_Chroicocephalus_ridibundus.jpg",
+    "credit": "Andreas Trepte — CC BY-SA 2.5, via Wikimedia Commons",
+    "license": "CC BY-SA 2.5",
+    "file": "Lachmöwe Chroicocephalus ridibundus.jpg"
+   },
+   "group": "Oiseaux marins",
+   "fact": "La mouette rieuse a la tête brun chocolat en été, et blanche avec une tache noire en hiver.",
+   "wikidata": {
+    "P225": [
+     "Chroicocephalus ridibundus"
+    ],
+    "P18": [
+     "Black-headed Gull - St James's Park, London - Nov 2006.jpg",
+     "Black-headed gull (05557).jpg",
+     "Lachmöwe Chroicocephalus ridibundus.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q28236",
+   "name": "goéland",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Larus_argentatus01.jpg/500px-Larus_argentatus01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Larus_argentatus01.jpg",
+    "credit": "Kulac — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Larus argentatus01.jpg"
+   },
+   "group": "Oiseaux marins",
+   "fact": "Le goéland, bien plus grand que la mouette, peut boire de l'eau de mer : des glandes près des yeux éliminent le sel.",
+   "wikidata": {
+    "P225": [
+     "Larus argentatus"
+    ],
+    "P18": [
+     "European herring gull vocalizing (00170).jpg",
+     "Larus argentatus01.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q9147",
+   "name": "manchot",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/00_2304_Eselspinguine_in_der_Antarktis.jpg/500px-00_2304_Eselspinguine_in_der_Antarktis.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:00_2304_Eselspinguine_in_der_Antarktis.jpg",
+    "credit": "W. Bulach — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "00 2304 Eselspinguine in der Antarktis.jpg"
+   },
+   "group": "Oiseaux marins",
+   "fact": "Le manchot ne vole pas dans les airs, mais « vole » sous l'eau avec ses ailes en forme de nageoires.",
+   "wikidata": {
+    "P225": [
+     "Spheniscidae"
+    ],
+    "P18": [
+     "00 2304 Eselspinguine in der Antarktis.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q26685",
+   "name": "macareux",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Puffin_%28Fratercula_arctica%29.jpg/500px-Puffin_%28Fratercula_arctica%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica).jpg",
+    "credit": "Charles J. Sharp — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Puffin (Fratercula arctica).jpg"
+   },
+   "group": "Oiseaux marins",
+   "fact": "Le macareux peut tenir plus de dix petits poissons à la fois dans son bec.",
+   "wikidata": {
+    "P225": [
+     "Fratercula arctica"
+    ],
+    "P18": [
+     "Puffin (Fratercula arctica).jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q19413",
+   "name": "pélican",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Pelecanus_onocrotalus_-_Zoo_Karlsruhe_01.jpg/500px-Pelecanus_onocrotalus_-_Zoo_Karlsruhe_01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pelecanus_onocrotalus_-_Zoo_Karlsruhe_01.jpg",
+    "credit": "H. Zell — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Pelecanus onocrotalus - Zoo Karlsruhe 01.jpg"
+   },
+   "group": "Oiseaux marins",
+   "fact": "Le pélican attrape les poissons avec la grande poche de peau sous son bec.",
+   "wikidata": {
+    "P225": [
+     "Pelecanus"
+    ],
+    "P18": [
+     "Pelecanus conspicillatus -Brisbane Water, Broken Bay, New South Wales, Australia -colony-8.jpg",
+     "Pelican lakes entrance02 edit.jpg",
+     "Pelikan Walvis Bay.jpg",
+     "Pink-backed.pelican.750pix.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q3901247",
+   "name": "cormoran",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Phalacrocorax_aristotelis.jpg/500px-Phalacrocorax_aristotelis.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Phalacrocorax_aristotelis.jpg",
+    "credit": "MPF — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Phalacrocorax aristotelis.jpg"
+   },
+   "group": "Oiseaux marins",
+   "fact": "Les plumes du cormoran ne sont pas imperméables : il les fait sécher au soleil, ailes déployées.",
+   "wikidata": {
+    "P225": [
+     "Phalacrocoracidae"
+    ],
+    "P18": [
+     "Phalacrocorax aristotelis.jpg",
+     "Phalacrocorax carbo02.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q27102",
+   "name": "pingouin",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Razorbill_with_a_nice_catch.jpg/500px-Razorbill_with_a_nice_catch.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Razorbill_with_a_nice_catch.jpg",
+    "credit": "neekoh.fi — CC BY 2.0, via Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "file": "Razorbill with a nice catch.jpg"
+   },
+   "group": "Oiseaux marins",
+   "fact": "Contrairement au manchot, le pingouin vit dans l'hémisphère Nord et sait voler.",
+   "wikidata": {
+    "P225": [
+     "Alca torda"
+    ],
+    "P18": [
+     "Razorbill with a nice catch.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q26675",
+   "name": "fou de Bassan",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/2015-06-22_Morus_bassanus_on_Bass_Rock_2.jpg/500px-2015-06-22_Morus_bassanus_on_Bass_Rock_2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2015-06-22_Morus_bassanus_on_Bass_Rock_2.jpg",
+    "credit": "Odd Wellies — CC BY 2.0, via Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "file": "2015-06-22 Morus bassanus on Bass Rock 2.jpg"
+   },
+   "group": "Oiseaux marins",
+   "fact": "Le fou de Bassan plonge comme une flèche dans la mer, à près de 100 km/h, pour attraper des poissons.",
+   "wikidata": {
+    "P225": [
+     "Morus bassanus"
+    ],
+    "P18": [
+     "2015-06-22 Morus bassanus on Bass Rock 2.jpg",
+     "2015-06-22 Morus bassanus on Bass Rock 8.jpg",
+     "Morus bassanus adu.jpg",
+     "Northern Gannet with nest material.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q55805",
+   "name": "albatros",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Short_tailed_Albatross1.jpg/500px-Short_tailed_Albatross1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Short_tailed_Albatross1.jpg",
+    "credit": "Jlfutari at English Wikipedia — CC BY 2.5, via Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "file": "Short tailed Albatross1.jpg"
+   },
+   "group": "Oiseaux marins",
+   "fact": "L'albatros hurleur a la plus grande envergure des oiseaux : plus de 3 mètres d'une aile à l'autre.",
+   "wikidata": {
+    "P225": [
+     "Diomedeidae"
+    ],
+    "P18": [
+     "Short tailed Albatross1.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q18875",
+   "name": "sterne",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Common_tern_2025_07_08_08.jpg/500px-Common_tern_2025_07_08_08.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Common_tern_2025_07_08_08.jpg",
+    "credit": "Alexis Lours — CC BY 4.0, via Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "file": "Common tern 2025 07 08 08.jpg"
+   },
+   "group": "Oiseaux marins",
+   "fact": "Certaines sternes font chaque année l'aller-retour entre l'Arctique et l'Antarctique.",
+   "wikidata": {
+    "P225": [
+     "Sterna hirundo"
+    ],
+    "P18": [
+     "Common tern 2025 07 08 08.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q203472",
+   "name": "frégate",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Fregata_magnificens_Islas_Gal%C3%A1pagos.jpg/500px-Fregata_magnificens_Islas_Gal%C3%A1pagos.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fregata_magnificens_Islas_Gal%C3%A1pagos.jpg",
+    "credit": "macraegi — CC BY-SA 2.0, via Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "file": "Fregata magnificens Islas Galápagos.jpg"
+   },
+   "group": "Oiseaux marins",
+   "fact": "Le mâle frégate gonfle une grosse poche rouge sous son cou pour séduire les femelles.",
+   "wikidata": {
+    "P225": [
+     "Fregata"
+    ],
+    "P18": [
+     "Fregata magnificens Islas Galápagos.jpg",
+     "NPSgreaterfrigatebird.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q25928",
+   "name": "huîtrier pie",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Haematopus_ostralegus_He.jpg/500px-Haematopus_ostralegus_He.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Haematopus_ostralegus_He.jpg",
+    "credit": "Andreas Trepte — CC BY-SA 2.5, via Wikimedia Commons",
+    "license": "CC BY-SA 2.5",
+    "file": "Haematopus ostralegus He.jpg"
+   },
+   "group": "Oiseaux marins",
+   "fact": "Malgré son nom, l'huîtrier pie mange surtout des moules, des coques et des vers.",
+   "wikidata": {
+    "P225": [
+     "Haematopus ostralegus"
+    ],
+    "P18": [
+     "Haematopus ostralegus He.jpg",
+     "Haematopus ostralegus0.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q40802",
+   "name": "crabe",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Goneplax_rhomboides_2.jpg/500px-Goneplax_rhomboides_2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Goneplax_rhomboides_2.jpg",
+    "credit": "Hans Hillewaert — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Goneplax rhomboides 2.jpg"
+   },
+   "group": "Crustacés",
+   "fact": "Le crabe se déplace souvent en marchant de côté.",
+   "wikidata": {
+    "P225": [
+     "Brachyura"
+    ],
+    "P18": [
+     "Goneplax rhomboides 2.jpg",
+     "Liocarcinus vernalis.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q11827352",
+   "name": "homard",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/KreeftbijDenOsse.jpg/500px-KreeftbijDenOsse.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:KreeftbijDenOsse.jpg",
+    "credit": "Bart Braun — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "KreeftbijDenOsse.jpg"
+   },
+   "group": "Crustacés",
+   "fact": "Vivant, le homard est bleu foncé ; il ne devient rouge qu'à la cuisson.",
+   "wikidata": {
+    "P225": [
+     "Homarus"
+    ],
+    "P18": [
+     "KreeftbijDenOsse.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q916760",
+   "name": "langouste",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/California_spiny_lobster.JPG/500px-California_spiny_lobster.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:California_spiny_lobster.JPG",
+    "credit": "No machine-readable author provided. DrKjaergaard assumed (based on copyright claims). — CC BY-SA 2.5, via Wikimedia Commons",
+    "license": "CC BY-SA 2.5",
+    "file": "California spiny lobster.JPG"
+   },
+   "group": "Crustacés",
+   "fact": "Contrairement au homard, la langouste n'a pas de grosses pinces.",
+   "wikidata": {
+    "P225": [
+     "Palinuridae"
+    ],
+    "P18": [
+     "California spiny lobster.JPG",
+     "Lobster 300.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q80117",
+   "name": "crevette",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Coonstripe_shrimp.jpg/500px-Coonstripe_shrimp.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coonstripe_shrimp.jpg",
+    "credit": "The original uploader was Aquaimages at English Wikipedia . — CC BY-SA 2.5, via Wikimedia Commons",
+    "license": "CC BY-SA 2.5",
+    "file": "Coonstripe shrimp.jpg"
+   },
+   "group": "Crustacés",
+   "fact": "Certaines crevettes « nettoyeuses » débarrassent les poissons de leurs parasites.",
+   "wikidata": {
+    "P225": [
+     "Caridea"
+    ],
+    "P18": [
+     "Coonstripe shrimp.jpg",
+     "Periclimenes imperator (Emperor shrimp) on Bohadschia argus (Sea cucumber).jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q273291",
+   "name": "bernard-l'ermite",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Calliactis_and_Dardanus_001.JPG/500px-Calliactis_and_Dardanus_001.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Calliactis_and_Dardanus_001.JPG",
+    "credit": "H. Zell — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Calliactis and Dardanus 001.JPG"
+   },
+   "group": "Crustacés",
+   "fact": "Le bernard-l'ermite protège son ventre mou dans une coquille vide, qu'il change en grandissant.",
+   "wikidata": {
+    "P225": [
+     "Paguroidea"
+    ],
+    "P18": [
+     "Calliactis and Dardanus 001.JPG",
+     "DirkvdM hermit crab.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q29498",
+   "name": "krill",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Meganyctiphanes_norvegica1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Meganyctiphanes_norvegica1.jpg",
+    "credit": "Auteur inconnu — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Meganyctiphanes norvegica1.jpg"
+   },
+   "group": "Crustacés",
+   "fact": "Ce minuscule crustacé est la principale nourriture de nombreuses baleines.",
+   "wikidata": {
+    "P225": [
+     "Euphausiacea"
+    ],
+    "P18": [
+     "Meganyctiphanes norvegica1.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q2233169",
+   "name": "araignée de mer",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Centolles_del_cantabrico.jpg/500px-Centolles_del_cantabrico.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Centolles_del_cantabrico.jpg",
+    "credit": "Amasuela — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Centolles del cantabrico.jpg"
+   },
+   "group": "Crustacés",
+   "fact": "L'araignée de mer se camoufle en accrochant des algues et des éponges sur sa carapace.",
+   "wikidata": {
+    "P225": [
+     "Maja squinado"
+    ],
+    "P18": [
+     "Centolles del cantabrico.jpg",
+     "Maja squinado underside.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q551915",
+   "name": "langoustine",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Nephrops_norvegicus.jpg/500px-Nephrops_norvegicus.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nephrops_norvegicus.jpg",
+    "credit": "Hans Hillewaert — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Nephrops norvegicus.jpg"
+   },
+   "group": "Crustacés",
+   "fact": "La langoustine, cousine du homard, a de longues pinces fines et vit dans un terrier creusé dans la vase.",
+   "wikidata": {
+    "P225": [
+     "Nephrops norvegicus"
+    ],
+    "P18": [
+     "Nephrops norvegicus.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q266221",
+   "name": "balane",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Balanus_glandula01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Balanus_glandula01.jpg",
+    "credit": "DOI (Department of the Interior) — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Balanus glandula01.jpg"
+   },
+   "group": "Crustacés",
+   "fact": "La balane est un crustacé qui vit collé la tête en bas sur les rochers et attrape sa nourriture avec ses pattes.",
+   "wikidata": {
+    "P225": [
+     "Balanidae"
+    ],
+    "P18": [
+     "Balanus glandula01.jpg",
+     "Barnacles.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q40152",
+   "name": "pieuvre",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Octopus2.jpg/500px-Octopus2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Octopus2.jpg",
+    "credit": "albert kok — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Octopus2.jpg"
+   },
+   "group": "Mollusques",
+   "fact": "La pieuvre a trois cœurs et le sang bleu.",
+   "wikidata": {
+    "P225": [
+     "Octopoda"
+    ],
+    "P18": [
+     "Octopus2.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q81900",
+   "name": "calmar",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Calamar_de_arrecifes_%28Sepioteuthis_lessoniana%29%2C_Nosy_Iranja%2C_Madagascar%2C_2025-09-17%2C_DD_134.jpg/500px-Calamar_de_arrecifes_%28Sepioteuthis_lessoniana%29%2C_Nosy_Iranja%2C_Madagascar%2C_2025-09-17%2C_DD_134.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Calamar_de_arrecifes_(Sepioteuthis_lessoniana),_Nosy_Iranja,_Madagascar,_2025-09-17,_DD_134.jpg",
+    "credit": "Diego Delso — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Calamar de arrecifes (Sepioteuthis lessoniana), Nosy Iranja, Madagascar, 2025-09-17, DD 134.jpg"
+   },
+   "group": "Mollusques",
+   "fact": "Le calmar colossal a les plus grands yeux du monde animal : environ 27 cm de diamètre.",
+   "wikidata": {
+    "P225": [
+     "Teuthida"
+    ],
+    "P18": [
+     "Mastigoteuthis flammea.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q184479",
+   "name": "seiche",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Ascarosepion_latimanus_%28Reef_cuttlefish%29_dark_coloration.jpg/500px-Ascarosepion_latimanus_%28Reef_cuttlefish%29_dark_coloration.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ascarosepion_latimanus_(Reef_cuttlefish)_dark_coloration.jpg",
+    "credit": "Nhobgood Nick Hobgood — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Ascarosepion latimanus (Reef cuttlefish) dark coloration.jpg"
+   },
+   "group": "Mollusques",
+   "fact": "La seiche change de couleur en un instant pour se camoufler ou communiquer.",
+   "wikidata": {
+    "P225": [
+     "Sepiida"
+    ],
+    "P18": [
+     "Ascarosepion latimanus (Reef cuttlefish) dark coloration.jpg",
+     "Sepia officinalis (aquarium).jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q27855",
+   "name": "moule",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Miesmuscheln_Mytilus_2.jpg/500px-Miesmuscheln_Mytilus_2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Miesmuscheln_Mytilus_2.jpg",
+    "credit": "Benutzer:Darkone , 26. Oktober 2003 — CC BY-SA 2.0, via Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "file": "Miesmuscheln Mytilus 2.jpg"
+   },
+   "group": "Mollusques",
+   "fact": "La moule s'accroche aux rochers grâce à des filaments très solides appelés byssus.",
+   "wikidata": {
+    "P225": [
+     "Mytilus edulis"
+    ],
+    "P18": [
+     "Miesmuscheln Mytilus 2.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q21154",
+   "name": "huître",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Crassostrea_gigas_p1040847.jpg/500px-Crassostrea_gigas_p1040847.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Crassostrea_gigas_p1040847.jpg",
+    "credit": "No machine-readable author provided. BetacommandBot assumed (based on copyright claims). — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Crassostrea gigas p1040847.jpg"
+   },
+   "group": "Mollusques",
+   "fact": "Pour se nourrir, l'huître filtre plusieurs dizaines de litres d'eau de mer par jour.",
+   "wikidata": {
+    "P225": [
+     "Ostreidae"
+    ],
+    "P18": [
+     "Crassostrea gigas p1040847.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q1249634",
+   "name": "coquille Saint-Jacques",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Pecten_maximus_Pilgermuschel.jpg/500px-Pecten_maximus_Pilgermuschel.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pecten_maximus_Pilgermuschel.jpg",
+    "credit": "Manfred Heyde — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Pecten maximus Pilgermuschel.jpg"
+   },
+   "group": "Mollusques",
+   "fact": "La coquille Saint-Jacques nage en claquant ses deux valves et possède des dizaines de petits yeux.",
+   "wikidata": {
+    "P225": [
+     "Pecten maximus"
+    ],
+    "P18": [
+     "Pecten maximus Pilgermuschel.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q27935",
+   "name": "bigorneau",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Sea_snail%2C_underneath%2C_full_view.jpg/500px-Sea_snail%2C_underneath%2C_full_view.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sea_snail,_underneath,_full_view.jpg",
+    "credit": "Photographed by Guttorm Flatabø ( user:dittaeva ). — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Sea snail, underneath, full view.jpg"
+   },
+   "group": "Mollusques",
+   "fact": "Le bigorneau broute les algues des rochers avec une langue râpeuse appelée radula.",
+   "wikidata": {
+    "P225": [
+     "Littorina littorea"
+    ],
+    "P18": [
+     "Sea snail, underneath, full view.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q1324463",
+   "name": "nautile",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Nautilus_pompilius.jpg/500px-Nautilus_pompilius.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nautilus_pompilius.jpg",
+    "credit": "Auteur inconnu — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Nautilus pompilius.jpg"
+   },
+   "group": "Mollusques",
+   "fact": "Le nautile monte ou descend en remplissant de gaz ou de liquide les chambres de sa coquille.",
+   "wikidata": {
+    "P225": [
+     "Nautilus"
+    ],
+    "P18": [
+     "Nautilus pompilius.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q21124",
+   "name": "coque",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Coque_blanche_%28Cerastoderma_edule%29.jpg/500px-Coque_blanche_%28Cerastoderma_edule%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coque_blanche_(Cerastoderma_edule).jpg",
+    "credit": "Féron Benjamin — CC BY-SA 2.0, via Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "file": "Coque blanche (Cerastoderma edule).jpg"
+   },
+   "group": "Mollusques",
+   "fact": "La coque s'enfouit dans le sable grâce à son pied musclé.",
+   "wikidata": {
+    "P225": [
+     "Cerastoderma edule"
+    ],
+    "P18": [
+     "Coque blanche (Cerastoderma edule).jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q21116",
+   "name": "bulot",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Ecomare_-_wulk_%28wulk-3300-ogb%29.jpg/500px-Ecomare_-_wulk_%28wulk-3300-ogb%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ecomare_-_wulk_(wulk-3300-ogb).jpg",
+    "credit": "Ecomare/Oscar Bos — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Ecomare - wulk (wulk-3300-ogb).jpg"
+   },
+   "group": "Mollusques",
+   "fact": "Le bulot est un escargot de mer carnivore qui flaire ses proies de loin.",
+   "wikidata": {
+    "P225": [
+     "Buccinum undatum"
+    ],
+    "P18": [
+     "Ecomare - wulk (wulk-3300-ogb).jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q190093",
+   "name": "ormeau",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/AbaloneInside.jpg/500px-AbaloneInside.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:AbaloneInside.jpg",
+    "credit": "Auteur inconnu — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "AbaloneInside.jpg"
+   },
+   "group": "Mollusques",
+   "fact": "L'intérieur de la coquille de l'ormeau est couvert de nacre aux couleurs de l'arc-en-ciel.",
+   "wikidata": {
+    "P225": [
+     "Haliotis"
+    ],
+    "P18": [
+     "Haliotis asinina.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q182258",
+   "name": "patelle",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Common_limpets1.jpg/500px-Common_limpets1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Common_limpets1.jpg",
+    "credit": "Tango22 — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Common limpets1.jpg"
+   },
+   "group": "Mollusques",
+   "fact": "La patelle se colle si fort au rocher qu'on peut à peine la détacher, et revient toujours à la même place.",
+   "wikidata": {
+    "P225": [
+     "Patella vulgata"
+    ],
+    "P18": [
+     "Common limpets1.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q733595",
+   "name": "limace de mer",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Berghia_coerulescens_%28Laurillard%2C_1830%29.jpg/500px-Berghia_coerulescens_%28Laurillard%2C_1830%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Berghia_coerulescens_(Laurillard,_1830).jpg",
+    "credit": "Géry PARENT — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Berghia coerulescens (Laurillard, 1830).jpg"
+   },
+   "group": "Mollusques",
+   "fact": "La limace de mer est un escargot sans coquille, souvent très colorée pour avertir qu'elle est toxique.",
+   "wikidata": {
+    "P225": [
+     "Nudibranchia"
+    ],
+    "P18": [
+     "Berghia coerulescens (Laurillard, 1830).jpg",
+     "Janolus fuscus 4.jpg",
+     "Museum Wiesbaden Spanische Tänzerin.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q25349",
+   "name": "étoile de mer",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Royal_starfish_%28Astropecten_articulatus%29_on_the_beach.jpg/500px-Royal_starfish_%28Astropecten_articulatus%29_on_the_beach.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Royal_starfish_(Astropecten_articulatus)_on_the_beach.jpg",
+    "credit": "TheMargue — CC BY 2.0, via Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "file": "Royal starfish (Astropecten articulatus) on the beach.jpg"
+   },
+   "group": "Échinodermes",
+   "fact": "Si l'étoile de mer perd un bras, elle peut le faire repousser.",
+   "wikidata": {
+    "P225": [
+     "Asteroidea"
+    ],
+    "P18": [
+     "Royal starfish (Astropecten articulatus) on the beach.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q83483",
+   "name": "oursin",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Paracentrotus_lividus_profil.JPG/500px-Paracentrotus_lividus_profil.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Paracentrotus_lividus_profil.JPG",
+    "credit": "Frédéric Ducarme — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Paracentrotus lividus profil.JPG"
+   },
+   "group": "Échinodermes",
+   "fact": "La bouche de l'oursin se trouve sous son corps et possède cinq dents.",
+   "wikidata": {
+    "P225": [
+     "Echinoidea"
+    ],
+    "P18": [
+     "Paracentrotus lividus profil.JPG"
+    ]
+   }
+  },
+  {
+   "id": "Q127470",
+   "name": "concombre de mer",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Cohombro_marr%C3%B3n_%28Holothuria_tubulosa%29%2C_Parque_natural_de_la_Arr%C3%A1bida%2C_Portugal%2C_2021-09-09%2C_DD_27.jpg/500px-Cohombro_marr%C3%B3n_%28Holothuria_tubulosa%29%2C_Parque_natural_de_la_Arr%C3%A1bida%2C_Portugal%2C_2021-09-09%2C_DD_27.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cohombro_marr%C3%B3n_(Holothuria_tubulosa),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2021-09-09,_DD_27.jpg",
+    "credit": "Diego Delso — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Cohombro marrón (Holothuria tubulosa), Parque natural de la Arrábida, Portugal, 2021-09-09, DD 27.jpg"
+   },
+   "group": "Échinodermes",
+   "fact": "Pour se défendre, le concombre de mer peut expulser une partie de ses organes, qui repoussent ensuite.",
+   "wikidata": {
+    "P225": [
+     "Holothuroidea"
+    ],
+    "P18": [
+     "Cucumaria miniata.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q272388",
+   "name": "méduse",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Cauliflour_Jellyfish%2C_Cephea_cephea_at_Marsa_Shouna%2C_Red_Sea%2C_Egypt_SCUBA.jpg/500px-Cauliflour_Jellyfish%2C_Cephea_cephea_at_Marsa_Shouna%2C_Red_Sea%2C_Egypt_SCUBA.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cauliflour_Jellyfish,_Cephea_cephea_at_Marsa_Shouna,_Red_Sea,_Egypt_SCUBA.jpg",
+    "credit": "Derek Keats — CC BY-SA 2.0, via Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "file": "Cauliflour Jellyfish, Cephea cephea at Marsa Shouna, Red Sea, Egypt SCUBA.jpg"
+   },
+   "group": "Cnidaires",
+   "fact": "La méduse est faite à 95 % d'eau et n'a ni cerveau ni cœur.",
+   "wikidata": {
+    "P225": [
+     "Scyphozoa"
+    ],
+    "P18": [
+     "Cauliflour Jellyfish, Cephea cephea at Marsa Shouna, Red Sea, Egypt SCUBA.jpg",
+     "Jelly Monterey.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q195605",
+   "name": "corail",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Brain_coral.jpg/500px-Brain_coral.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Brain_coral.jpg",
+    "credit": "Auteur inconnu — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Brain coral.jpg"
+   },
+   "group": "Cnidaires",
+   "fact": "Le corail est un animal : un récif est formé de milliers de minuscules polypes.",
+   "wikidata": {
+    "P225": [
+     "Scleractinia"
+    ],
+    "P18": [
+     "Brain coral.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q147256",
+   "name": "anémone de mer",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/An%C3%A9mona_magn%C3%ADfica_%28Radianthus_magnifica%29%2C_Zanz%C3%ADbar%2C_Tanzania%2C_2024-05-29%2C_DD_51.jpg/500px-An%C3%A9mona_magn%C3%ADfica_%28Radianthus_magnifica%29%2C_Zanz%C3%ADbar%2C_Tanzania%2C_2024-05-29%2C_DD_51.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:An%C3%A9mona_magn%C3%ADfica_(Radianthus_magnifica),_Zanz%C3%ADbar,_Tanzania,_2024-05-29,_DD_51.jpg",
+    "credit": "Diego Delso — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Anémona magnífica (Radianthus magnifica), Zanzíbar, Tanzania, 2024-05-29, DD 51.jpg"
+   },
+   "group": "Cnidaires",
+   "fact": "L'anémone de mer ressemble à une fleur, mais c'est un animal qui attrape ses proies avec ses tentacules.",
+   "wikidata": {
+    "P225": [
+     "Actiniaria"
+    ],
+    "P18": [
+     "Actiniaria.jpg",
+     "Anemone monterey madrabbit.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q202526",
+   "name": "physalie",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Portuguese_Man-O-War_%28Physalia_physalis%29.jpg/500px-Portuguese_Man-O-War_%28Physalia_physalis%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Portuguese_Man-O-War_(Physalia_physalis).jpg",
+    "credit": "Image courtesy of Islands in the Sea 2002, NOAA/OER. — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Portuguese Man-O-War (Physalia physalis).jpg"
+   },
+   "group": "Cnidaires",
+   "fact": "La physalie n'est pas une méduse mais une colonie d'organismes ; ses filaments très urticants dépassent souvent 10 mètres.",
+   "wikidata": {
+    "P225": [
+     "Physalia physalis"
+    ],
+    "P18": [
+     "Portuguese Man-O-War (Physalia physalis).jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q146668",
+   "name": "gorgone",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Paramuricea_clavata_C%C3%B4te_bleue.jpg/500px-Paramuricea_clavata_C%C3%B4te_bleue.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Paramuricea_clavata_C%C3%B4te_bleue.jpg",
+    "credit": "FredD — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Paramuricea clavata Côte bleue.jpg"
+   },
+   "group": "Cnidaires",
+   "fact": "La gorgone ressemble à une plante en éventail, mais c'est une colonie d'animaux, cousins du corail.",
+   "wikidata": {
+    "P225": [
+     "Paramuricea clavata"
+    ],
+    "P18": [
+     "Paramuricea clavata Côte bleue.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q18960",
+   "name": "éponge",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Vaasspons2.jpg/500px-Vaasspons2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Vaasspons2.jpg",
+    "credit": "Albert Kok at Dutch Wikipedia ( Original text: Albert Kok ) — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Vaasspons2.jpg"
+   },
+   "group": "Éponges",
+   "fact": "L'éponge est l'un des animaux les plus simples : elle n'a ni bouche, ni muscles, ni organes.",
+   "wikidata": {
+    "P225": [
+     "Porifera"
+    ],
+    "P18": [
+     "Vaasspons2.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q21155",
+   "name": "arénicole",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Arenicola_marina.JPG/500px-Arenicola_marina.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Arenicola_marina.JPG",
+    "credit": "Auguste Le Roux — CC BY 3.0, via Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "file": "Arenicola marina.JPG"
+   },
+   "group": "Vers marins",
+   "fact": "Les petits tortillons de sable sur la plage sont les « crottes » de l'arénicole, un ver caché dans son terrier.",
+   "wikidata": {
+    "P225": [
+     "Arenicola marina"
+    ],
+    "P18": [
+     "Arenicola marina.JPG"
+    ]
+   }
+  },
+  {
+   "id": "Q852879",
+   "name": "laitue de mer",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Sea_lettuce_in_Brofjorden_1_-_cropped.jpg/500px-Sea_lettuce_in_Brofjorden_1_-_cropped.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sea_lettuce_in_Brofjorden_1_-_cropped.jpg",
+    "credit": "W.carter — CC0, via Wikimedia Commons",
+    "license": "CC0",
+    "file": "Sea lettuce in Brofjorden 1 - cropped.jpg"
+   },
+   "group": "Algues",
+   "fact": "La laitue de mer est une algue verte comestible qui pousse très vite.",
+   "wikidata": {
+    "P225": [
+     "Ulva lactuca"
+    ],
+    "P18": [
+     "Sea lettuce in Brofjorden 1 - cropped.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q310748",
+   "name": "laminaire",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Algues_brunes_%28Laminaria_digitata%29_et_Fucus%2C_au_%22Gros_Rocher%22_%28Ifremer_00532-64400%29.jpg/500px-Algues_brunes_%28Laminaria_digitata%29_et_Fucus%2C_au_%22Gros_Rocher%22_%28Ifremer_00532-64400%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Algues_brunes_(Laminaria_digitata)_et_Fucus,_au_%22Gros_Rocher%22_(Ifremer_00532-64400).jpg",
+    "credit": "Olivier Barbaroux — CC BY 4.0, via Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "file": "Algues brunes (Laminaria digitata) et Fucus, au \"Gros Rocher\" (Ifremer 00532-64400).jpg"
+   },
+   "group": "Algues",
+   "fact": "Ces grandes algues brunes forment de véritables forêts sous-marines.",
+   "wikidata": {
+    "P225": [
+     "Laminaria"
+    ],
+    "P18": [
+     "Laminaria hyperborea - Köhler–s Medizinal-Pflanzen-214.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q103169",
+   "name": "algue rouge",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Palmaria_palmata.jpg/500px-Palmaria_palmata.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Palmaria_palmata.jpg",
+    "credit": "Voctir — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Palmaria palmata.jpg"
+   },
+   "group": "Algues",
+   "fact": "Les algues rouges vivent plus profond que les autres, car elles captent la lumière bleue.",
+   "wikidata": {
+    "P225": [
+     "Rhodophyta"
+    ],
+    "P18": [
+     "Chondrus crispus - Köhler–s Medizinal-Pflanzen-034.jpg"
+    ]
+   }
+  },
+  {
+   "id": "Q754755",
+   "name": "fucus",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Fucus_vesicolosus_DSCF2551.JPG/500px-Fucus_vesicolosus_DSCF2551.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Fucus_vesicolosus_DSCF2551.JPG",
+    "credit": "Teun Spaans — CC BY 2.5, via Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "file": "Fucus vesicolosus DSCF2551.JPG"
+   },
+   "group": "Algues",
+   "fact": "Le fucus a de petites boules remplies d'air qui le font flotter vers la lumière.",
+   "wikidata": {
+    "P225": [
+     "Fucus vesiculosus"
+    ],
+    "P18": [
+     "Fucus vesicolosus DSCF2551.JPG"
+    ]
+   }
+  },
+  {
+   "id": "Q544137",
+   "name": "posidonie",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Posidonia_oceanica_%28L%29.jpg/500px-Posidonia_oceanica_%28L%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Posidonia_oceanica_(L).jpg",
+    "credit": "Frédéric Ducarme — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Posidonia oceanica (L).jpg"
+   },
+   "group": "Plantes marines",
+   "fact": "La posidonie n'est pas une algue mais une vraie plante à fleurs, qui forme des prairies sous la Méditerranée.",
+   "wikidata": {
+    "P225": [
+     "Posidonia oceanica"
+    ],
+    "P18": [
+     "Posidonia oceanica (L).jpg"
+    ]
+   }
+  }
+ ]
+}

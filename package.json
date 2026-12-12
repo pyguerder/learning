@@ -1,0 +1,11 @@
+{
+  "name": "apprendre-en-jouant",
+  "private": true,
+  "type": "module",
+  "description": "Adaptive, subject-agnostic quiz game (static site).",
+  "license": "MIT",
+  "scripts": {
+    "test": "for f in data/*.fr.json; do node tests/engine.test.mjs $f || exit 1; done",
+    "serve": "python3 -m http.server 8000"
+  }
+}
