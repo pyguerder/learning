@@ -120,6 +120,32 @@ def commons_image_info(filenames, width=330):
     return out
 
 
+def commons_file_from_upload_url(url):
+    """File name of a Commons file URL (upload. or thumb.wikimedia.org, original or thumbnail), else None.
+    '.../commons/thumb/e/e8/A_b.jpg/330px-A_b.jpg' and '.../commons/e/e8/A_b.jpg' -> 'A b.jpg'"""
+    m = re.match(r"^https?://(?:upload|thumb)\.wikimedia\.org/wikipedia/commons/(?:thumb/)?[0-9a-f]/[0-9a-f]{2}/([^/?#]+)", url)
+    return urllib.parse.unquote(m.group(1)).replace("_", " ") if m else None
+
+
+def commons_missing_files(filenames):
+    """Subset of the given Commons file names that do not exist (one API call per 50 files)."""
+    missing = set()
+    names = list(dict.fromkeys(filenames))
+    for i in range(0, len(names), 50):
+        batch = names[i:i + 50]
+        d = http_get_json(COMMONS_API, {
+            "action": "query", "format": "json", "titles": "|".join("File:" + n for n in batch),
+        })
+        normalized = {n["to"]: n["from"] for n in d["query"].get("normalized", [])}
+        for page in d["query"]["pages"].values():
+            # a file hosted on Commons has a page with "missing" only if it does not exist at all
+            if "missing" in page and page.get("imagerepository") != "shared":
+                title = page["title"]
+                missing.add(normalized.get(title, title)[len("File:"):])
+        time.sleep(0.5)
+    return missing
+
+
 def commons_geoshape(name):
     """Download a Data:*.map file from Commons (GeoJSON + metadata)."""
     title = name if name.startswith("Data:") else "Data:" + name

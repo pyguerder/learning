@@ -15,6 +15,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -67,45 +68,69 @@ def check_structure(ds, problems):
                 problems.append(f"{iid} / {a}: non-free or missing license ({v.get('license')!r})")
 
 
-def url_ok(url):
-    req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": wm.USER_AGENT})
+RATE_LIMITED = (429, 503)  # "too many requests": says nothing about the URL itself
+
+
+def _request_status(url, method, headers):
+    req = urllib.request.Request(url, method=method, headers={"User-Agent": wm.USER_AGENT, **headers})
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
-            return r.status < 400, r.status
+            return r.status, None
     except urllib.error.HTTPError as e:
-        if e.code in (403, 405, 429):  # some servers reject HEAD: retry with GET
-            try:
-                req = urllib.request.Request(url, headers={"User-Agent": wm.USER_AGENT, "Range": "bytes=0-0"})
-                with urllib.request.urlopen(req, timeout=30) as r:
-                    return r.status < 400, r.status
-            except urllib.error.HTTPError as e2:
-                return False, e2.code
-            except Exception as e2:  # noqa: BLE001
-                return False, str(e2)
-        return False, e.code
-    except Exception as e:  # noqa: BLE001
-        return False, str(e)
+        return e.code, e.headers.get("Retry-After")
 
 
-def check_urls(ds, problems):
+def url_status(url, retries=3):
+    """HTTP status of a URL (HEAD, then a 1-byte GET for servers that reject HEAD); waits and
+    retries when the server is rate limiting."""
+    for attempt in range(retries):
+        try:
+            status, retry_after = _request_status(url, "HEAD", {})
+            if status in (403, 405) or status in RATE_LIMITED:
+                status, retry_after = _request_status(url, "GET", {"Range": "bytes=0-0"})
+        except Exception as e:  # noqa: BLE001
+            return str(e)
+        if status not in RATE_LIMITED or attempt == retries - 1:
+            return status
+        wait = int(retry_after) if (retry_after or "").isdigit() else 10 * (attempt + 1)
+        time.sleep(min(wait, 120))
+    return status
+
+
+def check_urls(ds, problems, notes):
     attrs = ds["attributes"]
-    remote = []
+    commons, remote = [], []
     for it in ds["items"]:
         for a, d in attrs.items():
             v = it.get(a)
             if d.get("type") != "image" or not isinstance(v, dict) or not v.get("url"):
                 continue
             url = v["url"]
-            if re.match(r"^https?://", url):
+            name = wm.commons_file_from_upload_url(url)
+            if name:
+                commons.append((it["id"], a, url, name))
+            elif re.match(r"^https?://", url):
                 remote.append((it["id"], a, url))
             elif not (ROOT / url).is_file():
                 problems.append(f"{it['id']} / {a}: local file missing ({url})")
-    with ThreadPoolExecutor(max_workers=4) as pool:
-        results = list(pool.map(lambda t: (t, url_ok(t[2])), remote))
-    for (iid, a, url), (ok, status) in results:
-        if not ok:
+    # Commons files: existence checked through the API, 50 files per call, instead of one request
+    # per image to upload.wikimedia.org (which rate-limits shared CI addresses with HTTP 429)
+    missing = wm.commons_missing_files([name for *_, name in commons]) if commons else set()
+    for iid, a, url, name in commons:
+        if name in missing:
+            problems.append(f"{iid} / {a}: Commons file deleted or renamed ({name}) {url}")
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        results = list(pool.map(lambda t: (t, url_status(t[2])), remote))
+    limited = 0
+    for (iid, a, url), status in results:
+        if status in RATE_LIMITED:
+            limited += 1
+            print(f"  warning: {iid} / {a}: not checked, server rate limiting ({status}) {url}")
+        elif not isinstance(status, int) or status >= 400:
             problems.append(f"{iid} / {a}: dead URL ({status}) {url}")
-    return len(remote)
+    notes.append(f"{len(commons)} Commons files and {len(remote)} other URLs checked")
+    if limited:
+        notes.append(f"{limited} not checked (rate limited)")
 
 
 def check_wikidata(ds, problems):
@@ -152,7 +177,7 @@ def main():
                 problems.append(f"File id ({ds.get('id')}) differs from catalog ({entry['id']})")
             check_structure(ds, problems)
             if do_urls:
-                notes.append(f"{check_urls(ds, problems)} URLs checked")
+                check_urls(ds, problems, notes)
             if do_wd:
                 notes.append(f"{check_wikidata(ds, problems)} Wikidata items compared")
         title = f"{entry['title']} ({entry['file']})"

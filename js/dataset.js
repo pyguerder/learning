@@ -35,7 +35,7 @@ function defaultPrompt(ds, qt) {
 
 /** Generates single-choice question types for each pair of attributes. */
 function generateQuestionTypes(ds) {
-  const attrs = Object.keys(ds.attributes).filter((a) => !["group", "info"].includes(ds.attributes[a].role));
+  const attrs = Object.keys(ds.attributes).filter((a) => !["group", "info", "kind"].includes(ds.attributes[a].role));
   const out = [];
   for (const g of attrs) for (const f of attrs) if (g !== f) out.push({ id: `${g}>${f}`, given: g, find: f, mode: "single" });
   return out;
@@ -43,6 +43,7 @@ function generateQuestionTypes(ds) {
 
 export function prepare(ds) {
   ds.groupAttr = Object.keys(ds.attributes).find((a) => ds.attributes[a].role === "group") || null;
+  ds.kindAttr = Object.keys(ds.attributes).find((a) => ds.attributes[a].role === "kind") || null;
   ds.titleAttr =
     Object.keys(ds.attributes).find((a) => ds.attributes[a].role === "title") ||
     Object.keys(ds.attributes).find((a) => ds.attributes[a].type === "text");

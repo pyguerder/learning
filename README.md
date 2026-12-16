@@ -12,7 +12,7 @@ Available datasets:
 | Conjugaison (conjugation, CE1-CE2) | `data/conjugaison-ce1-ce2.fr.json` | 15 verbs (être, avoir, -er verbs, frequent irregular verbs) × présent, futur, imparfait, passé composé × 6 persons: sentence to complete, infinitive, tense |
 | Grammaire (grammar, CE1-CE2) | `data/grammaire-ce1-ce2.fr.json` | Grammatical homophones (a/à, et/est, son/sont, then on/ont, ou/où, ces/ses), adjective agreement, parts of speech, noun plurals |
 | Vie marine (simple) (marine life) | `data/vie-marine-simple.fr.json` | 99 marine living things (animals, algae and plants) in 12 groups: name, photo, group, « Le savais-tu ? » (did you know?) |
-| Biologie marine (complexe) (marine biology, advanced) | coming soon | exact species, lists provided by the author |
+| Biologie marine (marine biology, diving course) | `data/biologie-marine.fr.json` | 15 groups (criterion, diving sign), their sub-groups and species (vernacular name, alias, photo); species lists provided by the author |
 
 ## Running the game
 
@@ -169,7 +169,10 @@ the language appears in the file name (`*.fr.json`) and in the `language` field.
 - **Attribute types**: `text` or `image`. An image is an object `{url, credit, license, source, file}`.
   The `"border": true` option on an image attribute adds a 1 px black border (flags: avoids white on white).
 - **Roles**: `title` (name shown on the card), `group` (attribute used to group the options),
-  `info` (text shown only on the card, never in a question — e.g. « Le savais-tu ? »).
+  `info` (text shown only on the card, never in a question — e.g. « Le savais-tu ? »),
+  `kind` (type of card when a dataset mixes several kinds of items, e.g. « Groupe », « Sous-groupe »,
+  « Espèce »: shown above the card title and offered as a filter on the cards screen; combine it
+  with `where` so that each question type only uses one kind of card).
 - **`"balanceGroups": true` option** (at dataset level): a group is drawn at random first,
   then an item within that group. Without it, items are drawn one by one and large
   groups dominate (54 African countries versus 6 in East Asia). Enabled for countries, not for
@@ -207,6 +210,7 @@ Commons. Each image stores its URL and credits.
 | `python3 tools/build_conjugaison.py` | Regenerates « Conjugaison »: conjugation tables, sentences and reminders written by hand in the script (no external source) |
 | `python3 tools/build_grammaire.py` | Regenerates « Grammaire »: homophone sentences, adjectives, parts of speech and plurals written by hand in the script |
 | `python3 tools/build_marine_simple.py` | Regenerates « Vie marine »: list of items, groups and « Le savais-tu ? » in the script; Wikidata P18 photo or a hand-picked Commons file (`IMAGE_OVERRIDES`); no images copied into the repository |
+| `python3 tools/build_biologie_marine.py` | Regenerates « Biologie marine »: groups (criterion, how to make the sign), sub-groups and species written in the script; species photo from Wikidata P18 or a Commons file; sign images from `data/images/signes/<group-slug>.*` |
 | `python3 tools/check_datasets.py` | Check: structure, licenses, dead URLs, missing local files, changed Wikidata values (`--no-urls`, `--no-wikidata`, or a dataset id to target one) |
 | `node tests/engine.test.mjs [dataset.json]` | Simulation of 300 sequences: uniqueness of options, group rule, multiple answers, matching |
 

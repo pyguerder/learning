@@ -62,8 +62,14 @@ for (let seq = 0; seq < 300; seq++) {
       assert.equal(new Set(keys).size, keys.length, `duplicate options (${qt.id})`);
       const n = qt.choices || settings.choices;
       const distinct = new Set(qt.eligible.map((it) => valueKey(ds, qt.find, it[qt.find]))).size;
-      assert.equal(q.options.length, Math.min(n, distinct), `number of options (${qt.id})`);
       const correct = q.options.filter((o) => o.correct);
+      // With several correct answers, the wrong options can only come from the values that are not
+      // correct for this question: a small dataset may not have enough of them to fill all the choices.
+      const correctKeys = qt.answersByGiven.get(valueKey(ds, qt.given, q.given));
+      const wrongDistinct = new Set(qt.eligible.map((it) => valueKey(ds, qt.find, it[qt.find]))
+        .filter((k) => !correctKeys.has(k))).size;
+      const expected = qt.multi ? Math.min(n, correct.length + wrongDistinct) : Math.min(n, distinct);
+      assert.equal(q.options.length, expected, `number of options (${qt.id})`);
       if (!qt.multi) assert.equal(correct.length, 1, "exactly one correct answer");
       for (const o of q.options) {
         const really = qt.answersByGiven.get(valueKey(ds, qt.given, q.given)).has(valueKey(ds, qt.find, o.value));
@@ -80,7 +86,12 @@ for (let seq = 0; seq < 300; seq++) {
     } else {
       assert.equal(new Set(q.items.map((it) => valueKey(ds, qt.given, it[qt.given]))).size, q.items.length);
       assert.equal(new Set(q.items.map((it) => valueKey(ds, qt.find, it[qt.find]))).size, q.items.length);
-      assert.equal(q.items.length, settings.choices);
+      // Pairs are not repeated within a sequence: a type with few items may run short of companions.
+      if (qt.eligible.length >= settings.sequenceLength * settings.choices) {
+        assert.equal(q.items.length, settings.choices, `number of pairs (${qt.id})`);
+      } else {
+        assert.ok(q.items.length >= 2 && q.items.length <= settings.choices, `number of pairs (${qt.id})`);
+      }
       for (const it of q.items) answer(statKey(qt, it), Math.random() < 0.7);
     }
   }

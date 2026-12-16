@@ -14,6 +14,13 @@
     "language": "fr"
   },
   {
+    "id": "biologie-marine",
+    "file": "biologie-marine.fr.json",
+    "title": "Biologie marine",
+    "description": "Plongée : groupes, critères, signes, sous-groupes et espèces.",
+    "language": "fr"
+  },
+  {
     "id": "conjugaison-ce1-ce2",
     "file": "conjugaison-ce1-ce2.fr.json",
     "title": "Conjugaison",

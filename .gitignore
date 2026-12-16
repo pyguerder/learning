@@ -2,3 +2,7 @@ __pycache__/
 *.pyc
 node_modules/
 .DS_Store
+
+# Gemini API keys and generated drafts
+image_generation/keys.txt
+image_generation/out/

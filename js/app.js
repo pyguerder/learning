@@ -70,7 +70,8 @@ async function getDataset(id) {
 function itemCard(ds, item, { title } = {}) {
   const rows = [];
   for (const [attr, def] of Object.entries(ds.attributes)) {
-    if (attr === ds.titleAttr || item[attr] == null || item[attr] === "") continue;
+    if (attr === ds.titleAttr || attr === ds.kindAttr || item[attr] == null || item[attr] === "") continue;
+    if (attr === ds.groupAttr && item[attr] === item[ds.titleAttr]) continue; // a group card belongs to itself
     const v = item[attr];
     if (def.role === "info") {
       rows.push(h("p", { class: "card-info" }, h("strong", {}, `${def.label} `), v));
@@ -87,8 +88,9 @@ function itemCard(ds, item, { title } = {}) {
       rows.push(h("div", { class: "card-row" }, h("span", { class: "card-label" }, def.label), h("span", { class: "card-value" }, v)));
     }
   }
+  const kind = ds.kindAttr ? item[ds.kindAttr] : null;
   return h("article", { class: "card" },
-    title ? h("p", { class: "card-kicker" }, title) : null,
+    title || kind ? h("p", { class: "card-kicker" }, [title, kind].filter(Boolean).join(" · ")) : null,
     h("h3", {}, item[ds.titleAttr]),
     ...rows);
 }
@@ -555,6 +557,12 @@ async function cardsScreen(dsId) {
       h("option", { value: "" }, `${ds.attributes[ds.groupAttr].label} : tout afficher`),
       ...groups.map((g) => h("option", { value: g }, g)))
     : null;
+  const kinds = ds.kindAttr ? [...new Set(ds.items.map((i) => i[ds.kindAttr]).filter(Boolean))] : [];
+  const kindSel = kinds.length > 1
+    ? h("select", { "aria-label": ds.attributes[ds.kindAttr].label },
+      h("option", { value: "" }, `${ds.attributes[ds.kindAttr].label} : tout afficher`),
+      ...kinds.map((k) => h("option", { value: k }, k)))
+    : null;
   const list = h("div", { class: "cards grid" });
   const count = h("p", { class: "muted" });
   const norm = (s) => String(s).normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase();
@@ -562,14 +570,17 @@ async function cardsScreen(dsId) {
   function render() {
     const q = norm(search.value.trim());
     const g = groupSel?.value;
+    const k = kindSel?.value;
     const items = ds.items.filter((it) =>
       (!g || it[ds.groupAttr] === g) &&
+      (!k || it[ds.kindAttr] === k) &&
       (!q || Object.entries(ds.attributes).some(([a, d]) => d.type === "text" && it[a] && norm(it[a]).includes(q))));
     count.textContent = `${items.length} ${ds.itemLabel || "éléments"}`;
     list.replaceChildren(...items.map((it) => itemCard(ds, it)));
   }
   search.addEventListener("input", render);
   groupSel?.addEventListener("change", render);
+  kindSel?.addEventListener("change", render);
 
   const otherDs = catalog.length > 1
     ? h("select", { "aria-label": "Jeu de données", onchange: (e) => cardsScreen(e.target.value) },
@@ -578,7 +589,7 @@ async function cardsScreen(dsId) {
 
   screen(
     h("header", { class: "top" }, h("button", { class: "btn link", onclick: () => home() }, "← Accueil"), h("h1", {}, `Fiches — ${ds.title}`)),
-    h("div", { class: "filters" }, otherDs, search, groupSel),
+    h("div", { class: "filters" }, otherDs, search, kindSel, groupSel),
     count,
     list,
     h("p", { class: "muted small" }, "Images : Wikimedia Commons, sous licences libres (crédits sous chaque image). Données : Wikidata (CC0)."));
