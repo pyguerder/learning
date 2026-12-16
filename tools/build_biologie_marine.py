@@ -73,7 +73,7 @@ GROUPS = [
     ("Cnidaires", None,
      "Cellules urticantes ; bouche unique entourée de tentacules",
      "L'index pointé vers le bas qui pique la paume de l'autre main, tenue à plat."),
-    ("Cténophores", None,
+    ("Cténaires", "Cténophores",
      "Cellules collantes ; corps transparent et fragile",
      "Une main à plat ; le pouce de l'autre main vient se coller dessus : ça colle."),
     ("Plathelminthes", "Vers plats, planaires",
@@ -101,7 +101,7 @@ TRIVIA = {
     "Chéloniens": "Il existe 7 espèces de tortues marines dans le monde ; 3 fréquentent la Méditerranée : caouanne, tortue verte et tortue luth.",
     "Spongiaires": "L'éponge de bain naturelle est le squelette souple d'une éponge du genre Spongia, pêchée en Méditerranée depuis l'Antiquité.",
     "Cnidaires": "Leur nom vient du grec knidê, « ortie » : comme elle, ils piquent.",
-    "Cténophores": "Leur nom signifie « porteurs de peignes » : leurs rangées de cils décomposent la lumière en reflets arc-en-ciel.",
+    "Cténaires": "Leur nom signifie « porteurs de peignes » : leurs rangées de cils décomposent la lumière en reflets arc-en-ciel.",
     "Plathelminthes": "Ils n'ont pas de branchies : grâce à leur corps très plat, ils respirent par toute la surface de leur peau.",
     "Annélides": "Leur nom vient du latin anellus, « petit anneau » ; le panache du spirographe se rétracte au moindre passage d'une ombre.",
     "Mollusques": "Leur nom vient du latin mollis, « mou » ; avec environ 85 000 espèces, c'est le deuxième groupe d'animaux après les arthropodes.",
@@ -148,12 +148,21 @@ SUMMARY = {
                 "on les trouve donc là où la lumière pénètre, surtout près de la surface. Les herbiers de "
                 "posidonie abritent et nourrissent de nombreuses espèces et protègent les plages de l'érosion. "
                 "Reproduction sexuée ou végétative. Consommés par les oursins, les saupes et certains mollusques.",
-    "Mammifères": "Cétacés comme les dauphins et les baleines, pinnipèdes comme les phoques, et siréniens comme "
-                  "les lamantins. Ils respirent de l'air avec des poumons et doivent remonter à la surface ; leur "
-                  "sang chaud est protégé du froid par une épaisse couche de graisse. Les femelles mettent au "
-                  "monde un petit qu'elles allaitent. En Méditerranée : grand dauphin, dauphin bleu et blanc, "
-                  "rorqual commun, cachalot, globicéphale et, très rare, phoque moine. Prédateurs : grands requins, "
-                  "orques, et surtout l'homme.",
+    "Mammifères": "Quatre sous-groupes : les cétacés mysticètes, ou baleines à fanons, qui filtrent l'eau ; "
+                  "les cétacés odontocètes, ou cétacés à dents, comme les dauphins, l'orque ou le cachalot ; les "
+                  "pinnipèdes comme les phoques et les otaries ; les siréniens comme le dugong et les lamantins. "
+                  "Ils se sont diversifiés après la disparition des dinosaures, il y a 66 millions d'années. Ils "
+                  "respirent de l'air avec des poumons et doivent remonter à la surface ; les femelles mettent au "
+                  "monde un petit qu'elles allaitent. Sang chaud, protégé du froid par une épaisse couche de "
+                  "graisse. Épiderme très sensible. Audition très développée chez les cétacés : les odontocètes "
+                  "chassent par écholocation, et les groupes de cétacés ont leurs propres dialectes. En apnée, le "
+                  "cœur ralentit ; un réseau admirable, maillage de vaisseaux autour des veines et des artères, "
+                  "aide à garder la chaleur et réserve le sang au cœur et au cerveau ; les muscles produisent "
+                  "leur énergie sans oxygène. Le cachalot tient jusqu'à 2 heures en apnée. Régime selon l'espèce : "
+                  "plancton et krill, poissons, poulpes, calmars, crustacés, bébés tortues ; l'orque chasse aussi "
+                  "d'autres cétacés et des pinnipèdes, le phoque léopard des oiseaux. En Méditerranée : grand "
+                  "dauphin, dauphin bleu et blanc, rorqual commun, cachalot, globicéphale et, très rare, phoque "
+                  "moine. Prédateurs : orques, requins, et surtout l'homme.",
     "Chéloniens": "Reptiles marins qui respirent de l'air : plastron sous le ventre, carapace dorsale couverte "
                   "d'écailles de kératine, sauf chez la tortue luth dont la carapace est un cuir épais. Forme "
                   "hydrodynamique, pointes à 35 km/h. Présentes dans les mers chaudes et tempérées. Bonne vue sous "
@@ -178,12 +187,20 @@ SUMMARY = {
                  "squelette calcaire ou corné. Reproduction sexuée ou par bourgeonnement. Prédateurs : "
                  "nudibranches, qui récupèrent parfois les cellules urticantes pour se défendre, tortues, "
                  "poissons-lunes.",
-    "Cténophores": "Animaux gélatineux et transparents qui ressemblent à des méduses, mais ne piquent pas. Ils "
-                   "nagent grâce à huit rangées de cils en peigne qui irisent la lumière. Ils capturent le "
-                   "plancton avec des tentacules garnis de cellules collantes, les colloblastes, ou l'avalent "
-                   "directement. Très fragiles, ils se déchirent au moindre contact. Hermaphrodites. Le "
+    "Cténaires": "Animaux gélatineux et transparents, un peu visqueux et collants, présents dans toutes les "
+                   "mers et océans. Presque tous pélagiques, de la surface aux abysses, où vivent de nombreuses "
+                   "espèces. Deux types : les cténophores tentaculés, comme la groseille de mer, et les "
+                   "cténophores nus, sans tentacules, comme le béroé. De quelques centimètres à 1,5 m pour la ceinture de Vénus. "
+                   "Corps fait d'une gelée riche en collagène et de tissus conjonctifs. Ni cerveau, ni cœur, ni "
+                   "organes excréteurs ou respiratoires : quelques neurones, une bouche, un pharynx, un estomac "
+                   "et un anus. Ils nagent grâce à huit rangées de cils en peigne qui décomposent la lumière en "
+                   "reflets irisés ; beaucoup sont aussi bioluminescents. Un organe d'équilibre, le statocyste, "
+                   "commande les peignes pour régler l'orientation et la vitesse. Les tentacules, garnis de "
+                   "filaments, les tentilles, et de cellules collantes, les colloblastes, se rétractent dans "
+                   "des gaines. Ils ne piquent pas, à de rares exceptions près. Fort pouvoir de régénération. "
+                   "Hermaphrodites. Ils mangent du plancton, d'autres cténophores et des méduses ; le "
                    "cténophore américain Mnemiopsis, introduit par les navires, a bouleversé la mer Noire. "
-                   "Prédateurs : d'autres cténophores comme le béroé, méduses, tortues.",
+                   "Prédateurs : autres cténophores comme le béroé, méduses, poissons, tortues.",
     "Plathelminthes": "Vers plats sans anneaux, au corps mince et mou qui glisse sur le fond ou ondule en pleine "
                       "eau. Les espèces marines sont souvent très colorées, pour avertir les prédateurs de leur "
                       "mauvais goût ou de leur toxicité. Une seule ouverture, la bouche, sous le ventre. "
@@ -205,10 +222,16 @@ SUMMARY = {
 SUBGROUPS = [
     ("Hydraires", None, "Cnidaires"),
     ("Anthozoaires", None, "Cnidaires"),
+    ("Cétacés mysticètes", "Baleines à fanons", "Mammifères"),
+    ("Cétacés odontocètes", "Cétacés à dents", "Mammifères"),
+    ("Pinnipèdes", None, "Mammifères"),
+    ("Siréniens", None, "Mammifères"),
+    ("Cténophores tentaculés", None, "Cténaires"),
+    ("Cténophores nus", "Sans tentacules", "Cténaires"),
     ("Bivalves", None, "Mollusques"),
     ("Gastéropodes à coquille", None, "Mollusques"),
     ("Nudibranches", None, "Mollusques"),
-    ("Autres limaces de mer", None, "Mollusques"),
+    ("Limaces de mer à parapodes", None, "Mollusques"),
 ]
 
 # (name, alias, sub-group or group name, Wikidata QID or None, Commons file or None)
@@ -240,15 +263,37 @@ SPECIES = [
     ("Ophiure", "Ophiure fragile", "Échinodermes", "Q937173",  # Ophiothrix fragilis
      "Ophiothrix fragilis Banyuls.jpg"),
     ("Comatule", None, "Échinodermes", "Q839481", None),  # Antedon mediterranea
-    # Cténophores
-    ("Groseille de mer", None, "Cténophores", "Q1552292",  # Pleurobrachia pileus
+    # Cténaires
+    ("Groseille de mer", None, "Cténophores tentaculés", "Q1552292",  # Pleurobrachia pileus
      "Sea gooseberry in Gullmarsfjorden.jpg"),
-    ("Béroé", None, "Cténophores", "Q496747", "Beroe ovata (I0855) (15311747649).jpg"),  # Beroe ovata
-    ("Ceinture de Vénus", None, "Cténophores", "Q2469009", "Cestum veneris in Hawaii.png"),  # Cestum veneris
+    ("Béroé", None, "Cténophores nus", "Q496747", "Beroe ovata (I0855) (15311747649).jpg"),  # Beroe ovata
+    ("Ceinture de Vénus", None, "Cténophores tentaculés", "Q2469009", "Cestum veneris in Hawaii.png"),  # Cestum veneris
     # Poissons osseux
     ("Mérou", "Mérou brun", "Poissons osseux", "Q192167", None),  # Epinephelus marginatus
     ("Congre", None, "Poissons osseux", "Q212552", None),  # Conger conger
     ("Thon", "Thon rouge", "Poissons osseux", "Q214415", "Atlantic Bluefin Tuna.jpg"),  # Thunnus thynnus
+    # Mammifères
+    ("Orque", "Épaulard", "Cétacés odontocètes", "Q26843", "Killerwhales jumping.jpg"),  # Orcinus orca
+    ("Narval", None, "Cétacés odontocètes", "Q159426", None),  # Monodon monoceros
+    ("Béluga", None, "Cétacés odontocètes", "Q132072", None),  # Delphinapterus leucas
+    ("Cachalot", None, "Cétacés odontocètes", "Q81214", None),  # Physeter macrocephalus
+    ("Grand dauphin", None, "Cétacés odontocètes", "Q174199", None),  # Tursiops truncatus
+    ("Dauphin bleu et blanc", None, "Cétacés odontocètes", "Q215332", None),  # Stenella coeruleoalba
+    ("Rorqual commun", None, "Cétacés mysticètes", "Q179020", None),  # Balaenoptera physalus
+    ("Baleine bleue", None, "Cétacés mysticètes", "Q42196",  # Balaenoptera musculus
+     "Anim1755 - Flickr - NOAA Photo Library.jpg"),
+    ("Baleine à bosse", "Mégaptère", "Cétacés mysticètes", "Q132905",  # Megaptera novaeangliae
+     "Humpback whales in singing position.jpg"),
+    ("Baleine grise", None, "Cétacés mysticètes", "Q179154", None),  # Eschrichtius robustus
+    ("Baleine boréale", None, "Cétacés mysticètes", "Q174652", None),  # Balaena mysticetus
+    ("Phoque veau-marin", "Phoque commun", "Pinnipèdes", "Q26913", None),  # Phoca vitulina
+    ("Phoque gris", None, "Pinnipèdes", "Q27370", "Halichoerus grypus male.jpg"),  # Halichoerus grypus
+    ("Phoque moine", "Phoque moine de Méditerranée", "Pinnipèdes", "Q208549",  # Monachus monachus
+     "Monachus monachus DSC 0274.jpg"),
+    ("Phoque léopard", "Léopard de mer", "Pinnipèdes", "Q186663", None),  # Hydrurga leptonyx
+    ("Otarie de Californie", None, "Pinnipèdes", "Q379732", None),  # Zalophus californianus
+    ("Dugong", None, "Siréniens", "Q129544", None),  # Dugong dugon
+    ("Lamantin", "Lamantin des Caraïbes", "Siréniens", "Q40261", None),  # Trichechus manatus
     # Chéloniens
     ("Tortue verte", None, "Chéloniens", "Q199458", None),  # Chelonia mydas
     ("Tortue caouanne", "Caouanne", "Chéloniens", "Q192095", None),  # Caretta caretta
@@ -268,8 +313,8 @@ SPECIES = [
     ("Coryphelle", None, "Nudibranches", "Q61701251", None),  # Edmundsella pedata, ex-Coryphella pedata
     ("Doris dalmatienne", None, "Nudibranches", "Q2249347", None),  # Peltodoris atromaculata
     ("Doris tricolore", None, "Nudibranches", "Q524481", None),  # Felimare tricolor
-    ("Lièvre de mer", "Aplysie", "Autres limaces de mer", "Q520464", None),  # Aplysia punctata
-    ("Élysie", "Élysie verte", "Autres limaces de mer", "Q3015747", None),  # Elysia timida
+    ("Lièvre de mer", "Aplysie", "Limaces de mer à parapodes", "Q520464", None),  # Aplysia punctata
+    ("Élysie", "Élysie verte", "Limaces de mer à parapodes", "Q3015747", None),  # Elysia timida
 ]
 
 # Scientific names to use instead of Wikidata's P225, when Wikidata is wrong.

@@ -437,7 +437,7 @@
    },
    "signHow": "La main à plat, paume vers le bas, qui ondule de haut en bas comme la queue d'un dauphin.",
    "trivia": "Leurs ancêtres vivaient sur la terre ferme : cétacés, phoques ou lamantins sont des mammifères terrestres retournés à la mer.",
-   "summary": "Cétacés comme les dauphins et les baleines, pinnipèdes comme les phoques, et siréniens comme les lamantins. Ils respirent de l'air avec des poumons et doivent remonter à la surface ; leur sang chaud est protégé du froid par une épaisse couche de graisse. Les femelles mettent au monde un petit qu'elles allaitent. En Méditerranée : grand dauphin, dauphin bleu et blanc, rorqual commun, cachalot, globicéphale et, très rare, phoque moine. Prédateurs : grands requins, orques, et surtout l'homme."
+   "summary": "Quatre sous-groupes : les cétacés mysticètes, ou baleines à fanons, qui filtrent l'eau ; les cétacés odontocètes, ou cétacés à dents, comme les dauphins, l'orque ou le cachalot ; les pinnipèdes comme les phoques et les otaries ; les siréniens comme le dugong et les lamantins. Ils se sont diversifiés après la disparition des dinosaures, il y a 66 millions d'années. Ils respirent de l'air avec des poumons et doivent remonter à la surface ; les femelles mettent au monde un petit qu'elles allaitent. Sang chaud, protégé du froid par une épaisse couche de graisse. Épiderme très sensible. Audition très développée chez les cétacés : les odontocètes chassent par écholocation, et les groupes de cétacés ont leurs propres dialectes. En apnée, le cœur ralentit ; un réseau admirable, maillage de vaisseaux autour des veines et des artères, aide à garder la chaleur et réserve le sang au cœur et au cerveau ; les muscles produisent leur énergie sans oxygène. Le cachalot tient jusqu'à 2 heures en apnée. Régime selon l'espèce : plancton et krill, poissons, poulpes, calmars, crustacés, bébés tortues ; l'orque chasse aussi d'autres cétacés et des pinnipèdes, le phoque léopard des oiseaux. En Méditerranée : grand dauphin, dauphin bleu et blanc, rorqual commun, cachalot, globicéphale et, très rare, phoque moine. Prédateurs : orques, requins, et surtout l'homme."
   },
   {
    "id": "g:cheloniens",
@@ -490,20 +490,21 @@
    "summary": "Méduses, anémones, gorgones, coraux et hydraires. Fixés ou libres, souvent en colonies, ils capturent leurs proies avec des tentacules garnis de cellules urticantes, les cnidocytes, qui injectent un venin paralysant. Certains, comme le corail rouge ou les gorgones, construisent un squelette calcaire ou corné. Reproduction sexuée ou par bourgeonnement. Prédateurs : nudibranches, qui récupèrent parfois les cellules urticantes pour se défendre, tortues, poissons-lunes."
   },
   {
-   "id": "g:ctenophores",
+   "id": "g:ctenaires",
    "kind": "Groupe",
-   "name": "Cténophores",
-   "group": "Cténophores",
+   "name": "Cténaires",
+   "alias": "Cténophores",
+   "group": "Cténaires",
    "criterion": "Cellules collantes ; corps transparent et fragile",
    "sign": {
-    "url": "data/images/signes/ctenophores.webp",
-    "file": "ctenophores.webp",
+    "url": "data/images/signes/ctenaires.webp",
+    "file": "ctenaires.webp",
     "credit": "Image générée par IA (Google Gemini)",
     "license": "CC0"
    },
    "signHow": "Une main à plat ; le pouce de l'autre main vient se coller dessus : ça colle.",
    "trivia": "Leur nom signifie « porteurs de peignes » : leurs rangées de cils décomposent la lumière en reflets arc-en-ciel.",
-   "summary": "Animaux gélatineux et transparents qui ressemblent à des méduses, mais ne piquent pas. Ils nagent grâce à huit rangées de cils en peigne qui irisent la lumière. Ils capturent le plancton avec des tentacules garnis de cellules collantes, les colloblastes, ou l'avalent directement. Très fragiles, ils se déchirent au moindre contact. Hermaphrodites. Le cténophore américain Mnemiopsis, introduit par les navires, a bouleversé la mer Noire. Prédateurs : d'autres cténophores comme le béroé, méduses, tortues."
+   "summary": "Animaux gélatineux et transparents, un peu visqueux et collants, présents dans toutes les mers et océans. Presque tous pélagiques, de la surface aux abysses, où vivent de nombreuses espèces. Deux types : les cténophores tentaculés, comme la groseille de mer, et les cténophores nus, sans tentacules, comme le béroé. De quelques centimètres à 1,5 m pour la ceinture de Vénus. Corps fait d'une gelée riche en collagène et de tissus conjonctifs. Ni cerveau, ni cœur, ni organes excréteurs ou respiratoires : quelques neurones, une bouche, un pharynx, un estomac et un anus. Ils nagent grâce à huit rangées de cils en peigne qui décomposent la lumière en reflets irisés ; beaucoup sont aussi bioluminescents. Un organe d'équilibre, le statocyste, commande les peignes pour régler l'orientation et la vitesse. Les tentacules, garnis de filaments, les tentilles, et de cellules collantes, les colloblastes, se rétractent dans des gaines. Ils ne piquent pas, à de rares exceptions près. Fort pouvoir de régénération. Hermaphrodites. Ils mangent du plancton, d'autres cténophores et des méduses ; le cténophore américain Mnemiopsis, introduit par les navires, a bouleversé la mer Noire. Prédateurs : autres cténophores comme le béroé, méduses, poissons, tortues."
   },
   {
    "id": "g:plathelminthes",
@@ -567,6 +568,45 @@
    "group": "Cnidaires"
   },
   {
+   "id": "sg:cetaces-mysticetes",
+   "kind": "Sous-groupe",
+   "name": "Cétacés mysticètes",
+   "alias": "Baleines à fanons",
+   "group": "Mammifères"
+  },
+  {
+   "id": "sg:cetaces-odontocetes",
+   "kind": "Sous-groupe",
+   "name": "Cétacés odontocètes",
+   "alias": "Cétacés à dents",
+   "group": "Mammifères"
+  },
+  {
+   "id": "sg:pinnipedes",
+   "kind": "Sous-groupe",
+   "name": "Pinnipèdes",
+   "group": "Mammifères"
+  },
+  {
+   "id": "sg:sireniens",
+   "kind": "Sous-groupe",
+   "name": "Siréniens",
+   "group": "Mammifères"
+  },
+  {
+   "id": "sg:ctenophores-tentacules",
+   "kind": "Sous-groupe",
+   "name": "Cténophores tentaculés",
+   "group": "Cténaires"
+  },
+  {
+   "id": "sg:ctenophores-nus",
+   "kind": "Sous-groupe",
+   "name": "Cténophores nus",
+   "alias": "Sans tentacules",
+   "group": "Cténaires"
+  },
+  {
    "id": "sg:bivalves",
    "kind": "Sous-groupe",
    "name": "Bivalves",
@@ -585,9 +625,9 @@
    "group": "Mollusques"
   },
   {
-   "id": "sg:autres-limaces-de-mer",
+   "id": "sg:limaces-de-mer-a-parapodes",
    "kind": "Sous-groupe",
-   "name": "Autres limaces de mer",
+   "name": "Limaces de mer à parapodes",
    "group": "Mollusques"
   },
   {
@@ -1188,10 +1228,11 @@
    "id": "e:groseille-de-mer",
    "kind": "Espèce",
    "name": "Groseille de mer",
-   "group": "Cténophores",
+   "subgroup": "Cténophores tentaculés",
+   "group": "Cténaires",
    "sign": {
-    "url": "data/images/signes/ctenophores.webp",
-    "file": "ctenophores.webp",
+    "url": "data/images/signes/ctenaires.webp",
+    "file": "ctenaires.webp",
     "credit": "Image générée par IA (Google Gemini)",
     "license": "CC0"
    },
@@ -1221,10 +1262,11 @@
    "id": "e:beroe",
    "kind": "Espèce",
    "name": "Béroé",
-   "group": "Cténophores",
+   "subgroup": "Cténophores nus",
+   "group": "Cténaires",
    "sign": {
-    "url": "data/images/signes/ctenophores.webp",
-    "file": "ctenophores.webp",
+    "url": "data/images/signes/ctenaires.webp",
+    "file": "ctenaires.webp",
     "credit": "Image générée par IA (Google Gemini)",
     "license": "CC0"
    },
@@ -1253,10 +1295,11 @@
    "id": "e:ceinture-de-venus",
    "kind": "Espèce",
    "name": "Ceinture de Vénus",
-   "group": "Cténophores",
+   "subgroup": "Cténophores tentaculés",
+   "group": "Cténaires",
    "sign": {
-    "url": "data/images/signes/ctenophores.webp",
-    "file": "ctenophores.webp",
+    "url": "data/images/signes/ctenaires.webp",
+    "file": "ctenaires.webp",
     "credit": "Image générée par IA (Google Gemini)",
     "license": "CC0"
    },
@@ -1380,6 +1423,623 @@
    },
    "scientific": "Thunnus thynnus",
    "commons": "https://commons.wikimedia.org/wiki/Category:Thunnus_thynnus"
+  },
+  {
+   "id": "e:orque",
+   "kind": "Espèce",
+   "name": "Orque",
+   "alias": "Épaulard",
+   "subgroup": "Cétacés odontocètes",
+   "group": "Mammifères",
+   "sign": {
+    "url": "data/images/signes/mammiferes.webp",
+    "file": "mammiferes.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Killerwhales_jumping.jpg/500px-Killerwhales_jumping.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Killerwhales_jumping.jpg",
+    "credit": "Robert Pittman — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Killerwhales jumping.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Orcinus orca"
+    ],
+    "P18": [
+     "202402 Killer whale.svg",
+     "Anim1133 - Flickr - NOAA Photo Library.jpg",
+     "Killer Whale Types.jpg",
+     "Killerwhales jumping.jpg",
+     "Type C Orcas 2.jpg"
+    ],
+    "P373": [
+     "Orcinus orca"
+    ]
+   },
+   "scientific": "Orcinus orca",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Orcinus_orca"
+  },
+  {
+   "id": "e:narval",
+   "kind": "Espèce",
+   "name": "Narval",
+   "subgroup": "Cétacés odontocètes",
+   "group": "Mammifères",
+   "sign": {
+    "url": "data/images/signes/mammiferes.webp",
+    "file": "mammiferes.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%D0%BB_%D0%B2_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B5.jpg/500px-%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%D0%BB_%D0%B2_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B5.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%D0%BB_%D0%B2_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B5.jpg",
+    "credit": "пресс-служба ПАО \"Газпром нефть\" — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Нарвал в российской Арктике.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Monodon monoceros"
+    ],
+    "P18": [
+     "Нарвал в российской Арктике.jpg"
+    ],
+    "P373": [
+     "Monodon monoceros"
+    ]
+   },
+   "scientific": "Monodon monoceros",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Monodon_monoceros"
+  },
+  {
+   "id": "e:beluga",
+   "kind": "Espèce",
+   "name": "Béluga",
+   "subgroup": "Cétacés odontocètes",
+   "group": "Mammifères",
+   "sign": {
+    "url": "data/images/signes/mammiferes.webp",
+    "file": "mammiferes.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Beluga_oceanografic.jpg/500px-Beluga_oceanografic.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Beluga_oceanografic.jpg",
+    "credit": "Carquinyol from Badalona, Catalunya — CC BY-SA 2.0, via Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "file": "Beluga oceanografic.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Delphinapterus leucas"
+    ],
+    "P18": [
+     "Beluga oceanografic.jpg"
+    ],
+    "P373": [
+     "Delphinapterus leucas"
+    ]
+   },
+   "scientific": "Delphinapterus leucas",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Delphinapterus_leucas"
+  },
+  {
+   "id": "e:cachalot",
+   "kind": "Espèce",
+   "name": "Cachalot",
+   "subgroup": "Cétacés odontocètes",
+   "group": "Mammifères",
+   "sign": {
+    "url": "data/images/signes/mammiferes.webp",
+    "file": "mammiferes.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Mother_and_baby_sperm_whale.jpg/500px-Mother_and_baby_sperm_whale.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mother_and_baby_sperm_whale.jpg",
+    "credit": "Gabriel Barathieu — CC BY-SA 2.0, via Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "file": "Mother and baby sperm whale.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Physeter macrocephalus"
+    ],
+    "P18": [
+     "Mother and baby sperm whale.jpg"
+    ],
+    "P373": [
+     "Physeter macrocephalus"
+    ]
+   },
+   "scientific": "Physeter macrocephalus",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Physeter_macrocephalus"
+  },
+  {
+   "id": "e:grand-dauphin",
+   "kind": "Espèce",
+   "name": "Grand dauphin",
+   "subgroup": "Cétacés odontocètes",
+   "group": "Mammifères",
+   "sign": {
+    "url": "data/images/signes/mammiferes.webp",
+    "file": "mammiferes.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Tursiops_truncatus_01-cropped.jpg/500px-Tursiops_truncatus_01-cropped.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01-cropped.jpg",
+    "credit": "NASA — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Tursiops truncatus 01-cropped.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Tursiops truncatus"
+    ],
+    "P18": [
+     "Tursiops truncatus 01-cropped.jpg"
+    ],
+    "P373": [
+     "Tursiops truncatus"
+    ]
+   },
+   "scientific": "Tursiops truncatus",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Tursiops_truncatus"
+  },
+  {
+   "id": "e:dauphin-bleu-et-blanc",
+   "kind": "Espèce",
+   "name": "Dauphin bleu et blanc",
+   "subgroup": "Cétacés odontocètes",
+   "group": "Mammifères",
+   "sign": {
+    "url": "data/images/signes/mammiferes.webp",
+    "file": "mammiferes.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Stenella_coeruleoalba.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Stenella_coeruleoalba.jpg",
+    "credit": "Scott Hill National Marine Mammal Laboratory (subdivision of National Oceanic and Atmospheric Administration) — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Stenella coeruleoalba.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Stenella coeruleoalba"
+    ],
+    "P18": [
+     "Stenella coeruleoalba.jpg"
+    ],
+    "P373": [
+     "Stenella coeruleoalba"
+    ]
+   },
+   "scientific": "Stenella coeruleoalba",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Stenella_coeruleoalba"
+  },
+  {
+   "id": "e:rorqual-commun",
+   "kind": "Espèce",
+   "name": "Rorqual commun",
+   "subgroup": "Cétacés mysticètes",
+   "group": "Mammifères",
+   "sign": {
+    "url": "data/images/signes/mammiferes.webp",
+    "file": "mammiferes.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Finhval.jpg/500px-Finhval.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Finhval.jpg",
+    "credit": "Aqqa Rosing-Asvid - Visit Greenland — CC BY 2.0, via Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "file": "Finhval.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Balaenoptera physalus"
+    ],
+    "P18": [
+     "Finhval.jpg",
+     "LMazzuca Fin Whale.jpg",
+     "Rorcual común (Balaenoptera physalus).jpg"
+    ],
+    "P373": [
+     "Balaenoptera physalus"
+    ]
+   },
+   "scientific": "Balaenoptera physalus",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Balaenoptera_physalus"
+  },
+  {
+   "id": "e:baleine-bleue",
+   "kind": "Espèce",
+   "name": "Baleine bleue",
+   "subgroup": "Cétacés mysticètes",
+   "group": "Mammifères",
+   "sign": {
+    "url": "data/images/signes/mammiferes.webp",
+    "file": "mammiferes.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Anim1755_-_Flickr_-_NOAA_Photo_Library.jpg/500px-Anim1755_-_Flickr_-_NOAA_Photo_Library.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Anim1755_-_Flickr_-_NOAA_Photo_Library.jpg",
+    "credit": "NOAA Photo Library — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Anim1755 - Flickr - NOAA Photo Library.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Balaenoptera musculus"
+    ],
+    "P18": [
+     "202501 Blue whale.svg",
+     "Anim1755 - Flickr - NOAA Photo Library.jpg",
+     "Faroe stamp 402 blue whale (Balaenoptera musculus) crop.jpg"
+    ],
+    "P373": [
+     "Balaenoptera musculus"
+    ]
+   },
+   "scientific": "Balaenoptera musculus",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Balaenoptera_musculus"
+  },
+  {
+   "id": "e:baleine-a-bosse",
+   "kind": "Espèce",
+   "name": "Baleine à bosse",
+   "alias": "Mégaptère",
+   "subgroup": "Cétacés mysticètes",
+   "group": "Mammifères",
+   "sign": {
+    "url": "data/images/signes/mammiferes.webp",
+    "file": "mammiferes.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Humpback_whales_in_singing_position.jpg/500px-Humpback_whales_in_singing_position.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Humpback_whales_in_singing_position.jpg",
+    "credit": "Dr. Louis M. Herman. — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Humpback whales in singing position.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Megaptera novaeangliae"
+    ],
+    "P18": [
+     "202312 Humpback whale.svg",
+     "Humpback whales in singing position.jpg"
+    ],
+    "P373": [
+     "Megaptera novaeangliae"
+    ]
+   },
+   "scientific": "Megaptera novaeangliae",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Megaptera_novaeangliae"
+  },
+  {
+   "id": "e:baleine-grise",
+   "kind": "Espèce",
+   "name": "Baleine grise",
+   "subgroup": "Cétacés mysticètes",
+   "group": "Mammifères",
+   "sign": {
+    "url": "data/images/signes/mammiferes.webp",
+    "file": "mammiferes.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Gray_whale.jpg/500px-Gray_whale.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gray_whale.jpg",
+    "credit": "Auteur inconnu — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Gray whale.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Eschrichtius robustus"
+    ],
+    "P18": [
+     "Gray whale.jpg"
+    ],
+    "P373": [
+     "Eschrichtius robustus"
+    ]
+   },
+   "scientific": "Eschrichtius robustus",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Eschrichtius_robustus"
+  },
+  {
+   "id": "e:baleine-boreale",
+   "kind": "Espèce",
+   "name": "Baleine boréale",
+   "subgroup": "Cétacés mysticètes",
+   "group": "Mammifères",
+   "sign": {
+    "url": "data/images/signes/mammiferes.webp",
+    "file": "mammiferes.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Bowheads42.jpg/500px-Bowheads42.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bowheads42.jpg",
+    "credit": "Auteur inconnu — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Bowheads42.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Balaena mysticetus"
+    ],
+    "P18": [
+     "Bowheads42.jpg",
+     "Gemeinnüzzige Naturgeschichte des Thierreichs (Plate 50) (6008528637).jpg"
+    ],
+    "P373": [
+     "Balaena mysticetus"
+    ]
+   },
+   "scientific": "Balaena mysticetus",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Balaena_mysticetus"
+  },
+  {
+   "id": "e:phoque-veau-marin",
+   "kind": "Espèce",
+   "name": "Phoque veau-marin",
+   "alias": "Phoque commun",
+   "subgroup": "Pinnipèdes",
+   "group": "Mammifères",
+   "sign": {
+    "url": "data/images/signes/mammiferes.webp",
+    "file": "mammiferes.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Common_Seal_Phoca_vitulina.jpg/500px-Common_Seal_Phoca_vitulina.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Common_Seal_Phoca_vitulina.jpg",
+    "credit": "Andreas Trepte — CC BY-SA 2.5, via Wikimedia Commons",
+    "license": "CC BY-SA 2.5",
+    "file": "Common Seal Phoca vitulina.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Phoca vitulina"
+    ],
+    "P18": [
+     "Common Seal Phoca vitulina.jpg",
+     "Harbor Seal, Phoca vitulina - Flickr - GregTheBusker.jpg",
+     "Harbor seal in Holyoke, MA. Connecticut River. 01.jpg"
+    ],
+    "P373": [
+     "Phoca vitulina"
+    ]
+   },
+   "scientific": "Phoca vitulina",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Phoca_vitulina"
+  },
+  {
+   "id": "e:phoque-gris",
+   "kind": "Espèce",
+   "name": "Phoque gris",
+   "subgroup": "Pinnipèdes",
+   "group": "Mammifères",
+   "sign": {
+    "url": "data/images/signes/mammiferes.webp",
+    "file": "mammiferes.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Halichoerus_grypus_male.jpg/500px-Halichoerus_grypus_male.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Halichoerus_grypus_male.jpg",
+    "credit": "Andreas Trepte — CC BY-SA 2.5, via Wikimedia Commons",
+    "license": "CC BY-SA 2.5",
+    "file": "Halichoerus grypus male.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Halichoerus grypus"
+    ],
+    "P18": [
+     "Babygreysealdonnanook2026.jpg",
+     "Halichoerus grypus male.jpg",
+     "Two seals in the water.jpg"
+    ],
+    "P373": [
+     "Halichoerus grypus"
+    ]
+   },
+   "scientific": "Halichoerus grypus",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Halichoerus_grypus"
+  },
+  {
+   "id": "e:phoque-moine",
+   "kind": "Espèce",
+   "name": "Phoque moine",
+   "alias": "Phoque moine de Méditerranée",
+   "subgroup": "Pinnipèdes",
+   "group": "Mammifères",
+   "sign": {
+    "url": "data/images/signes/mammiferes.webp",
+    "file": "mammiferes.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Monachus_monachus_DSC_0274.jpg/500px-Monachus_monachus_DSC_0274.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Monachus_monachus_DSC_0274.jpg",
+    "credit": "Marinko Babić — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Monachus monachus DSC 0274.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Monachus monachus"
+    ],
+    "P18": [
+     "Billy monk seal 2.jpg",
+     "Monachus monachus DSC 0274.jpg"
+    ],
+    "P373": [
+     "Monachus monachus"
+    ]
+   },
+   "scientific": "Monachus monachus",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Monachus_monachus"
+  },
+  {
+   "id": "e:phoque-leopard",
+   "kind": "Espèce",
+   "name": "Phoque léopard",
+   "alias": "Léopard de mer",
+   "subgroup": "Pinnipèdes",
+   "group": "Mammifères",
+   "sign": {
+    "url": "data/images/signes/mammiferes.webp",
+    "file": "mammiferes.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Hydrurga_leptonyx_edit1.jpg/500px-Hydrurga_leptonyx_edit1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hydrurga_leptonyx_edit1.jpg",
+    "credit": "Auteur inconnu — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Hydrurga leptonyx edit1.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Hydrurga leptonyx"
+    ],
+    "P18": [
+     "Hydrurga leptonyx edit1.jpg"
+    ],
+    "P373": [
+     "Hydrurga leptonyx"
+    ]
+   },
+   "scientific": "Hydrurga leptonyx",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Hydrurga_leptonyx"
+  },
+  {
+   "id": "e:otarie-de-californie",
+   "kind": "Espèce",
+   "name": "Otarie de Californie",
+   "subgroup": "Pinnipèdes",
+   "group": "Mammifères",
+   "sign": {
+    "url": "data/images/signes/mammiferes.webp",
+    "file": "mammiferes.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Kalifornischer_Seel%C3%B6we_%28Zalophus_californianus%29%2C_Territorialverhalten.jpg/500px-Kalifornischer_Seel%C3%B6we_%28Zalophus_californianus%29%2C_Territorialverhalten.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kalifornischer_Seel%C3%B6we_(Zalophus_californianus),_Territorialverhalten.jpg",
+    "credit": "marneejill — CC BY-SA 2.0, via Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "file": "Kalifornischer Seelöwe (Zalophus californianus), Territorialverhalten.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Zalophus californianus"
+    ],
+    "P18": [
+     "Kalifornischer Seelöwe (Zalophus californianus), Territorialverhalten.jpg"
+    ],
+    "P373": [
+     "Zalophus californianus"
+    ]
+   },
+   "scientific": "Zalophus californianus",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Zalophus_californianus"
+  },
+  {
+   "id": "e:dugong",
+   "kind": "Espèce",
+   "name": "Dugong",
+   "subgroup": "Siréniens",
+   "group": "Mammifères",
+   "sign": {
+    "url": "data/images/signes/mammiferes.webp",
+    "file": "mammiferes.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Dugong_Marsa_Alam.jpg/500px-Dugong_Marsa_Alam.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dugong_Marsa_Alam.jpg",
+    "credit": "Julien Willem — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Dugong Marsa Alam.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Dugong dugon"
+    ],
+    "P18": [
+     "Dugong Marsa Alam.jpg",
+     "Dugong dugon.jpg"
+    ],
+    "P373": [
+     "Dugong dugon"
+    ]
+   },
+   "scientific": "Dugong dugon",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Dugong_dugon"
+  },
+  {
+   "id": "e:lamantin",
+   "kind": "Espèce",
+   "name": "Lamantin",
+   "alias": "Lamantin des Caraïbes",
+   "subgroup": "Siréniens",
+   "group": "Mammifères",
+   "sign": {
+    "url": "data/images/signes/mammiferes.webp",
+    "file": "mammiferes.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Manatee_with_calf.PD_-_colour_corrected.jpg/500px-Manatee_with_calf.PD_-_colour_corrected.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Manatee_with_calf.PD_-_colour_corrected.jpg",
+    "credit": "Galen Rathbun — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Manatee with calf.PD - colour corrected.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Trichechus manatus"
+    ],
+    "P18": [
+     "Manatee with calf.PD - colour corrected.jpg",
+     "Manatee.jpg"
+    ],
+    "P373": [
+     "Trichechus manatus"
+    ]
+   },
+   "scientific": "Trichechus manatus",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Trichechus_manatus"
   },
   {
    "id": "e:tortue-verte",
@@ -1849,7 +2509,7 @@
    "kind": "Espèce",
    "name": "Lièvre de mer",
    "alias": "Aplysie",
-   "subgroup": "Autres limaces de mer",
+   "subgroup": "Limaces de mer à parapodes",
    "group": "Mollusques",
    "sign": {
     "url": "data/images/signes/mollusques.webp",
@@ -1883,7 +2543,7 @@
    "kind": "Espèce",
    "name": "Élysie",
    "alias": "Élysie verte",
-   "subgroup": "Autres limaces de mer",
+   "subgroup": "Limaces de mer à parapodes",
    "group": "Mollusques",
    "sign": {
     "url": "data/images/signes/mollusques.webp",
