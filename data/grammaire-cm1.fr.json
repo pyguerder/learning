@@ -1,0 +1,1716 @@
+{
+ "id": "grammaire-cm1",
+ "title": "Grammaire CM1",
+ "description": "Homophones, terminaisons, accord sujet-verbe, nature, fonctions et types de phrases (CM1).",
+ "language": "fr",
+ "itemLabel": "exercice",
+ "attributes": {
+  "title": {
+   "label": "Exemple",
+   "type": "text",
+   "role": "title"
+  },
+  "sentence": {
+   "label": "Phrase",
+   "type": "text"
+  },
+  "answer": {
+   "label": "Réponse",
+   "type": "text"
+  },
+  "word": {
+   "label": "Mot ou groupe de mots",
+   "type": "text"
+  },
+  "phrase": {
+   "label": "Phrase",
+   "type": "text"
+  },
+  "nature": {
+   "label": "Nature",
+   "type": "text"
+  },
+  "function": {
+   "label": "Fonction",
+   "type": "text"
+  },
+  "sentenceType": {
+   "label": "Type de phrase",
+   "type": "text"
+  },
+  "notion": {
+   "label": "Notion",
+   "type": "text",
+   "role": "group"
+  },
+  "reminder": {
+   "label": "À retenir",
+   "type": "text",
+   "role": "info"
+  }
+ },
+ "questionTypes": [
+  {
+   "id": "homophones-cm1",
+   "given": "sentence",
+   "find": "answer",
+   "mode": "single",
+   "choices": 2,
+   "where": {
+    "notion": [
+     "ce / se",
+     "c'est / s'est",
+     "mes / mais",
+     "leur / leurs"
+    ]
+   },
+   "prompt": "Choisis le mot qui convient."
+  },
+  {
+   "id": "terminaisons",
+   "given": "sentence",
+   "find": "answer",
+   "mode": "single",
+   "choices": 4,
+   "where": {
+    "notion": [
+     "-é, -er, -ez ou -ait (manger)",
+     "-é, -er, -ez ou -ait (jouer)",
+     "-é, -er, -ez ou -ait (chanter)",
+     "-é, -er, -ez ou -ait (regarder)",
+     "-é, -er, -ez ou -ait (trouver)"
+    ]
+   },
+   "prompt": "Choisis la bonne terminaison."
+  },
+  {
+   "id": "accord-sujet-verbe",
+   "given": "sentence",
+   "find": "answer",
+   "mode": "single",
+   "choices": 2,
+   "where": {
+    "notion": [
+     "accord sujet-verbe (aboyer)",
+     "accord sujet-verbe (jouer)",
+     "accord sujet-verbe (courir)",
+     "accord sujet-verbe (arriver)",
+     "accord sujet-verbe (chanter)",
+     "accord sujet-verbe (briller)",
+     "accord sujet-verbe (partir)",
+     "accord sujet-verbe (manger)"
+    ]
+   },
+   "prompt": "Accorde le verbe avec son sujet (présent)."
+  },
+  {
+   "id": "nature",
+   "given": "word",
+   "find": "nature",
+   "mode": "single",
+   "prompt": "Quelle est la nature de ce mot ?"
+  },
+  {
+   "id": "type-de-phrase",
+   "given": "phrase",
+   "find": "sentenceType",
+   "mode": "single",
+   "prompt": "Quel est le type de cette phrase ?"
+  },
+  {
+   "id": "homophones-cm1-3",
+   "given": "sentence",
+   "find": "answer",
+   "mode": "single",
+   "choices": 3,
+   "where": {
+    "notion": [
+     "la / l'a / là",
+     "peu / peut / peux"
+    ]
+   },
+   "prompt": "Choisis le mot qui convient.",
+   "unlock": {
+    "after": [
+     "homophones-cm1"
+    ],
+    "mastery": 35
+   }
+  },
+  {
+   "id": "fonction",
+   "given": "word",
+   "find": "function",
+   "mode": "single",
+   "prompt": "Quelle est la fonction de ce groupe de mots ?",
+   "unlock": {
+    "after": [
+     "nature"
+    ],
+    "mastery": 35
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "homophone-ce-se-1",
+   "title": "Il se lave les mains.",
+   "sentence": "Il ___ lave les mains.",
+   "answer": "se",
+   "notion": "ce / se",
+   "reminder": "« se » est un pronom placé devant un verbe : on peut le remplacer par « me » (il se lave → je me lave). « ce » se place devant un nom (on peut dire « cette ») ou veut dire « cela » (ce que tu veux)."
+  },
+  {
+   "id": "homophone-ce-se-2",
+   "title": "Les chats se cachent sous le lit.",
+   "sentence": "Les chats ___ cachent sous le lit.",
+   "answer": "se",
+   "notion": "ce / se",
+   "reminder": "« se » est un pronom placé devant un verbe : on peut le remplacer par « me » (il se lave → je me lave). « ce » se place devant un nom (on peut dire « cette ») ou veut dire « cela » (ce que tu veux)."
+  },
+  {
+   "id": "homophone-ce-se-3",
+   "title": "Elle se promène au parc.",
+   "sentence": "Elle ___ promène au parc.",
+   "answer": "se",
+   "notion": "ce / se",
+   "reminder": "« se » est un pronom placé devant un verbe : on peut le remplacer par « me » (il se lave → je me lave). « ce » se place devant un nom (on peut dire « cette ») ou veut dire « cela » (ce que tu veux)."
+  },
+  {
+   "id": "homophone-ce-se-4",
+   "title": "Nous partirons quand il se réveillera.",
+   "sentence": "Nous partirons quand il ___ réveillera.",
+   "answer": "se",
+   "notion": "ce / se",
+   "reminder": "« se » est un pronom placé devant un verbe : on peut le remplacer par « me » (il se lave → je me lave). « ce » se place devant un nom (on peut dire « cette ») ou veut dire « cela » (ce que tu veux)."
+  },
+  {
+   "id": "homophone-ce-se-5",
+   "title": "J'adore ce livre.",
+   "sentence": "J'adore ___ livre.",
+   "answer": "ce",
+   "notion": "ce / se",
+   "reminder": "« se » est un pronom placé devant un verbe : on peut le remplacer par « me » (il se lave → je me lave). « ce » se place devant un nom (on peut dire « cette ») ou veut dire « cela » (ce que tu veux)."
+  },
+  {
+   "id": "homophone-ce-se-6",
+   "title": "Regarde ce bateau !",
+   "sentence": "Regarde ___ bateau !",
+   "answer": "ce",
+   "notion": "ce / se",
+   "reminder": "« se » est un pronom placé devant un verbe : on peut le remplacer par « me » (il se lave → je me lave). « ce » se place devant un nom (on peut dire « cette ») ou veut dire « cela » (ce que tu veux)."
+  },
+  {
+   "id": "homophone-ce-se-7",
+   "title": "Tu as vu ce film ?",
+   "sentence": "Tu as vu ___ film ?",
+   "answer": "ce",
+   "notion": "ce / se",
+   "reminder": "« se » est un pronom placé devant un verbe : on peut le remplacer par « me » (il se lave → je me lave). « ce » se place devant un nom (on peut dire « cette ») ou veut dire « cela » (ce que tu veux)."
+  },
+  {
+   "id": "homophone-ce-se-8",
+   "title": "Dis-moi ce que tu veux.",
+   "sentence": "Dis-moi ___ que tu veux.",
+   "answer": "ce",
+   "notion": "ce / se",
+   "reminder": "« se » est un pronom placé devant un verbe : on peut le remplacer par « me » (il se lave → je me lave). « ce » se place devant un nom (on peut dire « cette ») ou veut dire « cela » (ce que tu veux)."
+  },
+  {
+   "id": "homophone-c-est-s-est-1",
+   "title": "Léo s'est levé tôt.",
+   "sentence": "Léo ___ levé tôt.",
+   "answer": "s'est",
+   "notion": "c'est / s'est",
+   "reminder": "« s'est » se place devant un participe passé : au pluriel, on dirait « se sont » (il s'est levé → ils se sont levés). « c'est » veut dire « cela est » : on peut dire « c'était »."
+  },
+  {
+   "id": "homophone-c-est-s-est-2",
+   "title": "Le chat s'est caché.",
+   "sentence": "Le chat ___ caché.",
+   "answer": "s'est",
+   "notion": "c'est / s'est",
+   "reminder": "« s'est » se place devant un participe passé : au pluriel, on dirait « se sont » (il s'est levé → ils se sont levés). « c'est » veut dire « cela est » : on peut dire « c'était »."
+  },
+  {
+   "id": "homophone-c-est-s-est-3",
+   "title": "Ma sœur s'est coupé le doigt.",
+   "sentence": "Ma sœur ___ coupé le doigt.",
+   "answer": "s'est",
+   "notion": "c'est / s'est",
+   "reminder": "« s'est » se place devant un participe passé : au pluriel, on dirait « se sont » (il s'est levé → ils se sont levés). « c'est » veut dire « cela est » : on peut dire « c'était »."
+  },
+  {
+   "id": "homophone-c-est-s-est-4",
+   "title": "Le vase s'est cassé.",
+   "sentence": "Le vase ___ cassé.",
+   "answer": "s'est",
+   "notion": "c'est / s'est",
+   "reminder": "« s'est » se place devant un participe passé : au pluriel, on dirait « se sont » (il s'est levé → ils se sont levés). « c'est » veut dire « cela est » : on peut dire « c'était »."
+  },
+  {
+   "id": "homophone-c-est-s-est-5",
+   "title": "Regarde, c'est mon cousin.",
+   "sentence": "Regarde, ___ mon cousin.",
+   "answer": "c'est",
+   "notion": "c'est / s'est",
+   "reminder": "« s'est » se place devant un participe passé : au pluriel, on dirait « se sont » (il s'est levé → ils se sont levés). « c'est » veut dire « cela est » : on peut dire « c'était »."
+  },
+  {
+   "id": "homophone-c-est-s-est-6",
+   "title": "Je crois que c'est l'heure de partir.",
+   "sentence": "Je crois que ___ l'heure de partir.",
+   "answer": "c'est",
+   "notion": "c'est / s'est",
+   "reminder": "« s'est » se place devant un participe passé : au pluriel, on dirait « se sont » (il s'est levé → ils se sont levés). « c'est » veut dire « cela est » : on peut dire « c'était »."
+  },
+  {
+   "id": "homophone-c-est-s-est-7",
+   "title": "Ce gâteau, c'est un délice !",
+   "sentence": "Ce gâteau, ___ un délice !",
+   "answer": "c'est",
+   "notion": "c'est / s'est",
+   "reminder": "« s'est » se place devant un participe passé : au pluriel, on dirait « se sont » (il s'est levé → ils se sont levés). « c'est » veut dire « cela est » : on peut dire « c'était »."
+  },
+  {
+   "id": "homophone-c-est-s-est-8",
+   "title": "Ouvre la porte, c'est ta grand-mère.",
+   "sentence": "Ouvre la porte, ___ ta grand-mère.",
+   "answer": "c'est",
+   "notion": "c'est / s'est",
+   "reminder": "« s'est » se place devant un participe passé : au pluriel, on dirait « se sont » (il s'est levé → ils se sont levés). « c'est » veut dire « cela est » : on peut dire « c'était »."
+  },
+  {
+   "id": "homophone-mes-mais-1",
+   "title": "Je range mes jouets.",
+   "sentence": "Je range ___ jouets.",
+   "answer": "mes",
+   "notion": "mes / mais",
+   "reminder": "« mais » marque une opposition : on peut le remplacer par « pourtant ». « mes » est un déterminant devant un nom au pluriel : au singulier, on dirait « mon » ou « ma »."
+  },
+  {
+   "id": "homophone-mes-mais-2",
+   "title": "J'ai invité mes amis.",
+   "sentence": "J'ai invité ___ amis.",
+   "answer": "mes",
+   "notion": "mes / mais",
+   "reminder": "« mais » marque une opposition : on peut le remplacer par « pourtant ». « mes » est un déterminant devant un nom au pluriel : au singulier, on dirait « mon » ou « ma »."
+  },
+  {
+   "id": "homophone-mes-mais-3",
+   "title": "Où sont mes chaussettes ?",
+   "sentence": "Où sont ___ chaussettes ?",
+   "answer": "mes",
+   "notion": "mes / mais",
+   "reminder": "« mais » marque une opposition : on peut le remplacer par « pourtant ». « mes » est un déterminant devant un nom au pluriel : au singulier, on dirait « mon » ou « ma »."
+  },
+  {
+   "id": "homophone-mes-mais-4",
+   "title": "Je prête mes crayons à Léo.",
+   "sentence": "Je prête ___ crayons à Léo.",
+   "answer": "mes",
+   "notion": "mes / mais",
+   "reminder": "« mais » marque une opposition : on peut le remplacer par « pourtant ». « mes » est un déterminant devant un nom au pluriel : au singulier, on dirait « mon » ou « ma »."
+  },
+  {
+   "id": "homophone-mes-mais-5",
+   "title": "Il fait beau, mais il fait froid.",
+   "sentence": "Il fait beau, ___ il fait froid.",
+   "answer": "mais",
+   "notion": "mes / mais",
+   "reminder": "« mais » marque une opposition : on peut le remplacer par « pourtant ». « mes » est un déterminant devant un nom au pluriel : au singulier, on dirait « mon » ou « ma »."
+  },
+  {
+   "id": "homophone-mes-mais-6",
+   "title": "J'aime le chocolat, mais pas la vanille.",
+   "sentence": "J'aime le chocolat, ___ pas la vanille.",
+   "answer": "mais",
+   "notion": "mes / mais",
+   "reminder": "« mais » marque une opposition : on peut le remplacer par « pourtant ». « mes » est un déterminant devant un nom au pluriel : au singulier, on dirait « mon » ou « ma »."
+  },
+  {
+   "id": "homophone-mes-mais-7",
+   "title": "Je cours vite, mais Tom court plus vite.",
+   "sentence": "Je cours vite, ___ Tom court plus vite.",
+   "answer": "mais",
+   "notion": "mes / mais",
+   "reminder": "« mais » marque une opposition : on peut le remplacer par « pourtant ». « mes » est un déterminant devant un nom au pluriel : au singulier, on dirait « mon » ou « ma »."
+  },
+  {
+   "id": "homophone-mes-mais-8",
+   "title": "Elle voulait venir, mais elle était malade.",
+   "sentence": "Elle voulait venir, ___ elle était malade.",
+   "answer": "mais",
+   "notion": "mes / mais",
+   "reminder": "« mais » marque une opposition : on peut le remplacer par « pourtant ». « mes » est un déterminant devant un nom au pluriel : au singulier, on dirait « mon » ou « ma »."
+  },
+  {
+   "id": "homophone-leur-leurs-1",
+   "title": "Les enfants rangent leurs jouets.",
+   "sentence": "Les enfants rangent ___ jouets.",
+   "answer": "leurs",
+   "notion": "leur / leurs",
+   "reminder": "Devant un verbe, « leur » est un pronom (= à eux, à elles) : il ne prend jamais de s. Devant un nom, c'est un déterminant : « leur » si le nom est au singulier, « leurs » s'il est au pluriel."
+  },
+  {
+   "id": "homophone-leur-leurs-2",
+   "title": "Mes voisins promènent leurs chiens.",
+   "sentence": "Mes voisins promènent ___ chiens.",
+   "answer": "leurs",
+   "notion": "leur / leurs",
+   "reminder": "Devant un verbe, « leur » est un pronom (= à eux, à elles) : il ne prend jamais de s. Devant un nom, c'est un déterminant : « leur » si le nom est au singulier, « leurs » s'il est au pluriel."
+  },
+  {
+   "id": "homophone-leur-leurs-3",
+   "title": "Les élèves ouvrent leurs cahiers.",
+   "sentence": "Les élèves ouvrent ___ cahiers.",
+   "answer": "leurs",
+   "notion": "leur / leurs",
+   "reminder": "Devant un verbe, « leur » est un pronom (= à eux, à elles) : il ne prend jamais de s. Devant un nom, c'est un déterminant : « leur » si le nom est au singulier, « leurs » s'il est au pluriel."
+  },
+  {
+   "id": "homophone-leur-leurs-4",
+   "title": "Les oiseaux nourrissent leurs petits.",
+   "sentence": "Les oiseaux nourrissent ___ petits.",
+   "answer": "leurs",
+   "notion": "leur / leurs",
+   "reminder": "Devant un verbe, « leur » est un pronom (= à eux, à elles) : il ne prend jamais de s. Devant un nom, c'est un déterminant : « leur » si le nom est au singulier, « leurs » s'il est au pluriel."
+  },
+  {
+   "id": "homophone-leur-leurs-5",
+   "title": "Je leur donne du pain.",
+   "sentence": "Je ___ donne du pain.",
+   "answer": "leur",
+   "notion": "leur / leurs",
+   "reminder": "Devant un verbe, « leur » est un pronom (= à eux, à elles) : il ne prend jamais de s. Devant un nom, c'est un déterminant : « leur » si le nom est au singulier, « leurs » s'il est au pluriel."
+  },
+  {
+   "id": "homophone-leur-leurs-6",
+   "title": "La maîtresse leur lit une histoire.",
+   "sentence": "La maîtresse ___ lit une histoire.",
+   "answer": "leur",
+   "notion": "leur / leurs",
+   "reminder": "Devant un verbe, « leur » est un pronom (= à eux, à elles) : il ne prend jamais de s. Devant un nom, c'est un déterminant : « leur » si le nom est au singulier, « leurs » s'il est au pluriel."
+  },
+  {
+   "id": "homophone-leur-leurs-7",
+   "title": "Mes cousins ont vendu leur maison.",
+   "sentence": "Mes cousins ont vendu ___ maison.",
+   "answer": "leur",
+   "notion": "leur / leurs",
+   "reminder": "Devant un verbe, « leur » est un pronom (= à eux, à elles) : il ne prend jamais de s. Devant un nom, c'est un déterminant : « leur » si le nom est au singulier, « leurs » s'il est au pluriel."
+  },
+  {
+   "id": "homophone-leur-leurs-8",
+   "title": "Les joueurs écoutent leur entraîneur.",
+   "sentence": "Les joueurs écoutent ___ entraîneur.",
+   "answer": "leur",
+   "notion": "leur / leurs",
+   "reminder": "Devant un verbe, « leur » est un pronom (= à eux, à elles) : il ne prend jamais de s. Devant un nom, c'est un déterminant : « leur » si le nom est au singulier, « leurs » s'il est au pluriel."
+  },
+  {
+   "id": "homophone-la-l-a-la-1",
+   "title": "Ferme la porte.",
+   "sentence": "Ferme ___ porte.",
+   "answer": "la",
+   "notion": "la / l'a / là",
+   "reminder": "« l'a » peut se remplacer par « l'avait ». « là » indique un lieu : on peut dire « ici ». Sinon, on écrit « la » : devant un nom (la porte) ou devant un verbe (je la vois)."
+  },
+  {
+   "id": "homophone-la-l-a-la-2",
+   "title": "Léa prend la balle.",
+   "sentence": "Léa prend ___ balle.",
+   "answer": "la",
+   "notion": "la / l'a / là",
+   "reminder": "« l'a » peut se remplacer par « l'avait ». « là » indique un lieu : on peut dire « ici ». Sinon, on écrit « la » : devant un nom (la porte) ou devant un verbe (je la vois)."
+  },
+  {
+   "id": "homophone-la-l-a-la-3",
+   "title": "Ma cousine ? Je la vois tous les jours.",
+   "sentence": "Ma cousine ? Je ___ vois tous les jours.",
+   "answer": "la",
+   "notion": "la / l'a / là",
+   "reminder": "« l'a » peut se remplacer par « l'avait ». « là » indique un lieu : on peut dire « ici ». Sinon, on écrit « la » : devant un nom (la porte) ou devant un verbe (je la vois)."
+  },
+  {
+   "id": "homophone-la-l-a-la-4",
+   "title": "Le ballon, Tom l'a lancé.",
+   "sentence": "Le ballon, Tom ___ lancé.",
+   "answer": "l'a",
+   "notion": "la / l'a / là",
+   "reminder": "« l'a » peut se remplacer par « l'avait ». « là » indique un lieu : on peut dire « ici ». Sinon, on écrit « la » : devant un nom (la porte) ou devant un verbe (je la vois)."
+  },
+  {
+   "id": "homophone-la-l-a-la-5",
+   "title": "Mon livre ? Léa l'a emprunté.",
+   "sentence": "Mon livre ? Léa ___ emprunté.",
+   "answer": "l'a",
+   "notion": "la / l'a / là",
+   "reminder": "« l'a » peut se remplacer par « l'avait ». « là » indique un lieu : on peut dire « ici ». Sinon, on écrit « la » : devant un nom (la porte) ou devant un verbe (je la vois)."
+  },
+  {
+   "id": "homophone-la-l-a-la-6",
+   "title": "Le gâteau, Papa l'a coupé en huit.",
+   "sentence": "Le gâteau, Papa ___ coupé en huit.",
+   "answer": "l'a",
+   "notion": "la / l'a / là",
+   "reminder": "« l'a » peut se remplacer par « l'avait ». « là » indique un lieu : on peut dire « ici ». Sinon, on écrit « la » : devant un nom (la porte) ou devant un verbe (je la vois)."
+  },
+  {
+   "id": "homophone-la-l-a-la-7",
+   "title": "Pose ton sac là.",
+   "sentence": "Pose ton sac ___.",
+   "answer": "là",
+   "notion": "la / l'a / là",
+   "reminder": "« l'a » peut se remplacer par « l'avait ». « là » indique un lieu : on peut dire « ici ». Sinon, on écrit « la » : devant un nom (la porte) ou devant un verbe (je la vois)."
+  },
+  {
+   "id": "homophone-la-l-a-la-8",
+   "title": "Reste là, je reviens.",
+   "sentence": "Reste ___, je reviens.",
+   "answer": "là",
+   "notion": "la / l'a / là",
+   "reminder": "« l'a » peut se remplacer par « l'avait ». « là » indique un lieu : on peut dire « ici ». Sinon, on écrit « la » : devant un nom (la porte) ou devant un verbe (je la vois)."
+  },
+  {
+   "id": "homophone-la-l-a-la-9",
+   "title": "Je suis là !",
+   "sentence": "Je suis ___ !",
+   "answer": "là",
+   "notion": "la / l'a / là",
+   "reminder": "« l'a » peut se remplacer par « l'avait ». « là » indique un lieu : on peut dire « ici ». Sinon, on écrit « la » : devant un nom (la porte) ou devant un verbe (je la vois)."
+  },
+  {
+   "id": "homophone-peu-peut-peux-1",
+   "title": "Il peut venir demain.",
+   "sentence": "Il ___ venir demain.",
+   "answer": "peut",
+   "notion": "peu / peut / peux",
+   "reminder": "« peut » et « peux » viennent du verbe pouvoir : on peut les remplacer par « pouvait ». On écrit je peux, tu peux, il peut. « peu » veut dire « pas beaucoup »."
+  },
+  {
+   "id": "homophone-peu-peut-peux-2",
+   "title": "Léa peut nager longtemps.",
+   "sentence": "Léa ___ nager longtemps.",
+   "answer": "peut",
+   "notion": "peu / peut / peux",
+   "reminder": "« peut » et « peux » viennent du verbe pouvoir : on peut les remplacer par « pouvait ». On écrit je peux, tu peux, il peut. « peu » veut dire « pas beaucoup »."
+  },
+  {
+   "id": "homophone-peu-peut-peux-3",
+   "title": "On peut jouer dehors.",
+   "sentence": "On ___ jouer dehors.",
+   "answer": "peut",
+   "notion": "peu / peut / peux",
+   "reminder": "« peut » et « peux » viennent du verbe pouvoir : on peut les remplacer par « pouvait ». On écrit je peux, tu peux, il peut. « peu » veut dire « pas beaucoup »."
+  },
+  {
+   "id": "homophone-peu-peut-peux-4",
+   "title": "Est-ce que je peux sortir ?",
+   "sentence": "Est-ce que je ___ sortir ?",
+   "answer": "peux",
+   "notion": "peu / peut / peux",
+   "reminder": "« peut » et « peux » viennent du verbe pouvoir : on peut les remplacer par « pouvait ». On écrit je peux, tu peux, il peut. « peu » veut dire « pas beaucoup »."
+  },
+  {
+   "id": "homophone-peu-peut-peux-5",
+   "title": "Tu peux m'aider ?",
+   "sentence": "Tu ___ m'aider ?",
+   "answer": "peux",
+   "notion": "peu / peut / peux",
+   "reminder": "« peut » et « peux » viennent du verbe pouvoir : on peut les remplacer par « pouvait ». On écrit je peux, tu peux, il peut. « peu » veut dire « pas beaucoup »."
+  },
+  {
+   "id": "homophone-peu-peut-peux-6",
+   "title": "Je peux porter ce sac.",
+   "sentence": "Je ___ porter ce sac.",
+   "answer": "peux",
+   "notion": "peu / peut / peux",
+   "reminder": "« peut » et « peux » viennent du verbe pouvoir : on peut les remplacer par « pouvait ». On écrit je peux, tu peux, il peut. « peu » veut dire « pas beaucoup »."
+  },
+  {
+   "id": "homophone-peu-peut-peux-7",
+   "title": "Ce chien mange très peu.",
+   "sentence": "Ce chien mange très ___.",
+   "answer": "peu",
+   "notion": "peu / peut / peux",
+   "reminder": "« peut » et « peux » viennent du verbe pouvoir : on peut les remplacer par « pouvait ». On écrit je peux, tu peux, il peut. « peu » veut dire « pas beaucoup »."
+  },
+  {
+   "id": "homophone-peu-peut-peux-8",
+   "title": "Il reste un peu de soupe.",
+   "sentence": "Il reste un ___ de soupe.",
+   "answer": "peu",
+   "notion": "peu / peut / peux",
+   "reminder": "« peut » et « peux » viennent du verbe pouvoir : on peut les remplacer par « pouvait ». On écrit je peux, tu peux, il peut. « peu » veut dire « pas beaucoup »."
+  },
+  {
+   "id": "homophone-peu-peut-peux-9",
+   "title": "J'ai peu dormi cette nuit.",
+   "sentence": "J'ai ___ dormi cette nuit.",
+   "answer": "peu",
+   "notion": "peu / peut / peux",
+   "reminder": "« peut » et « peux » viennent du verbe pouvoir : on peut les remplacer par « pouvait ». On écrit je peux, tu peux, il peut. « peu » veut dire « pas beaucoup »."
+  },
+  {
+   "id": "terminaison-manger-1",
+   "title": "Léa a mangé une pomme.",
+   "sentence": "Léa a ___ une pomme. (manger)",
+   "answer": "mangé",
+   "notion": "-é, -er, -ez ou -ait (manger)",
+   "reminder": "Remplace par un verbe comme « vendre » : si tu peux dire « vendu », écris -é (participe passé) ; si tu peux dire « vendre », écris -er (infinitif) ; avec « vous », écris -ez ; si tu peux dire « vendait », écris -ait (imparfait)."
+  },
+  {
+   "id": "terminaison-manger-2",
+   "title": "Je vais manger une pomme.",
+   "sentence": "Je vais ___ une pomme. (manger)",
+   "answer": "manger",
+   "notion": "-é, -er, -ez ou -ait (manger)",
+   "reminder": "Remplace par un verbe comme « vendre » : si tu peux dire « vendu », écris -é (participe passé) ; si tu peux dire « vendre », écris -er (infinitif) ; avec « vous », écris -ez ; si tu peux dire « vendait », écris -ait (imparfait)."
+  },
+  {
+   "id": "terminaison-manger-3",
+   "title": "Vous mangez une pomme.",
+   "sentence": "Vous ___ une pomme. (manger)",
+   "answer": "mangez",
+   "notion": "-é, -er, -ez ou -ait (manger)",
+   "reminder": "Remplace par un verbe comme « vendre » : si tu peux dire « vendu », écris -é (participe passé) ; si tu peux dire « vendre », écris -er (infinitif) ; avec « vous », écris -ez ; si tu peux dire « vendait », écris -ait (imparfait)."
+  },
+  {
+   "id": "terminaison-manger-4",
+   "title": "Autrefois, Léa mangeait une pomme chaque jour.",
+   "sentence": "Autrefois, Léa ___ une pomme chaque jour. (manger)",
+   "answer": "mangeait",
+   "notion": "-é, -er, -ez ou -ait (manger)",
+   "reminder": "Remplace par un verbe comme « vendre » : si tu peux dire « vendu », écris -é (participe passé) ; si tu peux dire « vendre », écris -er (infinitif) ; avec « vous », écris -ez ; si tu peux dire « vendait », écris -ait (imparfait)."
+  },
+  {
+   "id": "terminaison-jouer-1",
+   "title": "Nous avons joué au ballon.",
+   "sentence": "Nous avons ___ au ballon. (jouer)",
+   "answer": "joué",
+   "notion": "-é, -er, -ez ou -ait (jouer)",
+   "reminder": "Remplace par un verbe comme « vendre » : si tu peux dire « vendu », écris -é (participe passé) ; si tu peux dire « vendre », écris -er (infinitif) ; avec « vous », écris -ez ; si tu peux dire « vendait », écris -ait (imparfait)."
+  },
+  {
+   "id": "terminaison-jouer-2",
+   "title": "Il aime jouer au ballon.",
+   "sentence": "Il aime ___ au ballon. (jouer)",
+   "answer": "jouer",
+   "notion": "-é, -er, -ez ou -ait (jouer)",
+   "reminder": "Remplace par un verbe comme « vendre » : si tu peux dire « vendu », écris -é (participe passé) ; si tu peux dire « vendre », écris -er (infinitif) ; avec « vous », écris -ez ; si tu peux dire « vendait », écris -ait (imparfait)."
+  },
+  {
+   "id": "terminaison-jouer-3",
+   "title": "Ce soir, vous jouez au ballon.",
+   "sentence": "Ce soir, vous ___ au ballon. (jouer)",
+   "answer": "jouez",
+   "notion": "-é, -er, -ez ou -ait (jouer)",
+   "reminder": "Remplace par un verbe comme « vendre » : si tu peux dire « vendu », écris -é (participe passé) ; si tu peux dire « vendre », écris -er (infinitif) ; avec « vous », écris -ez ; si tu peux dire « vendait », écris -ait (imparfait)."
+  },
+  {
+   "id": "terminaison-jouer-4",
+   "title": "Quand il était petit, Tom jouait au ballon.",
+   "sentence": "Quand il était petit, Tom ___ au ballon. (jouer)",
+   "answer": "jouait",
+   "notion": "-é, -er, -ez ou -ait (jouer)",
+   "reminder": "Remplace par un verbe comme « vendre » : si tu peux dire « vendu », écris -é (participe passé) ; si tu peux dire « vendre », écris -er (infinitif) ; avec « vous », écris -ez ; si tu peux dire « vendait », écris -ait (imparfait)."
+  },
+  {
+   "id": "terminaison-chanter-1",
+   "title": "Elle a chanté une chanson.",
+   "sentence": "Elle a ___ une chanson. (chanter)",
+   "answer": "chanté",
+   "notion": "-é, -er, -ez ou -ait (chanter)",
+   "reminder": "Remplace par un verbe comme « vendre » : si tu peux dire « vendu », écris -é (participe passé) ; si tu peux dire « vendre », écris -er (infinitif) ; avec « vous », écris -ez ; si tu peux dire « vendait », écris -ait (imparfait)."
+  },
+  {
+   "id": "terminaison-chanter-2",
+   "title": "Tu dois chanter plus fort.",
+   "sentence": "Tu dois ___ plus fort. (chanter)",
+   "answer": "chanter",
+   "notion": "-é, -er, -ez ou -ait (chanter)",
+   "reminder": "Remplace par un verbe comme « vendre » : si tu peux dire « vendu », écris -é (participe passé) ; si tu peux dire « vendre », écris -er (infinitif) ; avec « vous », écris -ez ; si tu peux dire « vendait », écris -ait (imparfait)."
+  },
+  {
+   "id": "terminaison-chanter-3",
+   "title": "Vous chantez très bien.",
+   "sentence": "Vous ___ très bien. (chanter)",
+   "answer": "chantez",
+   "notion": "-é, -er, -ez ou -ait (chanter)",
+   "reminder": "Remplace par un verbe comme « vendre » : si tu peux dire « vendu », écris -é (participe passé) ; si tu peux dire « vendre », écris -er (infinitif) ; avec « vous », écris -ez ; si tu peux dire « vendait », écris -ait (imparfait)."
+  },
+  {
+   "id": "terminaison-chanter-4",
+   "title": "Chaque soir, ma sœur chantait sous la douche.",
+   "sentence": "Chaque soir, ma sœur ___ sous la douche. (chanter)",
+   "answer": "chantait",
+   "notion": "-é, -er, -ez ou -ait (chanter)",
+   "reminder": "Remplace par un verbe comme « vendre » : si tu peux dire « vendu », écris -é (participe passé) ; si tu peux dire « vendre », écris -er (infinitif) ; avec « vous », écris -ez ; si tu peux dire « vendait », écris -ait (imparfait)."
+  },
+  {
+   "id": "terminaison-regarder-1",
+   "title": "J'ai regardé un film.",
+   "sentence": "J'ai ___ un film. (regarder)",
+   "answer": "regardé",
+   "notion": "-é, -er, -ez ou -ait (regarder)",
+   "reminder": "Remplace par un verbe comme « vendre » : si tu peux dire « vendu », écris -é (participe passé) ; si tu peux dire « vendre », écris -er (infinitif) ; avec « vous », écris -ez ; si tu peux dire « vendait », écris -ait (imparfait)."
+  },
+  {
+   "id": "terminaison-regarder-2",
+   "title": "Il faut regarder des deux côtés avant de traverser.",
+   "sentence": "Il faut ___ des deux côtés avant de traverser. (regarder)",
+   "answer": "regarder",
+   "notion": "-é, -er, -ez ou -ait (regarder)",
+   "reminder": "Remplace par un verbe comme « vendre » : si tu peux dire « vendu », écris -é (participe passé) ; si tu peux dire « vendre », écris -er (infinitif) ; avec « vous », écris -ez ; si tu peux dire « vendait », écris -ait (imparfait)."
+  },
+  {
+   "id": "terminaison-regarder-3",
+   "title": "Vous regardez les étoiles.",
+   "sentence": "Vous ___ les étoiles. (regarder)",
+   "answer": "regardez",
+   "notion": "-é, -er, -ez ou -ait (regarder)",
+   "reminder": "Remplace par un verbe comme « vendre » : si tu peux dire « vendu », écris -é (participe passé) ; si tu peux dire « vendre », écris -er (infinitif) ; avec « vous », écris -ez ; si tu peux dire « vendait », écris -ait (imparfait)."
+  },
+  {
+   "id": "terminaison-regarder-4",
+   "title": "Chaque soir, Papi regardait les étoiles.",
+   "sentence": "Chaque soir, Papi ___ les étoiles. (regarder)",
+   "answer": "regardait",
+   "notion": "-é, -er, -ez ou -ait (regarder)",
+   "reminder": "Remplace par un verbe comme « vendre » : si tu peux dire « vendu », écris -é (participe passé) ; si tu peux dire « vendre », écris -er (infinitif) ; avec « vous », écris -ez ; si tu peux dire « vendait », écris -ait (imparfait)."
+  },
+  {
+   "id": "terminaison-trouver-1",
+   "title": "Tom a trouvé un trésor.",
+   "sentence": "Tom a ___ un trésor. (trouver)",
+   "answer": "trouvé",
+   "notion": "-é, -er, -ez ou -ait (trouver)",
+   "reminder": "Remplace par un verbe comme « vendre » : si tu peux dire « vendu », écris -é (participe passé) ; si tu peux dire « vendre », écris -er (infinitif) ; avec « vous », écris -ez ; si tu peux dire « vendait », écris -ait (imparfait)."
+  },
+  {
+   "id": "terminaison-trouver-2",
+   "title": "Je veux trouver la sortie.",
+   "sentence": "Je veux ___ la sortie. (trouver)",
+   "answer": "trouver",
+   "notion": "-é, -er, -ez ou -ait (trouver)",
+   "reminder": "Remplace par un verbe comme « vendre » : si tu peux dire « vendu », écris -é (participe passé) ; si tu peux dire « vendre », écris -er (infinitif) ; avec « vous », écris -ez ; si tu peux dire « vendait », écris -ait (imparfait)."
+  },
+  {
+   "id": "terminaison-trouver-3",
+   "title": "Vous trouvez toujours la bonne réponse.",
+   "sentence": "Vous ___ toujours la bonne réponse. (trouver)",
+   "answer": "trouvez",
+   "notion": "-é, -er, -ez ou -ait (trouver)",
+   "reminder": "Remplace par un verbe comme « vendre » : si tu peux dire « vendu », écris -é (participe passé) ; si tu peux dire « vendre », écris -er (infinitif) ; avec « vous », écris -ez ; si tu peux dire « vendait », écris -ait (imparfait)."
+  },
+  {
+   "id": "terminaison-trouver-4",
+   "title": "Autrefois, on trouvait des loups dans cette forêt.",
+   "sentence": "Autrefois, on ___ des loups dans cette forêt. (trouver)",
+   "answer": "trouvait",
+   "notion": "-é, -er, -ez ou -ait (trouver)",
+   "reminder": "Remplace par un verbe comme « vendre » : si tu peux dire « vendu », écris -é (participe passé) ; si tu peux dire « vendre », écris -er (infinitif) ; avec « vous », écris -ez ; si tu peux dire « vendait », écris -ait (imparfait)."
+  },
+  {
+   "id": "accord-sujet-verbe-aboyer-1",
+   "title": "Le chien des voisins aboie toute la nuit.",
+   "sentence": "Le chien des voisins ___ toute la nuit. (aboyer)",
+   "answer": "aboie",
+   "notion": "accord sujet-verbe (aboyer)",
+   "reminder": "Le verbe s'accorde avec son sujet, même quand le sujet est loin du verbe ou placé après lui. Pour trouver le sujet, pose la question « Qui est-ce qui ? » devant le verbe."
+  },
+  {
+   "id": "accord-sujet-verbe-aboyer-2",
+   "title": "Les chiens de mon voisin aboient toute la nuit.",
+   "sentence": "Les chiens de mon voisin ___ toute la nuit. (aboyer)",
+   "answer": "aboient",
+   "notion": "accord sujet-verbe (aboyer)",
+   "reminder": "Le verbe s'accorde avec son sujet, même quand le sujet est loin du verbe ou placé après lui. Pour trouver le sujet, pose la question « Qui est-ce qui ? » devant le verbe."
+  },
+  {
+   "id": "accord-sujet-verbe-jouer-1",
+   "title": "Les enfants de ma tante jouent dans le jardin.",
+   "sentence": "Les enfants de ma tante ___ dans le jardin. (jouer)",
+   "answer": "jouent",
+   "notion": "accord sujet-verbe (jouer)",
+   "reminder": "Le verbe s'accorde avec son sujet, même quand le sujet est loin du verbe ou placé après lui. Pour trouver le sujet, pose la question « Qui est-ce qui ? » devant le verbe."
+  },
+  {
+   "id": "accord-sujet-verbe-jouer-2",
+   "title": "La fille de mes voisins joue dans le jardin.",
+   "sentence": "La fille de mes voisins ___ dans le jardin. (jouer)",
+   "answer": "joue",
+   "notion": "accord sujet-verbe (jouer)",
+   "reminder": "Le verbe s'accorde avec son sujet, même quand le sujet est loin du verbe ou placé après lui. Pour trouver le sujet, pose la question « Qui est-ce qui ? » devant le verbe."
+  },
+  {
+   "id": "accord-sujet-verbe-courir-1",
+   "title": "Dans la cour courent les élèves.",
+   "sentence": "Dans la cour ___ les élèves. (courir)",
+   "answer": "courent",
+   "notion": "accord sujet-verbe (courir)",
+   "reminder": "Le verbe s'accorde avec son sujet, même quand le sujet est loin du verbe ou placé après lui. Pour trouver le sujet, pose la question « Qui est-ce qui ? » devant le verbe."
+  },
+  {
+   "id": "accord-sujet-verbe-courir-2",
+   "title": "Dans la cour court un petit garçon.",
+   "sentence": "Dans la cour ___ un petit garçon. (courir)",
+   "answer": "court",
+   "notion": "accord sujet-verbe (courir)",
+   "reminder": "Le verbe s'accorde avec son sujet, même quand le sujet est loin du verbe ou placé après lui. Pour trouver le sujet, pose la question « Qui est-ce qui ? » devant le verbe."
+  },
+  {
+   "id": "accord-sujet-verbe-arriver-1",
+   "title": "Bientôt arrivent les vacances.",
+   "sentence": "Bientôt ___ les vacances. (arriver)",
+   "answer": "arrivent",
+   "notion": "accord sujet-verbe (arriver)",
+   "reminder": "Le verbe s'accorde avec son sujet, même quand le sujet est loin du verbe ou placé après lui. Pour trouver le sujet, pose la question « Qui est-ce qui ? » devant le verbe."
+  },
+  {
+   "id": "accord-sujet-verbe-arriver-2",
+   "title": "Bientôt arrive l'été.",
+   "sentence": "Bientôt ___ l'été. (arriver)",
+   "answer": "arrive",
+   "notion": "accord sujet-verbe (arriver)",
+   "reminder": "Le verbe s'accorde avec son sujet, même quand le sujet est loin du verbe ou placé après lui. Pour trouver le sujet, pose la question « Qui est-ce qui ? » devant le verbe."
+  },
+  {
+   "id": "accord-sujet-verbe-chanter-1",
+   "title": "Les oiseaux, le matin, chantent dans les arbres.",
+   "sentence": "Les oiseaux, le matin, ___ dans les arbres. (chanter)",
+   "answer": "chantent",
+   "notion": "accord sujet-verbe (chanter)",
+   "reminder": "Le verbe s'accorde avec son sujet, même quand le sujet est loin du verbe ou placé après lui. Pour trouver le sujet, pose la question « Qui est-ce qui ? » devant le verbe."
+  },
+  {
+   "id": "accord-sujet-verbe-chanter-2",
+   "title": "Le merle, le matin, chante dans les arbres.",
+   "sentence": "Le merle, le matin, ___ dans les arbres. (chanter)",
+   "answer": "chante",
+   "notion": "accord sujet-verbe (chanter)",
+   "reminder": "Le verbe s'accorde avec son sujet, même quand le sujet est loin du verbe ou placé après lui. Pour trouver le sujet, pose la question « Qui est-ce qui ? » devant le verbe."
+  },
+  {
+   "id": "accord-sujet-verbe-briller-1",
+   "title": "Les étoiles que tu regardes brillent très fort.",
+   "sentence": "Les étoiles que tu regardes ___ très fort. (briller)",
+   "answer": "brillent",
+   "notion": "accord sujet-verbe (briller)",
+   "reminder": "Le verbe s'accorde avec son sujet, même quand le sujet est loin du verbe ou placé après lui. Pour trouver le sujet, pose la question « Qui est-ce qui ? » devant le verbe."
+  },
+  {
+   "id": "accord-sujet-verbe-briller-2",
+   "title": "L'étoile que tu regardes brille très fort.",
+   "sentence": "L'étoile que tu regardes ___ très fort. (briller)",
+   "answer": "brille",
+   "notion": "accord sujet-verbe (briller)",
+   "reminder": "Le verbe s'accorde avec son sujet, même quand le sujet est loin du verbe ou placé après lui. Pour trouver le sujet, pose la question « Qui est-ce qui ? » devant le verbe."
+  },
+  {
+   "id": "accord-sujet-verbe-partir-1",
+   "title": "Mon frère et ma sœur partent en vacances.",
+   "sentence": "Mon frère et ma sœur ___ en vacances. (partir)",
+   "answer": "partent",
+   "notion": "accord sujet-verbe (partir)",
+   "reminder": "Le verbe s'accorde avec son sujet, même quand le sujet est loin du verbe ou placé après lui. Pour trouver le sujet, pose la question « Qui est-ce qui ? » devant le verbe."
+  },
+  {
+   "id": "accord-sujet-verbe-partir-2",
+   "title": "Mon frère part en vacances avec ses amis.",
+   "sentence": "Mon frère ___ en vacances avec ses amis. (partir)",
+   "answer": "part",
+   "notion": "accord sujet-verbe (partir)",
+   "reminder": "Le verbe s'accorde avec son sujet, même quand le sujet est loin du verbe ou placé après lui. Pour trouver le sujet, pose la question « Qui est-ce qui ? » devant le verbe."
+  },
+  {
+   "id": "accord-sujet-verbe-manger-1",
+   "title": "La souris, les chats la mangent.",
+   "sentence": "La souris, les chats la ___. (manger)",
+   "answer": "mangent",
+   "notion": "accord sujet-verbe (manger)",
+   "reminder": "Le verbe s'accorde avec son sujet, même quand le sujet est loin du verbe ou placé après lui. Pour trouver le sujet, pose la question « Qui est-ce qui ? » devant le verbe."
+  },
+  {
+   "id": "accord-sujet-verbe-manger-2",
+   "title": "La souris, le chat la mange.",
+   "sentence": "La souris, le chat la ___. (manger)",
+   "answer": "mange",
+   "notion": "accord sujet-verbe (manger)",
+   "reminder": "Le verbe s'accorde avec son sujet, même quand le sujet est loin du verbe ou placé après lui. Pour trouver le sujet, pose la question « Qui est-ce qui ? » devant le verbe."
+  },
+  {
+   "id": "nature-1-chat",
+   "title": "Le chat dort souvent sur le canapé. — « chat » : nom",
+   "word": "« chat » dans : Le chat dort souvent sur le canapé.",
+   "nature": "nom",
+   "notion": "nature des mots",
+   "reminder": "Le nom désigne une personne, un animal, une chose ou une idée. On peut mettre « le », « la » ou « un » devant."
+  },
+  {
+   "id": "nature-1-dort",
+   "title": "Le chat dort souvent sur le canapé. — « dort » : verbe",
+   "word": "« dort » dans : Le chat dort souvent sur le canapé.",
+   "nature": "verbe",
+   "notion": "nature des mots",
+   "reminder": "Le verbe change avec le temps (hier, aujourd'hui, demain) et s'accorde avec son sujet."
+  },
+  {
+   "id": "nature-1-souvent",
+   "title": "Le chat dort souvent sur le canapé. — « souvent » : adverbe",
+   "word": "« souvent » dans : Le chat dort souvent sur le canapé.",
+   "nature": "adverbe",
+   "notion": "nature des mots",
+   "reminder": "L'adverbe est un mot invariable qui précise un verbe, un adjectif ou un autre adverbe : vite, très, souvent, hier, bien, lentement…"
+  },
+  {
+   "id": "nature-1-sur",
+   "title": "Le chat dort souvent sur le canapé. — « sur » : préposition",
+   "word": "« sur » dans : Le chat dort souvent sur le canapé.",
+   "nature": "préposition",
+   "notion": "nature des mots",
+   "reminder": "La préposition est un mot invariable qui introduit un complément : à, de, dans, sur, sous, avec, pour, sans, chez…"
+  },
+  {
+   "id": "nature-1-canape",
+   "title": "Le chat dort souvent sur le canapé. — « canapé » : nom",
+   "word": "« canapé » dans : Le chat dort souvent sur le canapé.",
+   "nature": "nom",
+   "notion": "nature des mots",
+   "reminder": "Le nom désigne une personne, un animal, une chose ou une idée. On peut mettre « le », « la » ou « un » devant."
+  },
+  {
+   "id": "nature-2-court",
+   "title": "Léa court très vite dans le jardin. — « court » : verbe",
+   "word": "« court » dans : Léa court très vite dans le jardin.",
+   "nature": "verbe",
+   "notion": "nature des mots",
+   "reminder": "Le verbe change avec le temps (hier, aujourd'hui, demain) et s'accorde avec son sujet."
+  },
+  {
+   "id": "nature-2-tres",
+   "title": "Léa court très vite dans le jardin. — « très » : adverbe",
+   "word": "« très » dans : Léa court très vite dans le jardin.",
+   "nature": "adverbe",
+   "notion": "nature des mots",
+   "reminder": "L'adverbe est un mot invariable qui précise un verbe, un adjectif ou un autre adverbe : vite, très, souvent, hier, bien, lentement…"
+  },
+  {
+   "id": "nature-2-vite",
+   "title": "Léa court très vite dans le jardin. — « vite » : adverbe",
+   "word": "« vite » dans : Léa court très vite dans le jardin.",
+   "nature": "adverbe",
+   "notion": "nature des mots",
+   "reminder": "L'adverbe est un mot invariable qui précise un verbe, un adjectif ou un autre adverbe : vite, très, souvent, hier, bien, lentement…"
+  },
+  {
+   "id": "nature-2-dans",
+   "title": "Léa court très vite dans le jardin. — « dans » : préposition",
+   "word": "« dans » dans : Léa court très vite dans le jardin.",
+   "nature": "préposition",
+   "notion": "nature des mots",
+   "reminder": "La préposition est un mot invariable qui introduit un complément : à, de, dans, sur, sous, avec, pour, sans, chez…"
+  },
+  {
+   "id": "nature-2-jardin",
+   "title": "Léa court très vite dans le jardin. — « jardin » : nom",
+   "word": "« jardin » dans : Léa court très vite dans le jardin.",
+   "nature": "nom",
+   "notion": "nature des mots",
+   "reminder": "Le nom désigne une personne, un animal, une chose ou une idée. On peut mettre « le », « la » ou « un » devant."
+  },
+  {
+   "id": "nature-3-pommes",
+   "title": "J'aime les pommes mais je préfère les poires. — « pommes » : nom",
+   "word": "« pommes » dans : J'aime les pommes mais je préfère les poires.",
+   "nature": "nom",
+   "notion": "nature des mots",
+   "reminder": "Le nom désigne une personne, un animal, une chose ou une idée. On peut mettre « le », « la » ou « un » devant."
+  },
+  {
+   "id": "nature-3-mais",
+   "title": "J'aime les pommes mais je préfère les poires. — « mais » : conjonction de coordination",
+   "word": "« mais » dans : J'aime les pommes mais je préfère les poires.",
+   "nature": "conjonction de coordination",
+   "notion": "nature des mots",
+   "reminder": "La conjonction de coordination relie deux mots, deux groupes ou deux propositions : mais, ou, et, donc, or, ni, car."
+  },
+  {
+   "id": "nature-3-je",
+   "title": "J'aime les pommes mais je préfère les poires. — « je » : pronom",
+   "word": "« je » dans : J'aime les pommes mais je préfère les poires.",
+   "nature": "pronom",
+   "notion": "nature des mots",
+   "reminder": "Le pronom remplace un nom ou un groupe nominal : il, elle, nous, le, la, lui, leur…"
+  },
+  {
+   "id": "nature-3-prefere",
+   "title": "J'aime les pommes mais je préfère les poires. — « préfère » : verbe",
+   "word": "« préfère » dans : J'aime les pommes mais je préfère les poires.",
+   "nature": "verbe",
+   "notion": "nature des mots",
+   "reminder": "Le verbe change avec le temps (hier, aujourd'hui, demain) et s'accorde avec son sujet."
+  },
+  {
+   "id": "nature-4-mon",
+   "title": "Mon frère et ma sœur partent demain. — « Mon » : déterminant",
+   "word": "« Mon » dans : Mon frère et ma sœur partent demain.",
+   "nature": "déterminant",
+   "notion": "nature des mots",
+   "reminder": "Le déterminant se place devant le nom : articles (le, un, des), possessifs (mon, ses), démonstratifs (ce, cette), numéraux (deux, trois)…"
+  },
+  {
+   "id": "nature-4-et",
+   "title": "Mon frère et ma sœur partent demain. — « et » : conjonction de coordination",
+   "word": "« et » dans : Mon frère et ma sœur partent demain.",
+   "nature": "conjonction de coordination",
+   "notion": "nature des mots",
+   "reminder": "La conjonction de coordination relie deux mots, deux groupes ou deux propositions : mais, ou, et, donc, or, ni, car."
+  },
+  {
+   "id": "nature-4-partent",
+   "title": "Mon frère et ma sœur partent demain. — « partent » : verbe",
+   "word": "« partent » dans : Mon frère et ma sœur partent demain.",
+   "nature": "verbe",
+   "notion": "nature des mots",
+   "reminder": "Le verbe change avec le temps (hier, aujourd'hui, demain) et s'accorde avec son sujet."
+  },
+  {
+   "id": "nature-4-demain",
+   "title": "Mon frère et ma sœur partent demain. — « demain » : adverbe",
+   "word": "« demain » dans : Mon frère et ma sœur partent demain.",
+   "nature": "adverbe",
+   "notion": "nature des mots",
+   "reminder": "L'adverbe est un mot invariable qui précise un verbe, un adjectif ou un autre adverbe : vite, très, souvent, hier, bien, lentement…"
+  },
+  {
+   "id": "nature-5-donc",
+   "title": "Il pleut, donc nous restons à la maison. — « donc » : conjonction de coordination",
+   "word": "« donc » dans : Il pleut, donc nous restons à la maison.",
+   "nature": "conjonction de coordination",
+   "notion": "nature des mots",
+   "reminder": "La conjonction de coordination relie deux mots, deux groupes ou deux propositions : mais, ou, et, donc, or, ni, car."
+  },
+  {
+   "id": "nature-5-nous",
+   "title": "Il pleut, donc nous restons à la maison. — « nous » : pronom",
+   "word": "« nous » dans : Il pleut, donc nous restons à la maison.",
+   "nature": "pronom",
+   "notion": "nature des mots",
+   "reminder": "Le pronom remplace un nom ou un groupe nominal : il, elle, nous, le, la, lui, leur…"
+  },
+  {
+   "id": "nature-5-restons",
+   "title": "Il pleut, donc nous restons à la maison. — « restons » : verbe",
+   "word": "« restons » dans : Il pleut, donc nous restons à la maison.",
+   "nature": "verbe",
+   "notion": "nature des mots",
+   "reminder": "Le verbe change avec le temps (hier, aujourd'hui, demain) et s'accorde avec son sujet."
+  },
+  {
+   "id": "nature-5-a",
+   "title": "Il pleut, donc nous restons à la maison. — « à » : préposition",
+   "word": "« à » dans : Il pleut, donc nous restons à la maison.",
+   "nature": "préposition",
+   "notion": "nature des mots",
+   "reminder": "La préposition est un mot invariable qui introduit un complément : à, de, dans, sur, sous, avec, pour, sans, chez…"
+  },
+  {
+   "id": "nature-5-maison",
+   "title": "Il pleut, donc nous restons à la maison. — « maison » : nom",
+   "word": "« maison » dans : Il pleut, donc nous restons à la maison.",
+   "nature": "nom",
+   "notion": "nature des mots",
+   "reminder": "Le nom désigne une personne, un animal, une chose ou une idée. On peut mettre « le », « la » ou « un » devant."
+  },
+  {
+   "id": "nature-6-elle",
+   "title": "Elle range ses livres avec soin. — « Elle » : pronom",
+   "word": "« Elle » dans : Elle range ses livres avec soin.",
+   "nature": "pronom",
+   "notion": "nature des mots",
+   "reminder": "Le pronom remplace un nom ou un groupe nominal : il, elle, nous, le, la, lui, leur…"
+  },
+  {
+   "id": "nature-6-range",
+   "title": "Elle range ses livres avec soin. — « range » : verbe",
+   "word": "« range » dans : Elle range ses livres avec soin.",
+   "nature": "verbe",
+   "notion": "nature des mots",
+   "reminder": "Le verbe change avec le temps (hier, aujourd'hui, demain) et s'accorde avec son sujet."
+  },
+  {
+   "id": "nature-6-ses",
+   "title": "Elle range ses livres avec soin. — « ses » : déterminant",
+   "word": "« ses » dans : Elle range ses livres avec soin.",
+   "nature": "déterminant",
+   "notion": "nature des mots",
+   "reminder": "Le déterminant se place devant le nom : articles (le, un, des), possessifs (mon, ses), démonstratifs (ce, cette), numéraux (deux, trois)…"
+  },
+  {
+   "id": "nature-6-avec",
+   "title": "Elle range ses livres avec soin. — « avec » : préposition",
+   "word": "« avec » dans : Elle range ses livres avec soin.",
+   "nature": "préposition",
+   "notion": "nature des mots",
+   "reminder": "La préposition est un mot invariable qui introduit un complément : à, de, dans, sur, sous, avec, pour, sans, chez…"
+  },
+  {
+   "id": "nature-6-soin",
+   "title": "Elle range ses livres avec soin. — « soin » : nom",
+   "word": "« soin » dans : Elle range ses livres avec soin.",
+   "nature": "nom",
+   "notion": "nature des mots",
+   "reminder": "Le nom désigne une personne, un animal, une chose ou une idée. On peut mettre « le », « la » ou « un » devant."
+  },
+  {
+   "id": "nature-7-ces",
+   "title": "Ces deux petits chats jouent ensemble. — « Ces » : déterminant",
+   "word": "« Ces » dans : Ces deux petits chats jouent ensemble.",
+   "nature": "déterminant",
+   "notion": "nature des mots",
+   "reminder": "Le déterminant se place devant le nom : articles (le, un, des), possessifs (mon, ses), démonstratifs (ce, cette), numéraux (deux, trois)…"
+  },
+  {
+   "id": "nature-7-deux",
+   "title": "Ces deux petits chats jouent ensemble. — « deux » : déterminant",
+   "word": "« deux » dans : Ces deux petits chats jouent ensemble.",
+   "nature": "déterminant",
+   "notion": "nature des mots",
+   "reminder": "Le déterminant se place devant le nom : articles (le, un, des), possessifs (mon, ses), démonstratifs (ce, cette), numéraux (deux, trois)…"
+  },
+  {
+   "id": "nature-7-petits",
+   "title": "Ces deux petits chats jouent ensemble. — « petits » : adjectif",
+   "word": "« petits » dans : Ces deux petits chats jouent ensemble.",
+   "nature": "adjectif",
+   "notion": "nature des mots",
+   "reminder": "L'adjectif précise le nom (couleur, taille, qualité…) et s'accorde avec lui."
+  },
+  {
+   "id": "nature-7-jouent",
+   "title": "Ces deux petits chats jouent ensemble. — « jouent » : verbe",
+   "word": "« jouent » dans : Ces deux petits chats jouent ensemble.",
+   "nature": "verbe",
+   "notion": "nature des mots",
+   "reminder": "Le verbe change avec le temps (hier, aujourd'hui, demain) et s'accorde avec son sujet."
+  },
+  {
+   "id": "nature-7-ensemble",
+   "title": "Ces deux petits chats jouent ensemble. — « ensemble » : adverbe",
+   "word": "« ensemble » dans : Ces deux petits chats jouent ensemble.",
+   "nature": "adverbe",
+   "notion": "nature des mots",
+   "reminder": "L'adverbe est un mot invariable qui précise un verbe, un adjectif ou un autre adverbe : vite, très, souvent, hier, bien, lentement…"
+  },
+  {
+   "id": "nature-8-tu",
+   "title": "Tu veux du thé ou du chocolat chaud ? — « Tu » : pronom",
+   "word": "« Tu » dans : Tu veux du thé ou du chocolat chaud ?",
+   "nature": "pronom",
+   "notion": "nature des mots",
+   "reminder": "Le pronom remplace un nom ou un groupe nominal : il, elle, nous, le, la, lui, leur…"
+  },
+  {
+   "id": "nature-8-veux",
+   "title": "Tu veux du thé ou du chocolat chaud ? — « veux » : verbe",
+   "word": "« veux » dans : Tu veux du thé ou du chocolat chaud ?",
+   "nature": "verbe",
+   "notion": "nature des mots",
+   "reminder": "Le verbe change avec le temps (hier, aujourd'hui, demain) et s'accorde avec son sujet."
+  },
+  {
+   "id": "nature-8-ou",
+   "title": "Tu veux du thé ou du chocolat chaud ? — « ou » : conjonction de coordination",
+   "word": "« ou » dans : Tu veux du thé ou du chocolat chaud ?",
+   "nature": "conjonction de coordination",
+   "notion": "nature des mots",
+   "reminder": "La conjonction de coordination relie deux mots, deux groupes ou deux propositions : mais, ou, et, donc, or, ni, car."
+  },
+  {
+   "id": "nature-8-chaud",
+   "title": "Tu veux du thé ou du chocolat chaud ? — « chaud » : adjectif",
+   "word": "« chaud » dans : Tu veux du thé ou du chocolat chaud ?",
+   "nature": "adjectif",
+   "notion": "nature des mots",
+   "reminder": "L'adjectif précise le nom (couleur, taille, qualité…) et s'accorde avec lui."
+  },
+  {
+   "id": "nature-9-partons",
+   "title": "Nous partons sans notre chien. — « partons » : verbe",
+   "word": "« partons » dans : Nous partons sans notre chien.",
+   "nature": "verbe",
+   "notion": "nature des mots",
+   "reminder": "Le verbe change avec le temps (hier, aujourd'hui, demain) et s'accorde avec son sujet."
+  },
+  {
+   "id": "nature-9-sans",
+   "title": "Nous partons sans notre chien. — « sans » : préposition",
+   "word": "« sans » dans : Nous partons sans notre chien.",
+   "nature": "préposition",
+   "notion": "nature des mots",
+   "reminder": "La préposition est un mot invariable qui introduit un complément : à, de, dans, sur, sous, avec, pour, sans, chez…"
+  },
+  {
+   "id": "nature-9-notre",
+   "title": "Nous partons sans notre chien. — « notre » : déterminant",
+   "word": "« notre » dans : Nous partons sans notre chien.",
+   "nature": "déterminant",
+   "notion": "nature des mots",
+   "reminder": "Le déterminant se place devant le nom : articles (le, un, des), possessifs (mon, ses), démonstratifs (ce, cette), numéraux (deux, trois)…"
+  },
+  {
+   "id": "nature-9-chien",
+   "title": "Nous partons sans notre chien. — « chien » : nom",
+   "word": "« chien » dans : Nous partons sans notre chien.",
+   "nature": "nom",
+   "notion": "nature des mots",
+   "reminder": "Le nom désigne une personne, un animal, une chose ou une idée. On peut mettre « le », « la » ou « un » devant."
+  },
+  {
+   "id": "nature-10-vieux",
+   "title": "Le vieux pêcheur parle lentement. — « vieux » : adjectif",
+   "word": "« vieux » dans : Le vieux pêcheur parle lentement.",
+   "nature": "adjectif",
+   "notion": "nature des mots",
+   "reminder": "L'adjectif précise le nom (couleur, taille, qualité…) et s'accorde avec lui."
+  },
+  {
+   "id": "nature-10-pecheur",
+   "title": "Le vieux pêcheur parle lentement. — « pêcheur » : nom",
+   "word": "« pêcheur » dans : Le vieux pêcheur parle lentement.",
+   "nature": "nom",
+   "notion": "nature des mots",
+   "reminder": "Le nom désigne une personne, un animal, une chose ou une idée. On peut mettre « le », « la » ou « un » devant."
+  },
+  {
+   "id": "nature-10-parle",
+   "title": "Le vieux pêcheur parle lentement. — « parle » : verbe",
+   "word": "« parle » dans : Le vieux pêcheur parle lentement.",
+   "nature": "verbe",
+   "notion": "nature des mots",
+   "reminder": "Le verbe change avec le temps (hier, aujourd'hui, demain) et s'accorde avec son sujet."
+  },
+  {
+   "id": "nature-10-lentement",
+   "title": "Le vieux pêcheur parle lentement. — « lentement » : adverbe",
+   "word": "« lentement » dans : Le vieux pêcheur parle lentement.",
+   "nature": "adverbe",
+   "notion": "nature des mots",
+   "reminder": "L'adverbe est un mot invariable qui précise un verbe, un adjectif ou un autre adverbe : vite, très, souvent, hier, bien, lentement…"
+  },
+  {
+   "id": "nature-11-lui",
+   "title": "Je lui donne un bonbon car il est sage. — « lui » : pronom",
+   "word": "« lui » dans : Je lui donne un bonbon car il est sage.",
+   "nature": "pronom",
+   "notion": "nature des mots",
+   "reminder": "Le pronom remplace un nom ou un groupe nominal : il, elle, nous, le, la, lui, leur…"
+  },
+  {
+   "id": "nature-11-donne",
+   "title": "Je lui donne un bonbon car il est sage. — « donne » : verbe",
+   "word": "« donne » dans : Je lui donne un bonbon car il est sage.",
+   "nature": "verbe",
+   "notion": "nature des mots",
+   "reminder": "Le verbe change avec le temps (hier, aujourd'hui, demain) et s'accorde avec son sujet."
+  },
+  {
+   "id": "nature-11-bonbon",
+   "title": "Je lui donne un bonbon car il est sage. — « bonbon » : nom",
+   "word": "« bonbon » dans : Je lui donne un bonbon car il est sage.",
+   "nature": "nom",
+   "notion": "nature des mots",
+   "reminder": "Le nom désigne une personne, un animal, une chose ou une idée. On peut mettre « le », « la » ou « un » devant."
+  },
+  {
+   "id": "nature-11-car",
+   "title": "Je lui donne un bonbon car il est sage. — « car » : conjonction de coordination",
+   "word": "« car » dans : Je lui donne un bonbon car il est sage.",
+   "nature": "conjonction de coordination",
+   "notion": "nature des mots",
+   "reminder": "La conjonction de coordination relie deux mots, deux groupes ou deux propositions : mais, ou, et, donc, or, ni, car."
+  },
+  {
+   "id": "nature-11-sage",
+   "title": "Je lui donne un bonbon car il est sage. — « sage » : adjectif",
+   "word": "« sage » dans : Je lui donne un bonbon car il est sage.",
+   "nature": "adjectif",
+   "notion": "nature des mots",
+   "reminder": "L'adjectif précise le nom (couleur, taille, qualité…) et s'accorde avec lui."
+  },
+  {
+   "id": "nature-12-cette",
+   "title": "Cette rivière est profonde. — « Cette » : déterminant",
+   "word": "« Cette » dans : Cette rivière est profonde.",
+   "nature": "déterminant",
+   "notion": "nature des mots",
+   "reminder": "Le déterminant se place devant le nom : articles (le, un, des), possessifs (mon, ses), démonstratifs (ce, cette), numéraux (deux, trois)…"
+  },
+  {
+   "id": "nature-12-riviere",
+   "title": "Cette rivière est profonde. — « rivière » : nom",
+   "word": "« rivière » dans : Cette rivière est profonde.",
+   "nature": "nom",
+   "notion": "nature des mots",
+   "reminder": "Le nom désigne une personne, un animal, une chose ou une idée. On peut mettre « le », « la » ou « un » devant."
+  },
+  {
+   "id": "nature-12-profonde",
+   "title": "Cette rivière est profonde. — « profonde » : adjectif",
+   "word": "« profonde » dans : Cette rivière est profonde.",
+   "nature": "adjectif",
+   "notion": "nature des mots",
+   "reminder": "L'adjectif précise le nom (couleur, taille, qualité…) et s'accorde avec lui."
+  },
+  {
+   "id": "nature-13-enfants",
+   "title": "Les enfants jouent chez leur cousine. — « enfants » : nom",
+   "word": "« enfants » dans : Les enfants jouent chez leur cousine.",
+   "nature": "nom",
+   "notion": "nature des mots",
+   "reminder": "Le nom désigne une personne, un animal, une chose ou une idée. On peut mettre « le », « la » ou « un » devant."
+  },
+  {
+   "id": "nature-13-chez",
+   "title": "Les enfants jouent chez leur cousine. — « chez » : préposition",
+   "word": "« chez » dans : Les enfants jouent chez leur cousine.",
+   "nature": "préposition",
+   "notion": "nature des mots",
+   "reminder": "La préposition est un mot invariable qui introduit un complément : à, de, dans, sur, sous, avec, pour, sans, chez…"
+  },
+  {
+   "id": "nature-13-leur",
+   "title": "Les enfants jouent chez leur cousine. — « leur » : déterminant",
+   "word": "« leur » dans : Les enfants jouent chez leur cousine.",
+   "nature": "déterminant",
+   "notion": "nature des mots",
+   "reminder": "Le déterminant se place devant le nom : articles (le, un, des), possessifs (mon, ses), démonstratifs (ce, cette), numéraux (deux, trois)…"
+  },
+  {
+   "id": "nature-13-cousine",
+   "title": "Les enfants jouent chez leur cousine. — « cousine » : nom",
+   "word": "« cousine » dans : Les enfants jouent chez leur cousine.",
+   "nature": "nom",
+   "notion": "nature des mots",
+   "reminder": "Le nom désigne une personne, un animal, une chose ou une idée. On peut mettre « le », « la » ou « un » devant."
+  },
+  {
+   "id": "nature-14-hier",
+   "title": "Hier, Paul a bien travaillé. — « Hier » : adverbe",
+   "word": "« Hier » dans : Hier, Paul a bien travaillé.",
+   "nature": "adverbe",
+   "notion": "nature des mots",
+   "reminder": "L'adverbe est un mot invariable qui précise un verbe, un adjectif ou un autre adverbe : vite, très, souvent, hier, bien, lentement…"
+  },
+  {
+   "id": "nature-14-paul",
+   "title": "Hier, Paul a bien travaillé. — « Paul » : nom",
+   "word": "« Paul » dans : Hier, Paul a bien travaillé.",
+   "nature": "nom",
+   "notion": "nature des mots",
+   "reminder": "Le nom désigne une personne, un animal, une chose ou une idée. On peut mettre « le », « la » ou « un » devant."
+  },
+  {
+   "id": "nature-14-bien",
+   "title": "Hier, Paul a bien travaillé. — « bien » : adverbe",
+   "word": "« bien » dans : Hier, Paul a bien travaillé.",
+   "nature": "adverbe",
+   "notion": "nature des mots",
+   "reminder": "L'adverbe est un mot invariable qui précise un verbe, un adjectif ou un autre adverbe : vite, très, souvent, hier, bien, lentement…"
+  },
+  {
+   "id": "fonction-1-le-chat",
+   "title": "Le chat attrape la souris. — « Le chat » : sujet",
+   "word": "« Le chat » dans : Le chat attrape la souris.",
+   "function": "sujet",
+   "notion": "fonctions",
+   "reminder": "Le sujet indique qui fait l'action ou de qui on parle. On le trouve avec « C'est … qui » : c'est le chat qui dort. Il peut être placé après le verbe."
+  },
+  {
+   "id": "fonction-1-la-souris",
+   "title": "Le chat attrape la souris. — « la souris » : COD",
+   "word": "« la souris » dans : Le chat attrape la souris.",
+   "function": "COD",
+   "notion": "fonctions",
+   "reminder": "Le complément d'objet direct (COD) complète le verbe sans préposition. On le trouve en posant la question « qui ? » ou « quoi ? » après le verbe : le chat attrape quoi ? la souris."
+  },
+  {
+   "id": "fonction-2-ma-grand-mere",
+   "title": "Ma grand-mère prépare une tarte dans la cuisine. — « Ma grand-mère » : sujet",
+   "word": "« Ma grand-mère » dans : Ma grand-mère prépare une tarte dans la cuisine.",
+   "function": "sujet",
+   "notion": "fonctions",
+   "reminder": "Le sujet indique qui fait l'action ou de qui on parle. On le trouve avec « C'est … qui » : c'est le chat qui dort. Il peut être placé après le verbe."
+  },
+  {
+   "id": "fonction-2-une-tarte",
+   "title": "Ma grand-mère prépare une tarte dans la cuisine. — « une tarte » : COD",
+   "word": "« une tarte » dans : Ma grand-mère prépare une tarte dans la cuisine.",
+   "function": "COD",
+   "notion": "fonctions",
+   "reminder": "Le complément d'objet direct (COD) complète le verbe sans préposition. On le trouve en posant la question « qui ? » ou « quoi ? » après le verbe : le chat attrape quoi ? la souris."
+  },
+  {
+   "id": "fonction-2-dans-la-cuisine",
+   "title": "Ma grand-mère prépare une tarte dans la cuisine. — « dans la cuisine » : complément circonstanciel",
+   "word": "« dans la cuisine » dans : Ma grand-mère prépare une tarte dans la cuisine.",
+   "function": "complément circonstanciel",
+   "notion": "fonctions",
+   "reminder": "Le complément circonstanciel précise où, quand, comment ou pourquoi se passe l'action. On peut souvent le déplacer ou le supprimer."
+  },
+  {
+   "id": "fonction-3-le-soir",
+   "title": "Le soir, Tom téléphone à son ami. — « Le soir » : complément circonstanciel",
+   "word": "« Le soir » dans : Le soir, Tom téléphone à son ami.",
+   "function": "complément circonstanciel",
+   "notion": "fonctions",
+   "reminder": "Le complément circonstanciel précise où, quand, comment ou pourquoi se passe l'action. On peut souvent le déplacer ou le supprimer."
+  },
+  {
+   "id": "fonction-3-tom",
+   "title": "Le soir, Tom téléphone à son ami. — « Tom » : sujet",
+   "word": "« Tom » dans : Le soir, Tom téléphone à son ami.",
+   "function": "sujet",
+   "notion": "fonctions",
+   "reminder": "Le sujet indique qui fait l'action ou de qui on parle. On le trouve avec « C'est … qui » : c'est le chat qui dort. Il peut être placé après le verbe."
+  },
+  {
+   "id": "fonction-3-a-son-ami",
+   "title": "Le soir, Tom téléphone à son ami. — « à son ami » : COI",
+   "word": "« à son ami » dans : Le soir, Tom téléphone à son ami.",
+   "function": "COI",
+   "notion": "fonctions",
+   "reminder": "Le complément d'objet indirect (COI) complète le verbe avec une préposition (à, de) : parler à quelqu'un, se souvenir de quelque chose. Les pronoms lui, leur sont aussi des COI."
+  },
+  {
+   "id": "fonction-4-cette-histoire",
+   "title": "Cette histoire est très drôle. — « Cette histoire » : sujet",
+   "word": "« Cette histoire » dans : Cette histoire est très drôle.",
+   "function": "sujet",
+   "notion": "fonctions",
+   "reminder": "Le sujet indique qui fait l'action ou de qui on parle. On le trouve avec « C'est … qui » : c'est le chat qui dort. Il peut être placé après le verbe."
+  },
+  {
+   "id": "fonction-4-tres-drole",
+   "title": "Cette histoire est très drôle. — « très drôle » : attribut du sujet",
+   "word": "« très drôle » dans : Cette histoire est très drôle.",
+   "function": "attribut du sujet",
+   "notion": "fonctions",
+   "reminder": "L'attribut du sujet donne une information sur le sujet, après un verbe d'état : être, paraître, sembler, devenir, rester… (Léa est contente.)"
+  },
+  {
+   "id": "fonction-5-les-eleves",
+   "title": "Les élèves parlent de leurs vacances. — « Les élèves » : sujet",
+   "word": "« Les élèves » dans : Les élèves parlent de leurs vacances.",
+   "function": "sujet",
+   "notion": "fonctions",
+   "reminder": "Le sujet indique qui fait l'action ou de qui on parle. On le trouve avec « C'est … qui » : c'est le chat qui dort. Il peut être placé après le verbe."
+  },
+  {
+   "id": "fonction-5-de-leurs-vacances",
+   "title": "Les élèves parlent de leurs vacances. — « de leurs vacances » : COI",
+   "word": "« de leurs vacances » dans : Les élèves parlent de leurs vacances.",
+   "function": "COI",
+   "notion": "fonctions",
+   "reminder": "Le complément d'objet indirect (COI) complète le verbe avec une préposition (à, de) : parler à quelqu'un, se souvenir de quelque chose. Les pronoms lui, leur sont aussi des COI."
+  },
+  {
+   "id": "fonction-6-mon-frere",
+   "title": "Mon frère deviendra pilote. — « Mon frère » : sujet",
+   "word": "« Mon frère » dans : Mon frère deviendra pilote.",
+   "function": "sujet",
+   "notion": "fonctions",
+   "reminder": "Le sujet indique qui fait l'action ou de qui on parle. On le trouve avec « C'est … qui » : c'est le chat qui dort. Il peut être placé après le verbe."
+  },
+  {
+   "id": "fonction-6-pilote",
+   "title": "Mon frère deviendra pilote. — « pilote » : attribut du sujet",
+   "word": "« pilote » dans : Mon frère deviendra pilote.",
+   "function": "attribut du sujet",
+   "notion": "fonctions",
+   "reminder": "L'attribut du sujet donne une information sur le sujet, après un verbe d'état : être, paraître, sembler, devenir, rester… (Léa est contente.)"
+  },
+  {
+   "id": "fonction-7-lea",
+   "title": "Léa range ses affaires avec soin. — « Léa » : sujet",
+   "word": "« Léa » dans : Léa range ses affaires avec soin.",
+   "function": "sujet",
+   "notion": "fonctions",
+   "reminder": "Le sujet indique qui fait l'action ou de qui on parle. On le trouve avec « C'est … qui » : c'est le chat qui dort. Il peut être placé après le verbe."
+  },
+  {
+   "id": "fonction-7-ses-affaires",
+   "title": "Léa range ses affaires avec soin. — « ses affaires » : COD",
+   "word": "« ses affaires » dans : Léa range ses affaires avec soin.",
+   "function": "COD",
+   "notion": "fonctions",
+   "reminder": "Le complément d'objet direct (COD) complète le verbe sans préposition. On le trouve en posant la question « qui ? » ou « quoi ? » après le verbe : le chat attrape quoi ? la souris."
+  },
+  {
+   "id": "fonction-7-avec-soin",
+   "title": "Léa range ses affaires avec soin. — « avec soin » : complément circonstanciel",
+   "word": "« avec soin » dans : Léa range ses affaires avec soin.",
+   "function": "complément circonstanciel",
+   "notion": "fonctions",
+   "reminder": "Le complément circonstanciel précise où, quand, comment ou pourquoi se passe l'action. On peut souvent le déplacer ou le supprimer."
+  },
+  {
+   "id": "fonction-8-le-ciel",
+   "title": "Le ciel semble gris. — « Le ciel » : sujet",
+   "word": "« Le ciel » dans : Le ciel semble gris.",
+   "function": "sujet",
+   "notion": "fonctions",
+   "reminder": "Le sujet indique qui fait l'action ou de qui on parle. On le trouve avec « C'est … qui » : c'est le chat qui dort. Il peut être placé après le verbe."
+  },
+  {
+   "id": "fonction-8-gris",
+   "title": "Le ciel semble gris. — « gris » : attribut du sujet",
+   "word": "« gris » dans : Le ciel semble gris.",
+   "function": "attribut du sujet",
+   "notion": "fonctions",
+   "reminder": "L'attribut du sujet donne une information sur le sujet, après un verbe d'état : être, paraître, sembler, devenir, rester… (Léa est contente.)"
+  },
+  {
+   "id": "fonction-9-paul",
+   "title": "Paul obéit à ses parents. — « Paul » : sujet",
+   "word": "« Paul » dans : Paul obéit à ses parents.",
+   "function": "sujet",
+   "notion": "fonctions",
+   "reminder": "Le sujet indique qui fait l'action ou de qui on parle. On le trouve avec « C'est … qui » : c'est le chat qui dort. Il peut être placé après le verbe."
+  },
+  {
+   "id": "fonction-9-a-ses-parents",
+   "title": "Paul obéit à ses parents. — « à ses parents » : COI",
+   "word": "« à ses parents » dans : Paul obéit à ses parents.",
+   "function": "COI",
+   "notion": "fonctions",
+   "reminder": "Le complément d'objet indirect (COI) complète le verbe avec une préposition (à, de) : parler à quelqu'un, se souvenir de quelque chose. Les pronoms lui, leur sont aussi des COI."
+  },
+  {
+   "id": "fonction-10-demain",
+   "title": "Demain, nous visiterons un musée. — « Demain » : complément circonstanciel",
+   "word": "« Demain » dans : Demain, nous visiterons un musée.",
+   "function": "complément circonstanciel",
+   "notion": "fonctions",
+   "reminder": "Le complément circonstanciel précise où, quand, comment ou pourquoi se passe l'action. On peut souvent le déplacer ou le supprimer."
+  },
+  {
+   "id": "fonction-10-nous",
+   "title": "Demain, nous visiterons un musée. — « nous » : sujet",
+   "word": "« nous » dans : Demain, nous visiterons un musée.",
+   "function": "sujet",
+   "notion": "fonctions",
+   "reminder": "Le sujet indique qui fait l'action ou de qui on parle. On le trouve avec « C'est … qui » : c'est le chat qui dort. Il peut être placé après le verbe."
+  },
+  {
+   "id": "fonction-10-un-musee",
+   "title": "Demain, nous visiterons un musée. — « un musée » : COD",
+   "word": "« un musée » dans : Demain, nous visiterons un musée.",
+   "function": "COD",
+   "notion": "fonctions",
+   "reminder": "Le complément d'objet direct (COD) complète le verbe sans préposition. On le trouve en posant la question « qui ? » ou « quoi ? » après le verbe : le chat attrape quoi ? la souris."
+  },
+  {
+   "id": "fonction-11-les-fleurs",
+   "title": "Les fleurs restent fraîches. — « Les fleurs » : sujet",
+   "word": "« Les fleurs » dans : Les fleurs restent fraîches.",
+   "function": "sujet",
+   "notion": "fonctions",
+   "reminder": "Le sujet indique qui fait l'action ou de qui on parle. On le trouve avec « C'est … qui » : c'est le chat qui dort. Il peut être placé après le verbe."
+  },
+  {
+   "id": "fonction-11-fraiches",
+   "title": "Les fleurs restent fraîches. — « fraîches » : attribut du sujet",
+   "word": "« fraîches » dans : Les fleurs restent fraîches.",
+   "function": "attribut du sujet",
+   "notion": "fonctions",
+   "reminder": "L'attribut du sujet donne une information sur le sujet, après un verbe d'état : être, paraître, sembler, devenir, rester… (Léa est contente.)"
+  },
+  {
+   "id": "fonction-12-le-facteur",
+   "title": "Le facteur apporte une lettre. — « Le facteur » : sujet",
+   "word": "« Le facteur » dans : Le facteur apporte une lettre.",
+   "function": "sujet",
+   "notion": "fonctions",
+   "reminder": "Le sujet indique qui fait l'action ou de qui on parle. On le trouve avec « C'est … qui » : c'est le chat qui dort. Il peut être placé après le verbe."
+  },
+  {
+   "id": "fonction-12-une-lettre",
+   "title": "Le facteur apporte une lettre. — « une lettre » : COD",
+   "word": "« une lettre » dans : Le facteur apporte une lettre.",
+   "function": "COD",
+   "notion": "fonctions",
+   "reminder": "Le complément d'objet direct (COD) complète le verbe sans préposition. On le trouve en posant la question « qui ? » ou « quoi ? » après le verbe : le chat attrape quoi ? la souris."
+  },
+  {
+   "id": "fonction-13-a-mon-chien",
+   "title": "Je pense à mon chien. — « à mon chien » : COI",
+   "word": "« à mon chien » dans : Je pense à mon chien.",
+   "function": "COI",
+   "notion": "fonctions",
+   "reminder": "Le complément d'objet indirect (COI) complète le verbe avec une préposition (à, de) : parler à quelqu'un, se souvenir de quelque chose. Les pronoms lui, leur sont aussi des COI."
+  },
+  {
+   "id": "type-declarative-1",
+   "title": "Le train part à huit heures. — déclarative",
+   "phrase": "Le train part à huit heures.",
+   "sentenceType": "déclarative",
+   "notion": "types de phrases",
+   "reminder": "La phrase déclarative donne une information. Elle se termine par un point."
+  },
+  {
+   "id": "type-declarative-2",
+   "title": "Il ne pleut pas aujourd'hui. — déclarative",
+   "phrase": "Il ne pleut pas aujourd'hui.",
+   "sentenceType": "déclarative",
+   "notion": "types de phrases",
+   "reminder": "La phrase déclarative donne une information. Elle se termine par un point."
+  },
+  {
+   "id": "type-declarative-3",
+   "title": "Mon chat s'appelle Moustache. — déclarative",
+   "phrase": "Mon chat s'appelle Moustache.",
+   "sentenceType": "déclarative",
+   "notion": "types de phrases",
+   "reminder": "La phrase déclarative donne une information. Elle se termine par un point."
+  },
+  {
+   "id": "type-declarative-4",
+   "title": "Nous irons à la mer cet été. — déclarative",
+   "phrase": "Nous irons à la mer cet été.",
+   "sentenceType": "déclarative",
+   "notion": "types de phrases",
+   "reminder": "La phrase déclarative donne une information. Elle se termine par un point."
+  },
+  {
+   "id": "type-declarative-5",
+   "title": "Léa n'aime pas les épinards. — déclarative",
+   "phrase": "Léa n'aime pas les épinards.",
+   "sentenceType": "déclarative",
+   "notion": "types de phrases",
+   "reminder": "La phrase déclarative donne une information. Elle se termine par un point."
+  },
+  {
+   "id": "type-interrogative-1",
+   "title": "Où as-tu mis tes clés ? — interrogative",
+   "phrase": "Où as-tu mis tes clés ?",
+   "sentenceType": "interrogative",
+   "notion": "types de phrases",
+   "reminder": "La phrase interrogative pose une question. Elle se termine par un point d'interrogation."
+  },
+  {
+   "id": "type-interrogative-2",
+   "title": "Est-ce que tu viens avec nous ? — interrogative",
+   "phrase": "Est-ce que tu viens avec nous ?",
+   "sentenceType": "interrogative",
+   "notion": "types de phrases",
+   "reminder": "La phrase interrogative pose une question. Elle se termine par un point d'interrogation."
+  },
+  {
+   "id": "type-interrogative-3",
+   "title": "Quelle heure est-il ? — interrogative",
+   "phrase": "Quelle heure est-il ?",
+   "sentenceType": "interrogative",
+   "notion": "types de phrases",
+   "reminder": "La phrase interrogative pose une question. Elle se termine par un point d'interrogation."
+  },
+  {
+   "id": "type-interrogative-4",
+   "title": "Pourquoi le ciel est-il bleu ? — interrogative",
+   "phrase": "Pourquoi le ciel est-il bleu ?",
+   "sentenceType": "interrogative",
+   "notion": "types de phrases",
+   "reminder": "La phrase interrogative pose une question. Elle se termine par un point d'interrogation."
+  },
+  {
+   "id": "type-interrogative-5",
+   "title": "Tu as faim ? — interrogative",
+   "phrase": "Tu as faim ?",
+   "sentenceType": "interrogative",
+   "notion": "types de phrases",
+   "reminder": "La phrase interrogative pose une question. Elle se termine par un point d'interrogation."
+  },
+  {
+   "id": "type-imperative-1",
+   "title": "Ferme la porte, s'il te plaît. — impérative",
+   "phrase": "Ferme la porte, s'il te plaît.",
+   "sentenceType": "impérative",
+   "notion": "types de phrases",
+   "reminder": "La phrase impérative (on dit aussi injonctive) donne un ordre ou un conseil. Son verbe est souvent à l'impératif, sans sujet."
+  },
+  {
+   "id": "type-imperative-2",
+   "title": "Ne cours pas dans le couloir. — impérative",
+   "phrase": "Ne cours pas dans le couloir.",
+   "sentenceType": "impérative",
+   "notion": "types de phrases",
+   "reminder": "La phrase impérative (on dit aussi injonctive) donne un ordre ou un conseil. Son verbe est souvent à l'impératif, sans sujet."
+  },
+  {
+   "id": "type-imperative-3",
+   "title": "Rangez vos cahiers. — impérative",
+   "phrase": "Rangez vos cahiers.",
+   "sentenceType": "impérative",
+   "notion": "types de phrases",
+   "reminder": "La phrase impérative (on dit aussi injonctive) donne un ordre ou un conseil. Son verbe est souvent à l'impératif, sans sujet."
+  },
+  {
+   "id": "type-imperative-4",
+   "title": "Prenons le bus. — impérative",
+   "phrase": "Prenons le bus.",
+   "sentenceType": "impérative",
+   "notion": "types de phrases",
+   "reminder": "La phrase impérative (on dit aussi injonctive) donne un ordre ou un conseil. Son verbe est souvent à l'impératif, sans sujet."
+  },
+  {
+   "id": "type-imperative-5",
+   "title": "Mets ton manteau. — impérative",
+   "phrase": "Mets ton manteau.",
+   "sentenceType": "impérative",
+   "notion": "types de phrases",
+   "reminder": "La phrase impérative (on dit aussi injonctive) donne un ordre ou un conseil. Son verbe est souvent à l'impératif, sans sujet."
+  },
+  {
+   "id": "type-exclamative-1",
+   "title": "Quel beau château ! — exclamative",
+   "phrase": "Quel beau château !",
+   "sentenceType": "exclamative",
+   "notion": "types de phrases",
+   "reminder": "La phrase exclamative exprime un sentiment (joie, surprise, colère…). Elle se termine par un point d'exclamation."
+  },
+  {
+   "id": "type-exclamative-2",
+   "title": "Comme tu as grandi ! — exclamative",
+   "phrase": "Comme tu as grandi !",
+   "sentenceType": "exclamative",
+   "notion": "types de phrases",
+   "reminder": "La phrase exclamative exprime un sentiment (joie, surprise, colère…). Elle se termine par un point d'exclamation."
+  },
+  {
+   "id": "type-exclamative-3",
+   "title": "Que cette tarte est bonne ! — exclamative",
+   "phrase": "Que cette tarte est bonne !",
+   "sentenceType": "exclamative",
+   "notion": "types de phrases",
+   "reminder": "La phrase exclamative exprime un sentiment (joie, surprise, colère…). Elle se termine par un point d'exclamation."
+  },
+  {
+   "id": "type-exclamative-4",
+   "title": "Quelle surprise ! — exclamative",
+   "phrase": "Quelle surprise !",
+   "sentenceType": "exclamative",
+   "notion": "types de phrases",
+   "reminder": "La phrase exclamative exprime un sentiment (joie, surprise, colère…). Elle se termine par un point d'exclamation."
+  },
+  {
+   "id": "type-exclamative-5",
+   "title": "Qu'il fait chaud aujourd'hui ! — exclamative",
+   "phrase": "Qu'il fait chaud aujourd'hui !",
+   "sentenceType": "exclamative",
+   "notion": "types de phrases",
+   "reminder": "La phrase exclamative exprime un sentiment (joie, surprise, colère…). Elle se termine par un point d'exclamation."
+  }
+ ]
+}

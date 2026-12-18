@@ -10,28 +10,70 @@
     "id": "vie-marine-simple",
     "file": "vie-marine-simple.fr.json",
     "title": "Vie marine",
-    "description": "Animaux et algues de la mer : reconnaître et classer.",
+    "description": "Animaux et algues de la mer : reconnaître et classer.",
     "language": "fr"
   },
   {
     "id": "biologie-marine",
     "file": "biologie-marine.fr.json",
     "title": "Biologie marine",
-    "description": "Plongée : groupes, critères, signes, sous-groupes et espèces.",
+    "description": "Plongée : groupes, critères, signes, sous-groupes et espèces.",
     "language": "fr"
   },
   {
-    "id": "conjugaison-ce1-ce2",
-    "file": "conjugaison-ce1-ce2.fr.json",
-    "title": "Conjugaison",
-    "description": "Présent, futur, imparfait et passé composé (CE1-CE2).",
+    "id": "conjugaison-ce1",
+    "file": "conjugaison-ce1.fr.json",
+    "title": "Conjugaison CE1",
+    "description": "Présent et futur (CE1).",
     "language": "fr"
   },
   {
-    "id": "grammaire-ce1-ce2",
-    "file": "grammaire-ce1-ce2.fr.json",
-    "title": "Grammaire",
-    "description": "Homophones, accords, nature des mots et pluriel des noms (CE1-CE2).",
+    "id": "conjugaison-ce2",
+    "file": "conjugaison-ce2.fr.json",
+    "title": "Conjugaison CE2",
+    "description": "Présent, futur, imparfait et passé composé (CE2).",
+    "language": "fr"
+  },
+  {
+    "id": "conjugaison-cm1",
+    "file": "conjugaison-cm1.fr.json",
+    "title": "Conjugaison CM1",
+    "description": "Présent, futur, imparfait, passé composé, passé simple et groupes des verbes (CM1).",
+    "language": "fr"
+  },
+  {
+    "id": "conjugaison-cm2",
+    "file": "conjugaison-cm2.fr.json",
+    "title": "Conjugaison CM2",
+    "description": "Passé simple, plus-que-parfait, conditionnel et impératif présents (CM2).",
+    "language": "fr"
+  },
+  {
+    "id": "grammaire-ce1",
+    "file": "grammaire-ce1.fr.json",
+    "title": "Grammaire CE1",
+    "description": "Homophones (a/à, et/est, son/sont), accords, nature des mots et pluriel des noms (CE1).",
+    "language": "fr"
+  },
+  {
+    "id": "grammaire-ce2",
+    "file": "grammaire-ce2.fr.json",
+    "title": "Grammaire CE2",
+    "description": "Homophones, accords, nature des mots et pluriel des noms (CE2).",
+    "language": "fr"
+  },
+  {
+    "id": "grammaire-cm1",
+    "file": "grammaire-cm1.fr.json",
+    "title": "Grammaire CM1",
+    "description": "Homophones, terminaisons, accord sujet-verbe, nature, fonctions et types de phrases (CM1).",
+    "language": "fr"
+  },
+  {
+    "id": "grammaire-cm2",
+    "file": "grammaire-cm2.fr.json",
+    "title": "Grammaire CM2",
+    "description": "Homophones, futur ou conditionnel, participe passé, fonctions, expansions du nom et phrase complexe (CM2).",
     "language": "fr"
   }
 ]

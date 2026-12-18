@@ -1,0 +1,1273 @@
+{
+ "id": "grammaire-cm2",
+ "title": "Grammaire CM2",
+ "description": "Homophones, futur ou conditionnel, participe passé, fonctions, expansions du nom et phrase complexe (CM2).",
+ "language": "fr",
+ "itemLabel": "exercice",
+ "attributes": {
+  "title": {
+   "label": "Exemple",
+   "type": "text",
+   "role": "title"
+  },
+  "sentence": {
+   "label": "Phrase",
+   "type": "text"
+  },
+  "answer": {
+   "label": "Réponse",
+   "type": "text"
+  },
+  "word": {
+   "label": "Mot ou groupe de mots",
+   "type": "text"
+  },
+  "phrase": {
+   "label": "Phrase",
+   "type": "text"
+  },
+  "function": {
+   "label": "Fonction",
+   "type": "text"
+  },
+  "circumstance": {
+   "label": "Complément circonstanciel",
+   "type": "text"
+  },
+  "expansion": {
+   "label": "Expansion du nom",
+   "type": "text"
+  },
+  "structure": {
+   "label": "Construction de la phrase",
+   "type": "text"
+  },
+  "notion": {
+   "label": "Notion",
+   "type": "text",
+   "role": "group"
+  },
+  "reminder": {
+   "label": "À retenir",
+   "type": "text",
+   "role": "info"
+  }
+ },
+ "questionTypes": [
+  {
+   "id": "homophones-cm2",
+   "given": "sentence",
+   "find": "answer",
+   "mode": "single",
+   "choices": 2,
+   "where": {
+    "notion": [
+     "quelle / qu'elle",
+     "ni / n'y",
+     "sans / s'en",
+     "dans / d'en"
+    ]
+   },
+   "prompt": "Choisis le mot qui convient."
+  },
+  {
+   "id": "futur-conditionnel",
+   "given": "sentence",
+   "find": "answer",
+   "mode": "single",
+   "choices": 2,
+   "where": {
+    "notion": [
+     "futur ou conditionnel (aller)",
+     "futur ou conditionnel (chanter)",
+     "futur ou conditionnel (venir)",
+     "futur ou conditionnel (faire)",
+     "futur ou conditionnel (être)",
+     "futur ou conditionnel (partir)"
+    ]
+   },
+   "prompt": "Futur ou conditionnel ? Choisis la bonne forme."
+  },
+  {
+   "id": "accord-participe",
+   "given": "sentence",
+   "find": "answer",
+   "mode": "single",
+   "choices": 4,
+   "where": {
+    "notion": [
+     "accord du participe passé (partir)",
+     "accord du participe passé (arriver)",
+     "accord du participe passé (tomber)",
+     "accord du participe passé (venir)",
+     "accord du participe passé (rester)"
+    ]
+   },
+   "prompt": "Accorde le participe passé."
+  },
+  {
+   "id": "fonction",
+   "given": "word",
+   "find": "function",
+   "mode": "single",
+   "prompt": "Quelle est la fonction de ce groupe de mots ?"
+  },
+  {
+   "id": "expansion",
+   "given": "word",
+   "find": "expansion",
+   "mode": "single",
+   "prompt": "Qu'est-ce qui complète le nom ?"
+  },
+  {
+   "id": "structure",
+   "given": "phrase",
+   "find": "structure",
+   "mode": "single",
+   "prompt": "Comment cette phrase est-elle construite ?"
+  },
+  {
+   "id": "complement-circonstanciel",
+   "given": "word",
+   "find": "circumstance",
+   "mode": "single",
+   "prompt": "De quel complément circonstanciel s'agit-il ?",
+   "unlock": {
+    "after": [
+     "fonction"
+    ],
+    "mastery": 35
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "homophone-quelle-qu-elle-1",
+   "title": "Je ne sais pas quelle heure il est.",
+   "sentence": "Je ne sais pas ___ heure il est.",
+   "answer": "quelle",
+   "notion": "quelle / qu'elle",
+   "reminder": "« qu'elle » peut se remplacer par « qu'il » (que + elle). « quelle » se place devant un nom et s'accorde avec lui : quel jour, quelle heure, quels livres."
+  },
+  {
+   "id": "homophone-quelle-qu-elle-2",
+   "title": "Dis-moi quelle couleur tu préfères.",
+   "sentence": "Dis-moi ___ couleur tu préfères.",
+   "answer": "quelle",
+   "notion": "quelle / qu'elle",
+   "reminder": "« qu'elle » peut se remplacer par « qu'il » (que + elle). « quelle » se place devant un nom et s'accorde avec lui : quel jour, quelle heure, quels livres."
+  },
+  {
+   "id": "homophone-quelle-qu-elle-3",
+   "title": "Je me demande quelle route il faut prendre.",
+   "sentence": "Je me demande ___ route il faut prendre.",
+   "answer": "quelle",
+   "notion": "quelle / qu'elle",
+   "reminder": "« qu'elle » peut se remplacer par « qu'il » (que + elle). « quelle » se place devant un nom et s'accorde avec lui : quel jour, quelle heure, quels livres."
+  },
+  {
+   "id": "homophone-quelle-qu-elle-4",
+   "title": "Sais-tu quelle est la capitale de l'Italie ?",
+   "sentence": "Sais-tu ___ est la capitale de l'Italie ?",
+   "answer": "quelle",
+   "notion": "quelle / qu'elle",
+   "reminder": "« qu'elle » peut se remplacer par « qu'il » (que + elle). « quelle » se place devant un nom et s'accorde avec lui : quel jour, quelle heure, quels livres."
+  },
+  {
+   "id": "homophone-quelle-qu-elle-5",
+   "title": "Je crois qu'elle est malade.",
+   "sentence": "Je crois ___ est malade.",
+   "answer": "qu'elle",
+   "notion": "quelle / qu'elle",
+   "reminder": "« qu'elle » peut se remplacer par « qu'il » (que + elle). « quelle » se place devant un nom et s'accorde avec lui : quel jour, quelle heure, quels livres."
+  },
+  {
+   "id": "homophone-quelle-qu-elle-6",
+   "title": "Il faut qu'elle se dépêche.",
+   "sentence": "Il faut ___ se dépêche.",
+   "answer": "qu'elle",
+   "notion": "quelle / qu'elle",
+   "reminder": "« qu'elle » peut se remplacer par « qu'il » (que + elle). « quelle » se place devant un nom et s'accorde avec lui : quel jour, quelle heure, quels livres."
+  },
+  {
+   "id": "homophone-quelle-qu-elle-7",
+   "title": "Maman dit qu'elle arrivera tard.",
+   "sentence": "Maman dit ___ arrivera tard.",
+   "answer": "qu'elle",
+   "notion": "quelle / qu'elle",
+   "reminder": "« qu'elle » peut se remplacer par « qu'il » (que + elle). « quelle » se place devant un nom et s'accorde avec lui : quel jour, quelle heure, quels livres."
+  },
+  {
+   "id": "homophone-quelle-qu-elle-8",
+   "title": "C'est le plus beau dessin qu'elle a fait.",
+   "sentence": "C'est le plus beau dessin ___ a fait.",
+   "answer": "qu'elle",
+   "notion": "quelle / qu'elle",
+   "reminder": "« qu'elle » peut se remplacer par « qu'il » (que + elle). « quelle » se place devant un nom et s'accorde avec lui : quel jour, quelle heure, quels livres."
+  },
+  {
+   "id": "homophone-ni-n-y-1",
+   "title": "Il ne mange ni viande ni poisson.",
+   "sentence": "Il ne mange ni viande ___ poisson.",
+   "answer": "ni",
+   "notion": "ni / n'y",
+   "reminder": "« n'y » peut se remplacer par « ne … pas là » : je n'y vais pas = je ne vais pas là-bas. « ni » relie deux mots dans une phrase négative : ni l'un ni l'autre."
+  },
+  {
+   "id": "homophone-ni-n-y-2",
+   "title": "Je ne veux ni thé ni café.",
+   "sentence": "Je ne veux ___ thé ni café.",
+   "answer": "ni",
+   "notion": "ni / n'y",
+   "reminder": "« n'y » peut se remplacer par « ne … pas là » : je n'y vais pas = je ne vais pas là-bas. « ni » relie deux mots dans une phrase négative : ni l'un ni l'autre."
+  },
+  {
+   "id": "homophone-ni-n-y-3",
+   "title": "Elle n'a ni frère ni sœur.",
+   "sentence": "Elle n'a ni frère ___ sœur.",
+   "answer": "ni",
+   "notion": "ni / n'y",
+   "reminder": "« n'y » peut se remplacer par « ne … pas là » : je n'y vais pas = je ne vais pas là-bas. « ni » relie deux mots dans une phrase négative : ni l'un ni l'autre."
+  },
+  {
+   "id": "homophone-ni-n-y-4",
+   "title": "Ce n'est ni rouge ni bleu.",
+   "sentence": "Ce n'est ni rouge ___ bleu.",
+   "answer": "ni",
+   "notion": "ni / n'y",
+   "reminder": "« n'y » peut se remplacer par « ne … pas là » : je n'y vais pas = je ne vais pas là-bas. « ni » relie deux mots dans une phrase négative : ni l'un ni l'autre."
+  },
+  {
+   "id": "homophone-ni-n-y-5",
+   "title": "La piscine ? Je n'y vais jamais.",
+   "sentence": "La piscine ? Je ___ vais jamais.",
+   "answer": "n'y",
+   "notion": "ni / n'y",
+   "reminder": "« n'y » peut se remplacer par « ne … pas là » : je n'y vais pas = je ne vais pas là-bas. « ni » relie deux mots dans une phrase négative : ni l'un ni l'autre."
+  },
+  {
+   "id": "homophone-ni-n-y-6",
+   "title": "Il n'y a plus de pain.",
+   "sentence": "Il ___ a plus de pain.",
+   "answer": "n'y",
+   "notion": "ni / n'y",
+   "reminder": "« n'y » peut se remplacer par « ne … pas là » : je n'y vais pas = je ne vais pas là-bas. « ni » relie deux mots dans une phrase négative : ni l'un ni l'autre."
+  },
+  {
+   "id": "homophone-ni-n-y-7",
+   "title": "Ce jardin ? Nous n'y jouons plus.",
+   "sentence": "Ce jardin ? Nous ___ jouons plus.",
+   "answer": "n'y",
+   "notion": "ni / n'y",
+   "reminder": "« n'y » peut se remplacer par « ne … pas là » : je n'y vais pas = je ne vais pas là-bas. « ni » relie deux mots dans une phrase négative : ni l'un ni l'autre."
+  },
+  {
+   "id": "homophone-ni-n-y-8",
+   "title": "Tu n'y penses pas !",
+   "sentence": "Tu ___ penses pas !",
+   "answer": "n'y",
+   "notion": "ni / n'y",
+   "reminder": "« n'y » peut se remplacer par « ne … pas là » : je n'y vais pas = je ne vais pas là-bas. « ni » relie deux mots dans une phrase négative : ni l'un ni l'autre."
+  },
+  {
+   "id": "homophone-sans-s-en-1",
+   "title": "Il est parti sans son manteau.",
+   "sentence": "Il est parti ___ son manteau.",
+   "answer": "sans",
+   "notion": "sans / s'en",
+   "reminder": "« s'en » se place devant un verbe : on peut le remplacer par « m'en » (il s'en va → je m'en vais). « sans » est le contraire de « avec »."
+  },
+  {
+   "id": "homophone-sans-s-en-2",
+   "title": "Je bois mon thé sans sucre.",
+   "sentence": "Je bois mon thé ___ sucre.",
+   "answer": "sans",
+   "notion": "sans / s'en",
+   "reminder": "« s'en » se place devant un verbe : on peut le remplacer par « m'en » (il s'en va → je m'en vais). « sans » est le contraire de « avec »."
+  },
+  {
+   "id": "homophone-sans-s-en-3",
+   "title": "Elle marche sans faire de bruit.",
+   "sentence": "Elle marche ___ faire de bruit.",
+   "answer": "sans",
+   "notion": "sans / s'en",
+   "reminder": "« s'en » se place devant un verbe : on peut le remplacer par « m'en » (il s'en va → je m'en vais). « sans » est le contraire de « avec »."
+  },
+  {
+   "id": "homophone-sans-s-en-4",
+   "title": "Nous sommes sortis sans parapluie.",
+   "sentence": "Nous sommes sortis ___ parapluie.",
+   "answer": "sans",
+   "notion": "sans / s'en",
+   "reminder": "« s'en » se place devant un verbe : on peut le remplacer par « m'en » (il s'en va → je m'en vais). « sans » est le contraire de « avec »."
+  },
+  {
+   "id": "homophone-sans-s-en-5",
+   "title": "Le chat s'en va.",
+   "sentence": "Le chat ___ va.",
+   "answer": "s'en",
+   "notion": "sans / s'en",
+   "reminder": "« s'en » se place devant un verbe : on peut le remplacer par « m'en » (il s'en va → je m'en vais). « sans » est le contraire de « avec »."
+  },
+  {
+   "id": "homophone-sans-s-en-6",
+   "title": "Il s'en souviendra longtemps.",
+   "sentence": "Il ___ souviendra longtemps.",
+   "answer": "s'en",
+   "notion": "sans / s'en",
+   "reminder": "« s'en » se place devant un verbe : on peut le remplacer par « m'en » (il s'en va → je m'en vais). « sans » est le contraire de « avec »."
+  },
+  {
+   "id": "homophone-sans-s-en-7",
+   "title": "Elle s'en moque.",
+   "sentence": "Elle ___ moque.",
+   "answer": "s'en",
+   "notion": "sans / s'en",
+   "reminder": "« s'en » se place devant un verbe : on peut le remplacer par « m'en » (il s'en va → je m'en vais). « sans » est le contraire de « avec »."
+  },
+  {
+   "id": "homophone-sans-s-en-8",
+   "title": "Le voleur s'en est allé.",
+   "sentence": "Le voleur ___ est allé.",
+   "answer": "s'en",
+   "notion": "sans / s'en",
+   "reminder": "« s'en » se place devant un verbe : on peut le remplacer par « m'en » (il s'en va → je m'en vais). « sans » est le contraire de « avec »."
+  },
+  {
+   "id": "homophone-dans-d-en-1",
+   "title": "Le jouet est dans la boîte.",
+   "sentence": "Le jouet est ___ la boîte.",
+   "answer": "dans",
+   "notion": "dans / d'en",
+   "reminder": "« d'en » est formé de « de » et « en » : on peut dire « de ça » (j'ai envie d'en manger = j'ai envie de manger de ça). « dans » indique un lieu ou un moment : dans la boîte, dans une heure."
+  },
+  {
+   "id": "homophone-dans-d-en-2",
+   "title": "Nous partons dans une heure.",
+   "sentence": "Nous partons ___ une heure.",
+   "answer": "dans",
+   "notion": "dans / d'en",
+   "reminder": "« d'en » est formé de « de » et « en » : on peut dire « de ça » (j'ai envie d'en manger = j'ai envie de manger de ça). « dans » indique un lieu ou un moment : dans la boîte, dans une heure."
+  },
+  {
+   "id": "homophone-dans-d-en-3",
+   "title": "Les poissons nagent dans l'aquarium.",
+   "sentence": "Les poissons nagent ___ l'aquarium.",
+   "answer": "dans",
+   "notion": "dans / d'en",
+   "reminder": "« d'en » est formé de « de » et « en » : on peut dire « de ça » (j'ai envie d'en manger = j'ai envie de manger de ça). « dans » indique un lieu ou un moment : dans la boîte, dans une heure."
+  },
+  {
+   "id": "homophone-dans-d-en-4",
+   "title": "Il y a du sable dans ma chaussure.",
+   "sentence": "Il y a du sable ___ ma chaussure.",
+   "answer": "dans",
+   "notion": "dans / d'en",
+   "reminder": "« d'en » est formé de « de » et « en » : on peut dire « de ça » (j'ai envie d'en manger = j'ai envie de manger de ça). « dans » indique un lieu ou un moment : dans la boîte, dans une heure."
+  },
+  {
+   "id": "homophone-dans-d-en-5",
+   "title": "Ce gâteau a l'air bon : j'ai envie d'en manger.",
+   "sentence": "Ce gâteau a l'air bon : j'ai envie ___ manger.",
+   "answer": "d'en",
+   "notion": "dans / d'en",
+   "reminder": "« d'en » est formé de « de » et « en » : on peut dire « de ça » (j'ai envie d'en manger = j'ai envie de manger de ça). « dans » indique un lieu ou un moment : dans la boîte, dans une heure."
+  },
+  {
+   "id": "homophone-dans-d-en-6",
+   "title": "Ce film ? Il est temps d'en parler.",
+   "sentence": "Ce film ? Il est temps ___ parler.",
+   "answer": "d'en",
+   "notion": "dans / d'en",
+   "reminder": "« d'en » est formé de « de » et « en » : on peut dire « de ça » (j'ai envie d'en manger = j'ai envie de manger de ça). « dans » indique un lieu ou un moment : dans la boîte, dans une heure."
+  },
+  {
+   "id": "homophone-dans-d-en-7",
+   "title": "Des bonbons ? Il vient d'en acheter.",
+   "sentence": "Des bonbons ? Il vient ___ acheter.",
+   "answer": "d'en",
+   "notion": "dans / d'en",
+   "reminder": "« d'en » est formé de « de » et « en » : on peut dire « de ça » (j'ai envie d'en manger = j'ai envie de manger de ça). « dans » indique un lieu ou un moment : dans la boîte, dans une heure."
+  },
+  {
+   "id": "homophone-dans-d-en-8",
+   "title": "Des cerises ? Je viens d'en cueillir.",
+   "sentence": "Des cerises ? Je viens ___ cueillir.",
+   "answer": "d'en",
+   "notion": "dans / d'en",
+   "reminder": "« d'en » est formé de « de » et « en » : on peut dire « de ça » (j'ai envie d'en manger = j'ai envie de manger de ça). « dans » indique un lieu ou un moment : dans la boîte, dans une heure."
+  },
+  {
+   "id": "futur-conditionnel-aller-1",
+   "title": "Demain, j'irai à la piscine.",
+   "sentence": "Demain, j'___ à la piscine. (aller)",
+   "answer": "irai",
+   "notion": "futur ou conditionnel (aller)",
+   "reminder": "Au futur, la 1re personne finit par -rai : demain, je chanterai. Au conditionnel, elle finit par -rais : si je pouvais, je chanterais. Astuce : remplace « je » par « nous » : nous chanterons (futur), nous chanterions (conditionnel)."
+  },
+  {
+   "id": "futur-conditionnel-aller-2",
+   "title": "Si j'avais le temps, j'irais à la piscine.",
+   "sentence": "Si j'avais le temps, j'___ à la piscine. (aller)",
+   "answer": "irais",
+   "notion": "futur ou conditionnel (aller)",
+   "reminder": "Au futur, la 1re personne finit par -rai : demain, je chanterai. Au conditionnel, elle finit par -rais : si je pouvais, je chanterais. Astuce : remplace « je » par « nous » : nous chanterons (futur), nous chanterions (conditionnel)."
+  },
+  {
+   "id": "futur-conditionnel-chanter-1",
+   "title": "Ce soir, je chanterai une chanson.",
+   "sentence": "Ce soir, je ___ une chanson. (chanter)",
+   "answer": "chanterai",
+   "notion": "futur ou conditionnel (chanter)",
+   "reminder": "Au futur, la 1re personne finit par -rai : demain, je chanterai. Au conditionnel, elle finit par -rais : si je pouvais, je chanterais. Astuce : remplace « je » par « nous » : nous chanterons (futur), nous chanterions (conditionnel)."
+  },
+  {
+   "id": "futur-conditionnel-chanter-2",
+   "title": "Si je connaissais la musique, je chanterais une chanson.",
+   "sentence": "Si je connaissais la musique, je ___ une chanson. (chanter)",
+   "answer": "chanterais",
+   "notion": "futur ou conditionnel (chanter)",
+   "reminder": "Au futur, la 1re personne finit par -rai : demain, je chanterai. Au conditionnel, elle finit par -rais : si je pouvais, je chanterais. Astuce : remplace « je » par « nous » : nous chanterons (futur), nous chanterions (conditionnel)."
+  },
+  {
+   "id": "futur-conditionnel-venir-1",
+   "title": "Je viendrai te voir samedi prochain.",
+   "sentence": "Je ___ te voir samedi prochain. (venir)",
+   "answer": "viendrai",
+   "notion": "futur ou conditionnel (venir)",
+   "reminder": "Au futur, la 1re personne finit par -rai : demain, je chanterai. Au conditionnel, elle finit par -rais : si je pouvais, je chanterais. Astuce : remplace « je » par « nous » : nous chanterons (futur), nous chanterions (conditionnel)."
+  },
+  {
+   "id": "futur-conditionnel-venir-2",
+   "title": "Si tu m'invitais, je viendrais te voir.",
+   "sentence": "Si tu m'invitais, je ___ te voir. (venir)",
+   "answer": "viendrais",
+   "notion": "futur ou conditionnel (venir)",
+   "reminder": "Au futur, la 1re personne finit par -rai : demain, je chanterai. Au conditionnel, elle finit par -rais : si je pouvais, je chanterais. Astuce : remplace « je » par « nous » : nous chanterons (futur), nous chanterions (conditionnel)."
+  },
+  {
+   "id": "futur-conditionnel-faire-1",
+   "title": "Dimanche, je ferai un gâteau.",
+   "sentence": "Dimanche, je ___ un gâteau. (faire)",
+   "answer": "ferai",
+   "notion": "futur ou conditionnel (faire)",
+   "reminder": "Au futur, la 1re personne finit par -rai : demain, je chanterai. Au conditionnel, elle finit par -rais : si je pouvais, je chanterais. Astuce : remplace « je » par « nous » : nous chanterons (futur), nous chanterions (conditionnel)."
+  },
+  {
+   "id": "futur-conditionnel-faire-2",
+   "title": "Si j'avais des œufs, je ferais un gâteau.",
+   "sentence": "Si j'avais des œufs, je ___ un gâteau. (faire)",
+   "answer": "ferais",
+   "notion": "futur ou conditionnel (faire)",
+   "reminder": "Au futur, la 1re personne finit par -rai : demain, je chanterai. Au conditionnel, elle finit par -rais : si je pouvais, je chanterais. Astuce : remplace « je » par « nous » : nous chanterons (futur), nous chanterions (conditionnel)."
+  },
+  {
+   "id": "futur-conditionnel-etre-1",
+   "title": "Dans dix ans, je serai grand.",
+   "sentence": "Dans dix ans, je ___ grand. (être)",
+   "answer": "serai",
+   "notion": "futur ou conditionnel (être)",
+   "reminder": "Au futur, la 1re personne finit par -rai : demain, je chanterai. Au conditionnel, elle finit par -rais : si je pouvais, je chanterais. Astuce : remplace « je » par « nous » : nous chanterons (futur), nous chanterions (conditionnel)."
+  },
+  {
+   "id": "futur-conditionnel-etre-2",
+   "title": "Si j'étais un oiseau, je serais libre.",
+   "sentence": "Si j'étais un oiseau, je ___ libre. (être)",
+   "answer": "serais",
+   "notion": "futur ou conditionnel (être)",
+   "reminder": "Au futur, la 1re personne finit par -rai : demain, je chanterai. Au conditionnel, elle finit par -rais : si je pouvais, je chanterais. Astuce : remplace « je » par « nous » : nous chanterons (futur), nous chanterions (conditionnel)."
+  },
+  {
+   "id": "futur-conditionnel-partir-1",
+   "title": "L'été prochain, je partirai à la montagne.",
+   "sentence": "L'été prochain, je ___ à la montagne. (partir)",
+   "answer": "partirai",
+   "notion": "futur ou conditionnel (partir)",
+   "reminder": "Au futur, la 1re personne finit par -rai : demain, je chanterai. Au conditionnel, elle finit par -rais : si je pouvais, je chanterais. Astuce : remplace « je » par « nous » : nous chanterons (futur), nous chanterions (conditionnel)."
+  },
+  {
+   "id": "futur-conditionnel-partir-2",
+   "title": "Si c'était possible, je partirais à la montagne.",
+   "sentence": "Si c'était possible, je ___ à la montagne. (partir)",
+   "answer": "partirais",
+   "notion": "futur ou conditionnel (partir)",
+   "reminder": "Au futur, la 1re personne finit par -rai : demain, je chanterai. Au conditionnel, elle finit par -rais : si je pouvais, je chanterais. Astuce : remplace « je » par « nous » : nous chanterons (futur), nous chanterions (conditionnel)."
+  },
+  {
+   "id": "participe-partir-1",
+   "title": "Mon père est parti tôt.",
+   "sentence": "Mon père est ___ tôt. (partir)",
+   "answer": "parti",
+   "notion": "accord du participe passé (partir)",
+   "reminder": "Avec l'auxiliaire « être », le participe passé s'accorde avec le sujet : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "participe-partir-2",
+   "title": "Ma mère est partie tôt.",
+   "sentence": "Ma mère est ___ tôt. (partir)",
+   "answer": "partie",
+   "notion": "accord du participe passé (partir)",
+   "reminder": "Avec l'auxiliaire « être », le participe passé s'accorde avec le sujet : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "participe-partir-3",
+   "title": "Mes oncles sont partis en train.",
+   "sentence": "Mes oncles sont ___ en train. (partir)",
+   "answer": "partis",
+   "notion": "accord du participe passé (partir)",
+   "reminder": "Avec l'auxiliaire « être », le participe passé s'accorde avec le sujet : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "participe-partir-4",
+   "title": "Mes tantes sont parties en train.",
+   "sentence": "Mes tantes sont ___ en train. (partir)",
+   "answer": "parties",
+   "notion": "accord du participe passé (partir)",
+   "reminder": "Avec l'auxiliaire « être », le participe passé s'accorde avec le sujet : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "participe-arriver-1",
+   "title": "Le facteur est arrivé.",
+   "sentence": "Le facteur est ___. (arriver)",
+   "answer": "arrivé",
+   "notion": "accord du participe passé (arriver)",
+   "reminder": "Avec l'auxiliaire « être », le participe passé s'accorde avec le sujet : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "participe-arriver-2",
+   "title": "Ma sœur est arrivée hier.",
+   "sentence": "Ma sœur est ___ hier. (arriver)",
+   "answer": "arrivée",
+   "notion": "accord du participe passé (arriver)",
+   "reminder": "Avec l'auxiliaire « être », le participe passé s'accorde avec le sujet : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "participe-arriver-3",
+   "title": "Les invités sont arrivés.",
+   "sentence": "Les invités sont ___. (arriver)",
+   "answer": "arrivés",
+   "notion": "accord du participe passé (arriver)",
+   "reminder": "Avec l'auxiliaire « être », le participe passé s'accorde avec le sujet : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "participe-arriver-4",
+   "title": "Les filles sont arrivées en retard.",
+   "sentence": "Les filles sont ___ en retard. (arriver)",
+   "answer": "arrivées",
+   "notion": "accord du participe passé (arriver)",
+   "reminder": "Avec l'auxiliaire « être », le participe passé s'accorde avec le sujet : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "participe-tomber-1",
+   "title": "Le vase est tombé.",
+   "sentence": "Le vase est ___. (tomber)",
+   "answer": "tombé",
+   "notion": "accord du participe passé (tomber)",
+   "reminder": "Avec l'auxiliaire « être », le participe passé s'accorde avec le sujet : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "participe-tomber-2",
+   "title": "La pluie est tombée toute la nuit.",
+   "sentence": "La pluie est ___ toute la nuit. (tomber)",
+   "answer": "tombée",
+   "notion": "accord du participe passé (tomber)",
+   "reminder": "Avec l'auxiliaire « être », le participe passé s'accorde avec le sujet : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "participe-tomber-3",
+   "title": "Les garçons sont tombés dans la boue.",
+   "sentence": "Les garçons sont ___ dans la boue. (tomber)",
+   "answer": "tombés",
+   "notion": "accord du participe passé (tomber)",
+   "reminder": "Avec l'auxiliaire « être », le participe passé s'accorde avec le sujet : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "participe-tomber-4",
+   "title": "Les feuilles sont tombées.",
+   "sentence": "Les feuilles sont ___. (tomber)",
+   "answer": "tombées",
+   "notion": "accord du participe passé (tomber)",
+   "reminder": "Avec l'auxiliaire « être », le participe passé s'accorde avec le sujet : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "participe-venir-1",
+   "title": "Mon cousin est venu me voir.",
+   "sentence": "Mon cousin est ___ me voir. (venir)",
+   "answer": "venu",
+   "notion": "accord du participe passé (venir)",
+   "reminder": "Avec l'auxiliaire « être », le participe passé s'accorde avec le sujet : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "participe-venir-2",
+   "title": "Ma cousine est venue me voir.",
+   "sentence": "Ma cousine est ___ me voir. (venir)",
+   "answer": "venue",
+   "notion": "accord du participe passé (venir)",
+   "reminder": "Avec l'auxiliaire « être », le participe passé s'accorde avec le sujet : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "participe-venir-3",
+   "title": "Mes amis sont venus à mon anniversaire.",
+   "sentence": "Mes amis sont ___ à mon anniversaire. (venir)",
+   "answer": "venus",
+   "notion": "accord du participe passé (venir)",
+   "reminder": "Avec l'auxiliaire « être », le participe passé s'accorde avec le sujet : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "participe-venir-4",
+   "title": "Mes amies sont venues à mon anniversaire.",
+   "sentence": "Mes amies sont ___ à mon anniversaire. (venir)",
+   "answer": "venues",
+   "notion": "accord du participe passé (venir)",
+   "reminder": "Avec l'auxiliaire « être », le participe passé s'accorde avec le sujet : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "participe-rester-1",
+   "title": "Le chien est resté à la maison.",
+   "sentence": "Le chien est ___ à la maison. (rester)",
+   "answer": "resté",
+   "notion": "accord du participe passé (rester)",
+   "reminder": "Avec l'auxiliaire « être », le participe passé s'accorde avec le sujet : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "participe-rester-2",
+   "title": "Léa est restée à la maison.",
+   "sentence": "Léa est ___ à la maison. (rester)",
+   "answer": "restée",
+   "notion": "accord du participe passé (rester)",
+   "reminder": "Avec l'auxiliaire « être », le participe passé s'accorde avec le sujet : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "participe-rester-3",
+   "title": "Les garçons sont restés dans la cour.",
+   "sentence": "Les garçons sont ___ dans la cour. (rester)",
+   "answer": "restés",
+   "notion": "accord du participe passé (rester)",
+   "reminder": "Avec l'auxiliaire « être », le participe passé s'accorde avec le sujet : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "participe-rester-4",
+   "title": "Les filles sont restées dans la cour.",
+   "sentence": "Les filles sont ___ dans la cour. (rester)",
+   "answer": "restées",
+   "notion": "accord du participe passé (rester)",
+   "reminder": "Avec l'auxiliaire « être », le participe passé s'accorde avec le sujet : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "fonction-1-je",
+   "title": "Je la regarde. — « Je » : sujet",
+   "word": "« Je » dans : Je la regarde.",
+   "function": "sujet",
+   "notion": "fonctions",
+   "reminder": "Le sujet indique qui fait l'action ou de qui on parle. On le trouve avec « C'est … qui » : c'est le chat qui dort. Il peut être placé après le verbe."
+  },
+  {
+   "id": "fonction-1-la",
+   "title": "Je la regarde. — « la » : COD",
+   "word": "« la » dans : Je la regarde.",
+   "function": "COD",
+   "notion": "fonctions",
+   "reminder": "Le complément d'objet direct (COD) complète le verbe sans préposition. On le trouve en posant la question « qui ? » ou « quoi ? » après le verbe : le chat attrape quoi ? la souris."
+  },
+  {
+   "id": "fonction-2-lui",
+   "title": "Le facteur lui donne une lettre. — « lui » : COI",
+   "word": "« lui » dans : Le facteur lui donne une lettre.",
+   "function": "COI",
+   "notion": "fonctions",
+   "reminder": "Le complément d'objet indirect (COI) complète le verbe avec une préposition (à, de) : parler à quelqu'un, se souvenir de quelque chose. Les pronoms lui, leur sont aussi des COI."
+  },
+  {
+   "id": "fonction-2-une-lettre",
+   "title": "Le facteur lui donne une lettre. — « une lettre » : COD",
+   "word": "« une lettre » dans : Le facteur lui donne une lettre.",
+   "function": "COD",
+   "notion": "fonctions",
+   "reminder": "Le complément d'objet direct (COD) complète le verbe sans préposition. On le trouve en posant la question « qui ? » ou « quoi ? » après le verbe : le chat attrape quoi ? la souris."
+  },
+  {
+   "id": "fonction-3-dans-le-ciel",
+   "title": "Dans le ciel volent des oiseaux. — « Dans le ciel » : complément circonstanciel",
+   "word": "« Dans le ciel » dans : Dans le ciel volent des oiseaux.",
+   "function": "complément circonstanciel",
+   "notion": "fonctions",
+   "reminder": "Le complément circonstanciel précise où, quand, comment ou pourquoi se passe l'action. On peut souvent le déplacer ou le supprimer."
+  },
+  {
+   "id": "fonction-3-des-oiseaux",
+   "title": "Dans le ciel volent des oiseaux. — « des oiseaux » : sujet",
+   "word": "« des oiseaux » dans : Dans le ciel volent des oiseaux.",
+   "function": "sujet",
+   "notion": "fonctions",
+   "reminder": "Le sujet indique qui fait l'action ou de qui on parle. On le trouve avec « C'est … qui » : c'est le chat qui dort. Il peut être placé après le verbe."
+  },
+  {
+   "id": "fonction-4-ce-probleme",
+   "title": "Ce problème paraît difficile. — « Ce problème » : sujet",
+   "word": "« Ce problème » dans : Ce problème paraît difficile.",
+   "function": "sujet",
+   "notion": "fonctions",
+   "reminder": "Le sujet indique qui fait l'action ou de qui on parle. On le trouve avec « C'est … qui » : c'est le chat qui dort. Il peut être placé après le verbe."
+  },
+  {
+   "id": "fonction-4-difficile",
+   "title": "Ce problème paraît difficile. — « difficile » : attribut du sujet",
+   "word": "« difficile » dans : Ce problème paraît difficile.",
+   "function": "attribut du sujet",
+   "notion": "fonctions",
+   "reminder": "L'attribut du sujet donne une information sur le sujet, après un verbe d'état : être, paraître, sembler, devenir, rester… (Léa est contente.)"
+  },
+  {
+   "id": "fonction-5-chaque-soir",
+   "title": "Chaque soir, mes parents me racontent une histoire. — « Chaque soir » : complément circonstanciel",
+   "word": "« Chaque soir » dans : Chaque soir, mes parents me racontent une histoire.",
+   "function": "complément circonstanciel",
+   "notion": "fonctions",
+   "reminder": "Le complément circonstanciel précise où, quand, comment ou pourquoi se passe l'action. On peut souvent le déplacer ou le supprimer."
+  },
+  {
+   "id": "fonction-5-mes-parents",
+   "title": "Chaque soir, mes parents me racontent une histoire. — « mes parents » : sujet",
+   "word": "« mes parents » dans : Chaque soir, mes parents me racontent une histoire.",
+   "function": "sujet",
+   "notion": "fonctions",
+   "reminder": "Le sujet indique qui fait l'action ou de qui on parle. On le trouve avec « C'est … qui » : c'est le chat qui dort. Il peut être placé après le verbe."
+  },
+  {
+   "id": "fonction-5-me",
+   "title": "Chaque soir, mes parents me racontent une histoire. — « me » : COI",
+   "word": "« me » dans : Chaque soir, mes parents me racontent une histoire.",
+   "function": "COI",
+   "notion": "fonctions",
+   "reminder": "Le complément d'objet indirect (COI) complète le verbe avec une préposition (à, de) : parler à quelqu'un, se souvenir de quelque chose. Les pronoms lui, leur sont aussi des COI."
+  },
+  {
+   "id": "fonction-5-une-histoire",
+   "title": "Chaque soir, mes parents me racontent une histoire. — « une histoire » : COD",
+   "word": "« une histoire » dans : Chaque soir, mes parents me racontent une histoire.",
+   "function": "COD",
+   "notion": "fonctions",
+   "reminder": "Le complément d'objet direct (COD) complète le verbe sans préposition. On le trouve en posant la question « qui ? » ou « quoi ? » après le verbe : le chat attrape quoi ? la souris."
+  },
+  {
+   "id": "fonction-6-les-eleves-de-la-classe",
+   "title": "Les élèves de la classe sont devenus des amis. — « Les élèves de la classe » : sujet",
+   "word": "« Les élèves de la classe » dans : Les élèves de la classe sont devenus des amis.",
+   "function": "sujet",
+   "notion": "fonctions",
+   "reminder": "Le sujet indique qui fait l'action ou de qui on parle. On le trouve avec « C'est … qui » : c'est le chat qui dort. Il peut être placé après le verbe."
+  },
+  {
+   "id": "fonction-6-des-amis",
+   "title": "Les élèves de la classe sont devenus des amis. — « des amis » : attribut du sujet",
+   "word": "« des amis » dans : Les élèves de la classe sont devenus des amis.",
+   "function": "attribut du sujet",
+   "notion": "fonctions",
+   "reminder": "L'attribut du sujet donne une information sur le sujet, après un verbe d'état : être, paraître, sembler, devenir, rester… (Léa est contente.)"
+  },
+  {
+   "id": "fonction-7-de-cette-journee",
+   "title": "Nous nous souvenons de cette journée. — « de cette journée » : COI",
+   "word": "« de cette journée » dans : Nous nous souvenons de cette journée.",
+   "function": "COI",
+   "notion": "fonctions",
+   "reminder": "Le complément d'objet indirect (COI) complète le verbe avec une préposition (à, de) : parler à quelqu'un, se souvenir de quelque chose. Les pronoms lui, leur sont aussi des COI."
+  },
+  {
+   "id": "fonction-8-je",
+   "title": "Les pommes, je les cueille en automne. — « je » : sujet",
+   "word": "« je » dans : Les pommes, je les cueille en automne.",
+   "function": "sujet",
+   "notion": "fonctions",
+   "reminder": "Le sujet indique qui fait l'action ou de qui on parle. On le trouve avec « C'est … qui » : c'est le chat qui dort. Il peut être placé après le verbe."
+  },
+  {
+   "id": "fonction-8-les",
+   "title": "Les pommes, je les cueille en automne. — « les » : COD",
+   "word": "« les » dans : Les pommes, je les cueille en automne.",
+   "function": "COD",
+   "notion": "fonctions",
+   "reminder": "Le complément d'objet direct (COD) complète le verbe sans préposition. On le trouve en posant la question « qui ? » ou « quoi ? » après le verbe : le chat attrape quoi ? la souris."
+  },
+  {
+   "id": "fonction-8-en-automne",
+   "title": "Les pommes, je les cueille en automne. — « en automne » : complément circonstanciel",
+   "word": "« en automne » dans : Les pommes, je les cueille en automne.",
+   "function": "complément circonstanciel",
+   "notion": "fonctions",
+   "reminder": "Le complément circonstanciel précise où, quand, comment ou pourquoi se passe l'action. On peut souvent le déplacer ou le supprimer."
+  },
+  {
+   "id": "fonction-9-le-chat",
+   "title": "Où se cache le chat ? — « le chat » : sujet",
+   "word": "« le chat » dans : Où se cache le chat ?",
+   "function": "sujet",
+   "notion": "fonctions",
+   "reminder": "Le sujet indique qui fait l'action ou de qui on parle. On le trouve avec « C'est … qui » : c'est le chat qui dort. Il peut être placé après le verbe."
+  },
+  {
+   "id": "fonction-10-ma-tante",
+   "title": "Ma tante habite à Lyon depuis dix ans. — « Ma tante » : sujet",
+   "word": "« Ma tante » dans : Ma tante habite à Lyon depuis dix ans.",
+   "function": "sujet",
+   "notion": "fonctions",
+   "reminder": "Le sujet indique qui fait l'action ou de qui on parle. On le trouve avec « C'est … qui » : c'est le chat qui dort. Il peut être placé après le verbe."
+  },
+  {
+   "id": "fonction-10-depuis-dix-ans",
+   "title": "Ma tante habite à Lyon depuis dix ans. — « depuis dix ans » : complément circonstanciel",
+   "word": "« depuis dix ans » dans : Ma tante habite à Lyon depuis dix ans.",
+   "function": "complément circonstanciel",
+   "notion": "fonctions",
+   "reminder": "Le complément circonstanciel précise où, quand, comment ou pourquoi se passe l'action. On peut souvent le déplacer ou le supprimer."
+  },
+  {
+   "id": "fonction-11-le-gateau-que-tu-as-fait",
+   "title": "Le gâteau que tu as fait est délicieux. — « Le gâteau que tu as fait » : sujet",
+   "word": "« Le gâteau que tu as fait » dans : Le gâteau que tu as fait est délicieux.",
+   "function": "sujet",
+   "notion": "fonctions",
+   "reminder": "Le sujet indique qui fait l'action ou de qui on parle. On le trouve avec « C'est … qui » : c'est le chat qui dort. Il peut être placé après le verbe."
+  },
+  {
+   "id": "fonction-11-delicieux",
+   "title": "Le gâteau que tu as fait est délicieux. — « délicieux » : attribut du sujet",
+   "word": "« délicieux » dans : Le gâteau que tu as fait est délicieux.",
+   "function": "attribut du sujet",
+   "notion": "fonctions",
+   "reminder": "L'attribut du sujet donne une information sur le sujet, après un verbe d'état : être, paraître, sembler, devenir, rester… (Léa est contente.)"
+  },
+  {
+   "id": "fonction-12-leur",
+   "title": "Je leur ai écrit une carte. — « leur » : COI",
+   "word": "« leur » dans : Je leur ai écrit une carte.",
+   "function": "COI",
+   "notion": "fonctions",
+   "reminder": "Le complément d'objet indirect (COI) complète le verbe avec une préposition (à, de) : parler à quelqu'un, se souvenir de quelque chose. Les pronoms lui, leur sont aussi des COI."
+  },
+  {
+   "id": "fonction-12-une-carte",
+   "title": "Je leur ai écrit une carte. — « une carte » : COD",
+   "word": "« une carte » dans : Je leur ai écrit une carte.",
+   "function": "COD",
+   "notion": "fonctions",
+   "reminder": "Le complément d'objet direct (COD) complète le verbe sans préposition. On le trouve en posant la question « qui ? » ou « quoi ? » après le verbe : le chat attrape quoi ? la souris."
+  },
+  {
+   "id": "cc-1-sous-la-table",
+   "title": "Le chat dort sous la table. — « sous la table » : de lieu",
+   "word": "« sous la table » dans : Le chat dort sous la table.",
+   "circumstance": "de lieu",
+   "notion": "compléments circonstanciels",
+   "reminder": "Le complément circonstanciel de lieu répond à la question « où ? » : dans le jardin, sous la table…"
+  },
+  {
+   "id": "cc-2-avec-joie",
+   "title": "Léa chante avec joie. — « avec joie » : de manière",
+   "word": "« avec joie » dans : Léa chante avec joie.",
+   "circumstance": "de manière",
+   "notion": "compléments circonstanciels",
+   "reminder": "Le complément circonstanciel de manière répond à la question « comment ? » : lentement, avec soin, avec joie…"
+  },
+  {
+   "id": "cc-3-pendant-les-vacances",
+   "title": "Pendant les vacances, nous lisons beaucoup. — « Pendant les vacances » : de temps",
+   "word": "« Pendant les vacances » dans : Pendant les vacances, nous lisons beaucoup.",
+   "circumstance": "de temps",
+   "notion": "compléments circonstanciels",
+   "reminder": "Le complément circonstanciel de temps répond à la question « quand ? » : hier, le soir, pendant les vacances…"
+  },
+  {
+   "id": "cc-4-dans-le-jardin",
+   "title": "Dans le jardin, les enfants jouent calmement. — « Dans le jardin » : de lieu",
+   "word": "« Dans le jardin » dans : Dans le jardin, les enfants jouent calmement.",
+   "circumstance": "de lieu",
+   "notion": "compléments circonstanciels",
+   "reminder": "Le complément circonstanciel de lieu répond à la question « où ? » : dans le jardin, sous la table…"
+  },
+  {
+   "id": "cc-4-calmement",
+   "title": "Dans le jardin, les enfants jouent calmement. — « calmement » : de manière",
+   "word": "« calmement » dans : Dans le jardin, les enfants jouent calmement.",
+   "circumstance": "de manière",
+   "notion": "compléments circonstanciels",
+   "reminder": "Le complément circonstanciel de manière répond à la question « comment ? » : lentement, avec soin, avec joie…"
+  },
+  {
+   "id": "cc-5-a-cause-de-la-pluie",
+   "title": "Le match est annulé à cause de la pluie. — « à cause de la pluie » : de cause",
+   "word": "« à cause de la pluie » dans : Le match est annulé à cause de la pluie.",
+   "circumstance": "de cause",
+   "notion": "compléments circonstanciels",
+   "reminder": "Le complément circonstanciel de cause répond à la question « pourquoi ? » : à cause de la pluie, grâce à son travail, de peur…"
+  },
+  {
+   "id": "cc-6-le-soir",
+   "title": "Le soir, je lis dans mon lit. — « Le soir » : de temps",
+   "word": "« Le soir » dans : Le soir, je lis dans mon lit.",
+   "circumstance": "de temps",
+   "notion": "compléments circonstanciels",
+   "reminder": "Le complément circonstanciel de temps répond à la question « quand ? » : hier, le soir, pendant les vacances…"
+  },
+  {
+   "id": "cc-6-dans-mon-lit",
+   "title": "Le soir, je lis dans mon lit. — « dans mon lit » : de lieu",
+   "word": "« dans mon lit » dans : Le soir, je lis dans mon lit.",
+   "circumstance": "de lieu",
+   "notion": "compléments circonstanciels",
+   "reminder": "Le complément circonstanciel de lieu répond à la question « où ? » : dans le jardin, sous la table…"
+  },
+  {
+   "id": "cc-7-grace-a-son-travail",
+   "title": "Elle a réussi grâce à son travail. — « grâce à son travail » : de cause",
+   "word": "« grâce à son travail » dans : Elle a réussi grâce à son travail.",
+   "circumstance": "de cause",
+   "notion": "compléments circonstanciels",
+   "reminder": "Le complément circonstanciel de cause répond à la question « pourquoi ? » : à cause de la pluie, grâce à son travail, de peur…"
+  },
+  {
+   "id": "cc-8-avec-soin",
+   "title": "Tom range sa chambre avec soin. — « avec soin » : de manière",
+   "word": "« avec soin » dans : Tom range sa chambre avec soin.",
+   "circumstance": "de manière",
+   "notion": "compléments circonstanciels",
+   "reminder": "Le complément circonstanciel de manière répond à la question « comment ? » : lentement, avec soin, avec joie…"
+  },
+  {
+   "id": "cc-9-en-hiver",
+   "title": "En hiver, les ours dorment dans leur tanière. — « En hiver » : de temps",
+   "word": "« En hiver » dans : En hiver, les ours dorment dans leur tanière.",
+   "circumstance": "de temps",
+   "notion": "compléments circonstanciels",
+   "reminder": "Le complément circonstanciel de temps répond à la question « quand ? » : hier, le soir, pendant les vacances…"
+  },
+  {
+   "id": "cc-9-dans-leur-taniere",
+   "title": "En hiver, les ours dorment dans leur tanière. — « dans leur tanière » : de lieu",
+   "word": "« dans leur tanière » dans : En hiver, les ours dorment dans leur tanière.",
+   "circumstance": "de lieu",
+   "notion": "compléments circonstanciels",
+   "reminder": "Le complément circonstanciel de lieu répond à la question « où ? » : dans le jardin, sous la table…"
+  },
+  {
+   "id": "cc-10-de-peur",
+   "title": "Le petit garçon tremble de peur. — « de peur » : de cause",
+   "word": "« de peur » dans : Le petit garçon tremble de peur.",
+   "circumstance": "de cause",
+   "notion": "compléments circonstanciels",
+   "reminder": "Le complément circonstanciel de cause répond à la question « pourquoi ? » : à cause de la pluie, grâce à son travail, de peur…"
+  },
+  {
+   "id": "cc-11-au-lever-du-soleil",
+   "title": "Les oiseaux chantent au lever du soleil. — « au lever du soleil » : de temps",
+   "word": "« au lever du soleil » dans : Les oiseaux chantent au lever du soleil.",
+   "circumstance": "de temps",
+   "notion": "compléments circonstanciels",
+   "reminder": "Le complément circonstanciel de temps répond à la question « quand ? » : hier, le soir, pendant les vacances…"
+  },
+  {
+   "id": "cc-12-lentement",
+   "title": "Le vieil homme marche lentement. — « lentement » : de manière",
+   "word": "« lentement » dans : Le vieil homme marche lentement.",
+   "circumstance": "de manière",
+   "notion": "compléments circonstanciels",
+   "reminder": "Le complément circonstanciel de manière répond à la question « comment ? » : lentement, avec soin, avec joie…"
+  },
+  {
+   "id": "cc-13-par-peur-du-noir",
+   "title": "Par peur du noir, Léo laisse la lumière allumée. — « Par peur du noir » : de cause",
+   "word": "« Par peur du noir » dans : Par peur du noir, Léo laisse la lumière allumée.",
+   "circumstance": "de cause",
+   "notion": "compléments circonstanciels",
+   "reminder": "Le complément circonstanciel de cause répond à la question « pourquoi ? » : à cause de la pluie, grâce à son travail, de peur…"
+  },
+  {
+   "id": "expansion-1-de-laine",
+   "title": "Elle porte un pull de laine. — « de laine » : complément du nom",
+   "word": "« de laine » dans : Elle porte un pull de laine.",
+   "expansion": "complément du nom",
+   "notion": "expansions du nom",
+   "reminder": "Le complément du nom est relié au nom par une préposition (de, à, en…) : un pull de laine, une boîte à outils."
+  },
+  {
+   "id": "expansion-2-rouge",
+   "title": "Elle porte un pull rouge. — « rouge » : adjectif épithète",
+   "word": "« rouge » dans : Elle porte un pull rouge.",
+   "expansion": "adjectif épithète",
+   "notion": "expansions du nom",
+   "reminder": "L'adjectif épithète est placé juste avant ou juste après le nom, sans verbe : un pull rouge, une belle journée."
+  },
+  {
+   "id": "expansion-3-que-tu-m-as-offert",
+   "title": "J'ai lu le livre que tu m'as offert. — « que tu m'as offert » : proposition relative",
+   "word": "« que tu m'as offert » dans : J'ai lu le livre que tu m'as offert.",
+   "expansion": "proposition relative",
+   "notion": "expansions du nom",
+   "reminder": "La proposition relative commence par un pronom relatif (qui, que, dont, où) et contient un verbe conjugué : le livre que tu m'as offert."
+  },
+  {
+   "id": "expansion-4-de-mes-grands-parents",
+   "title": "La maison de mes grands-parents est grande. — « de mes grands-parents » : complément du nom",
+   "word": "« de mes grands-parents » dans : La maison de mes grands-parents est grande.",
+   "expansion": "complément du nom",
+   "notion": "expansions du nom",
+   "reminder": "Le complément du nom est relié au nom par une préposition (de, à, en…) : un pull de laine, une boîte à outils."
+  },
+  {
+   "id": "expansion-5-enorme",
+   "title": "Un énorme chien aboie. — « énorme » : adjectif épithète",
+   "word": "« énorme » dans : Un énorme chien aboie.",
+   "expansion": "adjectif épithète",
+   "notion": "expansions du nom",
+   "reminder": "L'adjectif épithète est placé juste avant ou juste après le nom, sans verbe : un pull rouge, une belle journée."
+  },
+  {
+   "id": "expansion-6-qui-court",
+   "title": "Le garçon qui court est mon frère. — « qui court » : proposition relative",
+   "word": "« qui court » dans : Le garçon qui court est mon frère.",
+   "expansion": "proposition relative",
+   "notion": "expansions du nom",
+   "reminder": "La proposition relative commence par un pronom relatif (qui, que, dont, où) et contient un verbe conjugué : le livre que tu m'as offert."
+  },
+  {
+   "id": "expansion-7-d-eau-fraiche",
+   "title": "Je bois un verre d'eau fraîche. — « d'eau fraîche » : complément du nom",
+   "word": "« d'eau fraîche » dans : Je bois un verre d'eau fraîche.",
+   "expansion": "complément du nom",
+   "notion": "expansions du nom",
+   "reminder": "Le complément du nom est relié au nom par une préposition (de, à, en…) : un pull de laine, une boîte à outils."
+  },
+  {
+   "id": "expansion-7-fraiche",
+   "title": "Je bois un verre d'eau fraîche. — « fraîche » : adjectif épithète",
+   "word": "« fraîche » dans : Je bois un verre d'eau fraîche.",
+   "expansion": "adjectif épithète",
+   "notion": "expansions du nom",
+   "reminder": "L'adjectif épithète est placé juste avant ou juste après le nom, sans verbe : un pull rouge, une belle journée."
+  },
+  {
+   "id": "expansion-8-a-outils",
+   "title": "Papa cherche sa boîte à outils. — « à outils » : complément du nom",
+   "word": "« à outils » dans : Papa cherche sa boîte à outils.",
+   "expansion": "complément du nom",
+   "notion": "expansions du nom",
+   "reminder": "Le complément du nom est relié au nom par une préposition (de, à, en…) : un pull de laine, une boîte à outils."
+  },
+  {
+   "id": "expansion-9-que-nous-avons-cueillies",
+   "title": "Les fleurs que nous avons cueillies sentent bon. — « que nous avons cueillies » : proposition relative",
+   "word": "« que nous avons cueillies » dans : Les fleurs que nous avons cueillies sentent bon.",
+   "expansion": "proposition relative",
+   "notion": "expansions du nom",
+   "reminder": "La proposition relative commence par un pronom relatif (qui, que, dont, où) et contient un verbe conjugué : le livre que tu m'as offert."
+  },
+  {
+   "id": "expansion-10-belle",
+   "title": "C'est une belle journée d'été. — « belle » : adjectif épithète",
+   "word": "« belle » dans : C'est une belle journée d'été.",
+   "expansion": "adjectif épithète",
+   "notion": "expansions du nom",
+   "reminder": "L'adjectif épithète est placé juste avant ou juste après le nom, sans verbe : un pull rouge, une belle journée."
+  },
+  {
+   "id": "expansion-10-d-ete",
+   "title": "C'est une belle journée d'été. — « d'été » : complément du nom",
+   "word": "« d'été » dans : C'est une belle journée d'été.",
+   "expansion": "complément du nom",
+   "notion": "expansions du nom",
+   "reminder": "Le complément du nom est relié au nom par une préposition (de, à, en…) : un pull de laine, une boîte à outils."
+  },
+  {
+   "id": "expansion-11-dont-je-t-ai-parle",
+   "title": "Le chat dont je t'ai parlé est noir. — « dont je t'ai parlé » : proposition relative",
+   "word": "« dont je t'ai parlé » dans : Le chat dont je t'ai parlé est noir.",
+   "expansion": "proposition relative",
+   "notion": "expansions du nom",
+   "reminder": "La proposition relative commence par un pronom relatif (qui, que, dont, où) et contient un verbe conjugué : le livre que tu m'as offert."
+  },
+  {
+   "id": "expansion-12-petite",
+   "title": "Une petite fille blonde joue. — « petite » : adjectif épithète",
+   "word": "« petite » dans : Une petite fille blonde joue.",
+   "expansion": "adjectif épithète",
+   "notion": "expansions du nom",
+   "reminder": "L'adjectif épithète est placé juste avant ou juste après le nom, sans verbe : un pull rouge, une belle journée."
+  },
+  {
+   "id": "expansion-12-blonde",
+   "title": "Une petite fille blonde joue. — « blonde » : adjectif épithète",
+   "word": "« blonde » dans : Une petite fille blonde joue.",
+   "expansion": "adjectif épithète",
+   "notion": "expansions du nom",
+   "reminder": "L'adjectif épithète est placé juste avant ou juste après le nom, sans verbe : un pull rouge, une belle journée."
+  },
+  {
+   "id": "expansion-13-ou-j-habite",
+   "title": "La ville où j'habite est au bord de la mer. — « où j'habite » : proposition relative",
+   "word": "« où j'habite » dans : La ville où j'habite est au bord de la mer.",
+   "expansion": "proposition relative",
+   "notion": "expansions du nom",
+   "reminder": "La proposition relative commence par un pronom relatif (qui, que, dont, où) et contient un verbe conjugué : le livre que tu m'as offert."
+  },
+  {
+   "id": "structure-phrase-simple-1",
+   "title": "Le chat dort sur le canapé. — phrase simple",
+   "phrase": "Le chat dort sur le canapé.",
+   "structure": "phrase simple",
+   "notion": "phrase simple ou complexe",
+   "reminder": "Une phrase simple ne contient qu'un seul verbe conjugué (une seule proposition). Un verbe à l'infinitif ne compte pas."
+  },
+  {
+   "id": "structure-phrase-simple-2",
+   "title": "Chaque matin, Léa prend le bus pour aller à l'école. — phrase simple",
+   "phrase": "Chaque matin, Léa prend le bus pour aller à l'école.",
+   "structure": "phrase simple",
+   "notion": "phrase simple ou complexe",
+   "reminder": "Une phrase simple ne contient qu'un seul verbe conjugué (une seule proposition). Un verbe à l'infinitif ne compte pas."
+  },
+  {
+   "id": "structure-phrase-simple-3",
+   "title": "Les enfants jouent dans la cour. — phrase simple",
+   "phrase": "Les enfants jouent dans la cour.",
+   "structure": "phrase simple",
+   "notion": "phrase simple ou complexe",
+   "reminder": "Une phrase simple ne contient qu'un seul verbe conjugué (une seule proposition). Un verbe à l'infinitif ne compte pas."
+  },
+  {
+   "id": "structure-phrase-simple-4",
+   "title": "Après le repas, nous ferons une promenade. — phrase simple",
+   "phrase": "Après le repas, nous ferons une promenade.",
+   "structure": "phrase simple",
+   "notion": "phrase simple ou complexe",
+   "reminder": "Une phrase simple ne contient qu'un seul verbe conjugué (une seule proposition). Un verbe à l'infinitif ne compte pas."
+  },
+  {
+   "id": "structure-phrase-simple-5",
+   "title": "Mon frère aime lire des bandes dessinées. — phrase simple",
+   "phrase": "Mon frère aime lire des bandes dessinées.",
+   "structure": "phrase simple",
+   "notion": "phrase simple ou complexe",
+   "reminder": "Une phrase simple ne contient qu'un seul verbe conjugué (une seule proposition). Un verbe à l'infinitif ne compte pas."
+  },
+  {
+   "id": "structure-propositions-juxtaposees-1",
+   "title": "Le soleil brille, les oiseaux chantent. — propositions juxtaposées",
+   "phrase": "Le soleil brille, les oiseaux chantent.",
+   "structure": "propositions juxtaposées",
+   "notion": "phrase simple ou complexe",
+   "reminder": "Les propositions juxtaposées sont séparées par une virgule, un point-virgule ou deux-points, sans mot de liaison."
+  },
+  {
+   "id": "structure-propositions-juxtaposees-2",
+   "title": "Il pleut ; nous restons à la maison. — propositions juxtaposées",
+   "phrase": "Il pleut ; nous restons à la maison.",
+   "structure": "propositions juxtaposées",
+   "notion": "phrase simple ou complexe",
+   "reminder": "Les propositions juxtaposées sont séparées par une virgule, un point-virgule ou deux-points, sans mot de liaison."
+  },
+  {
+   "id": "structure-propositions-juxtaposees-3",
+   "title": "Tom court, il saute, il rit. — propositions juxtaposées",
+   "phrase": "Tom court, il saute, il rit.",
+   "structure": "propositions juxtaposées",
+   "notion": "phrase simple ou complexe",
+   "reminder": "Les propositions juxtaposées sont séparées par une virgule, un point-virgule ou deux-points, sans mot de liaison."
+  },
+  {
+   "id": "structure-propositions-juxtaposees-4",
+   "title": "La cloche sonne, les élèves rentrent en classe. — propositions juxtaposées",
+   "phrase": "La cloche sonne, les élèves rentrent en classe.",
+   "structure": "propositions juxtaposées",
+   "notion": "phrase simple ou complexe",
+   "reminder": "Les propositions juxtaposées sont séparées par une virgule, un point-virgule ou deux-points, sans mot de liaison."
+  },
+  {
+   "id": "structure-propositions-juxtaposees-5",
+   "title": "Je suis fatigué : j'ai trop couru. — propositions juxtaposées",
+   "phrase": "Je suis fatigué : j'ai trop couru.",
+   "structure": "propositions juxtaposées",
+   "notion": "phrase simple ou complexe",
+   "reminder": "Les propositions juxtaposées sont séparées par une virgule, un point-virgule ou deux-points, sans mot de liaison."
+  },
+  {
+   "id": "structure-propositions-coordonnees-1",
+   "title": "Il pleut, donc nous restons à la maison. — propositions coordonnées",
+   "phrase": "Il pleut, donc nous restons à la maison.",
+   "structure": "propositions coordonnées",
+   "notion": "phrase simple ou complexe",
+   "reminder": "Les propositions coordonnées sont reliées par une conjonction de coordination (mais, ou, et, donc, or, ni, car)."
+  },
+  {
+   "id": "structure-propositions-coordonnees-2",
+   "title": "J'ai froid mais je ne mets pas de manteau. — propositions coordonnées",
+   "phrase": "J'ai froid mais je ne mets pas de manteau.",
+   "structure": "propositions coordonnées",
+   "notion": "phrase simple ou complexe",
+   "reminder": "Les propositions coordonnées sont reliées par une conjonction de coordination (mais, ou, et, donc, or, ni, car)."
+  },
+  {
+   "id": "structure-propositions-coordonnees-3",
+   "title": "Léa lit et son frère dessine. — propositions coordonnées",
+   "phrase": "Léa lit et son frère dessine.",
+   "structure": "propositions coordonnées",
+   "notion": "phrase simple ou complexe",
+   "reminder": "Les propositions coordonnées sont reliées par une conjonction de coordination (mais, ou, et, donc, or, ni, car)."
+  },
+  {
+   "id": "structure-propositions-coordonnees-4",
+   "title": "Tu viens avec nous ou tu restes ici ? — propositions coordonnées",
+   "phrase": "Tu viens avec nous ou tu restes ici ?",
+   "structure": "propositions coordonnées",
+   "notion": "phrase simple ou complexe",
+   "reminder": "Les propositions coordonnées sont reliées par une conjonction de coordination (mais, ou, et, donc, or, ni, car)."
+  },
+  {
+   "id": "structure-propositions-coordonnees-5",
+   "title": "Je me dépêche car le bus va partir. — propositions coordonnées",
+   "phrase": "Je me dépêche car le bus va partir.",
+   "structure": "propositions coordonnées",
+   "notion": "phrase simple ou complexe",
+   "reminder": "Les propositions coordonnées sont reliées par une conjonction de coordination (mais, ou, et, donc, or, ni, car)."
+  },
+  {
+   "id": "structure-proposition-subordonnee-1",
+   "title": "Je mange quand j'ai faim. — proposition subordonnée",
+   "phrase": "Je mange quand j'ai faim.",
+   "structure": "proposition subordonnée",
+   "notion": "phrase simple ou complexe",
+   "reminder": "Une proposition subordonnée dépend de la proposition principale. Elle commence par un mot subordonnant : qui, que, dont, où, quand, si, parce que…"
+  },
+  {
+   "id": "structure-proposition-subordonnee-2",
+   "title": "Le livre que tu m'as prêté est passionnant. — proposition subordonnée",
+   "phrase": "Le livre que tu m'as prêté est passionnant.",
+   "structure": "proposition subordonnée",
+   "notion": "phrase simple ou complexe",
+   "reminder": "Une proposition subordonnée dépend de la proposition principale. Elle commence par un mot subordonnant : qui, que, dont, où, quand, si, parce que…"
+  },
+  {
+   "id": "structure-proposition-subordonnee-3",
+   "title": "Nous sortirons s'il fait beau. — proposition subordonnée",
+   "phrase": "Nous sortirons s'il fait beau.",
+   "structure": "proposition subordonnée",
+   "notion": "phrase simple ou complexe",
+   "reminder": "Une proposition subordonnée dépend de la proposition principale. Elle commence par un mot subordonnant : qui, que, dont, où, quand, si, parce que…"
+  },
+  {
+   "id": "structure-proposition-subordonnee-4",
+   "title": "Je pense que tu as raison. — proposition subordonnée",
+   "phrase": "Je pense que tu as raison.",
+   "structure": "proposition subordonnée",
+   "notion": "phrase simple ou complexe",
+   "reminder": "Une proposition subordonnée dépend de la proposition principale. Elle commence par un mot subordonnant : qui, que, dont, où, quand, si, parce que…"
+  },
+  {
+   "id": "structure-proposition-subordonnee-5",
+   "title": "La maison où j'habite est ancienne. — proposition subordonnée",
+   "phrase": "La maison où j'habite est ancienne.",
+   "structure": "proposition subordonnée",
+   "notion": "phrase simple ou complexe",
+   "reminder": "Une proposition subordonnée dépend de la proposition principale. Elle commence par un mot subordonnant : qui, que, dont, où, quand, si, parce que…"
+  }
+ ]
+}

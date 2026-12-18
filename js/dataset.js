@@ -10,7 +10,7 @@ export async function loadCatalog() {
 
 export async function loadDataset(entry) {
   const r = await fetch(`data/${entry.file}`, { cache: "no-cache" });
-  if (!r.ok) throw new Error(`Jeu de données introuvable : ${entry.file} (${r.status})`);
+  if (!r.ok) throw new Error(`Jeu de données introuvable : ${entry.file} (${r.status})`);
   return prepare(await r.json());
 }
 
@@ -30,7 +30,7 @@ export function hasValue(item, attr) {
 function defaultPrompt(ds, qt) {
   const g = ds.attributes[qt.given].label;
   const f = ds.attributes[qt.find].label;
-  return qt.mode === "match" ? `Associez : ${g} ↔ ${f}` : `${g} → ${f} ?`;
+  return qt.mode === "match" ? `Associez : ${g} ↔ ${f}` : `${g} → ${f} ?`;
 }
 
 /** Generates single-choice question types for each pair of attributes. */

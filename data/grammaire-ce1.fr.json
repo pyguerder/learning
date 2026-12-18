@@ -1,0 +1,1035 @@
+{
+ "id": "grammaire-ce1",
+ "title": "Grammaire CE1",
+ "description": "Homophones (a/à, et/est, son/sont), accords, nature des mots et pluriel des noms (CE1).",
+ "language": "fr",
+ "itemLabel": "exercice",
+ "attributes": {
+  "title": {
+   "label": "Exemple",
+   "type": "text",
+   "role": "title"
+  },
+  "sentence": {
+   "label": "Phrase",
+   "type": "text"
+  },
+  "answer": {
+   "label": "Réponse",
+   "type": "text"
+  },
+  "word": {
+   "label": "Mot",
+   "type": "text"
+  },
+  "nature": {
+   "label": "Nature",
+   "type": "text"
+  },
+  "plural": {
+   "label": "Règle du pluriel",
+   "type": "text"
+  },
+  "notion": {
+   "label": "Notion",
+   "type": "text",
+   "role": "group"
+  },
+  "reminder": {
+   "label": "À retenir",
+   "type": "text",
+   "role": "info"
+  }
+ },
+ "questionTypes": [
+  {
+   "id": "homophones-ce1",
+   "given": "sentence",
+   "find": "answer",
+   "mode": "single",
+   "choices": 2,
+   "where": {
+    "notion": [
+     "a / à",
+     "et / est",
+     "son / sont"
+    ]
+   },
+   "prompt": "Choisis le mot qui convient."
+  },
+  {
+   "id": "accord-adjectif",
+   "given": "sentence",
+   "find": "answer",
+   "mode": "single",
+   "where": {
+    "notion": [
+     "accord de « petit »",
+     "accord de « grand »",
+     "accord de « joli »",
+     "accord de « noir »",
+     "accord de « vert »"
+    ]
+   },
+   "prompt": "Accorde l'adjectif."
+  },
+  {
+   "id": "nature",
+   "given": "word",
+   "find": "nature",
+   "mode": "single",
+   "prompt": "Quelle est la nature de ce mot ?"
+  },
+  {
+   "id": "pluriel",
+   "given": "word",
+   "find": "plural",
+   "mode": "single",
+   "prompt": "Comment écrit-on ce nom au pluriel ?",
+   "unlock": {
+    "after": [
+     "accord-adjectif"
+    ],
+    "mastery": 35
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "homophone-a-a-1",
+   "title": "Léo a un chat noir.",
+   "sentence": "Léo ___ un chat noir.",
+   "answer": "a",
+   "notion": "a / à",
+   "reminder": "« a » vient du verbe avoir : on peut le remplacer par « avait ». Sinon, on écrit « à »."
+  },
+  {
+   "id": "homophone-a-a-2",
+   "title": "Maman a une voiture bleue.",
+   "sentence": "Maman ___ une voiture bleue.",
+   "answer": "a",
+   "notion": "a / à",
+   "reminder": "« a » vient du verbe avoir : on peut le remplacer par « avait ». Sinon, on écrit « à »."
+  },
+  {
+   "id": "homophone-a-a-3",
+   "title": "Mon frère a très faim.",
+   "sentence": "Mon frère ___ très faim.",
+   "answer": "a",
+   "notion": "a / à",
+   "reminder": "« a » vient du verbe avoir : on peut le remplacer par « avait ». Sinon, on écrit « à »."
+  },
+  {
+   "id": "homophone-a-a-4",
+   "title": "Ma sœur a six ans.",
+   "sentence": "Ma sœur ___ six ans.",
+   "answer": "a",
+   "notion": "a / à",
+   "reminder": "« a » vient du verbe avoir : on peut le remplacer par « avait ». Sinon, on écrit « à »."
+  },
+  {
+   "id": "homophone-a-a-5",
+   "title": "Je vais à l'école.",
+   "sentence": "Je vais ___ l'école.",
+   "answer": "à",
+   "notion": "a / à",
+   "reminder": "« a » vient du verbe avoir : on peut le remplacer par « avait ». Sinon, on écrit « à »."
+  },
+  {
+   "id": "homophone-a-a-6",
+   "title": "Nous jouons à la balle.",
+   "sentence": "Nous jouons ___ la balle.",
+   "answer": "à",
+   "notion": "a / à",
+   "reminder": "« a » vient du verbe avoir : on peut le remplacer par « avait ». Sinon, on écrit « à »."
+  },
+  {
+   "id": "homophone-a-a-7",
+   "title": "Il pense à son ami.",
+   "sentence": "Il pense ___ son ami.",
+   "answer": "à",
+   "notion": "a / à",
+   "reminder": "« a » vient du verbe avoir : on peut le remplacer par « avait ». Sinon, on écrit « à »."
+  },
+  {
+   "id": "homophone-a-a-8",
+   "title": "Le train part à midi.",
+   "sentence": "Le train part ___ midi.",
+   "answer": "à",
+   "notion": "a / à",
+   "reminder": "« a » vient du verbe avoir : on peut le remplacer par « avait ». Sinon, on écrit « à »."
+  },
+  {
+   "id": "homophone-et-est-1",
+   "title": "Le chat est gris.",
+   "sentence": "Le chat ___ gris.",
+   "answer": "est",
+   "notion": "et / est",
+   "reminder": "« est » vient du verbe être : on peut le remplacer par « était ». « et » relie deux mots : on peut le remplacer par « et puis »."
+  },
+  {
+   "id": "homophone-et-est-2",
+   "title": "La soupe est chaude.",
+   "sentence": "La soupe ___ chaude.",
+   "answer": "est",
+   "notion": "et / est",
+   "reminder": "« est » vient du verbe être : on peut le remplacer par « était ». « et » relie deux mots : on peut le remplacer par « et puis »."
+  },
+  {
+   "id": "homophone-et-est-3",
+   "title": "Mon frère est à la piscine.",
+   "sentence": "Mon frère ___ à la piscine.",
+   "answer": "est",
+   "notion": "et / est",
+   "reminder": "« est » vient du verbe être : on peut le remplacer par « était ». « et » relie deux mots : on peut le remplacer par « et puis »."
+  },
+  {
+   "id": "homophone-et-est-4",
+   "title": "Le ciel est tout bleu.",
+   "sentence": "Le ciel ___ tout bleu.",
+   "answer": "est",
+   "notion": "et / est",
+   "reminder": "« est » vient du verbe être : on peut le remplacer par « était ». « et » relie deux mots : on peut le remplacer par « et puis »."
+  },
+  {
+   "id": "homophone-et-est-5",
+   "title": "J'ai un chien et un chat.",
+   "sentence": "J'ai un chien ___ un chat.",
+   "answer": "et",
+   "notion": "et / est",
+   "reminder": "« est » vient du verbe être : on peut le remplacer par « était ». « et » relie deux mots : on peut le remplacer par « et puis »."
+  },
+  {
+   "id": "homophone-et-est-6",
+   "title": "Tom et Léa jouent ensemble.",
+   "sentence": "Tom ___ Léa jouent ensemble.",
+   "answer": "et",
+   "notion": "et / est",
+   "reminder": "« est » vient du verbe être : on peut le remplacer par « était ». « et » relie deux mots : on peut le remplacer par « et puis »."
+  },
+  {
+   "id": "homophone-et-est-7",
+   "title": "Je mange une pomme et une poire.",
+   "sentence": "Je mange une pomme ___ une poire.",
+   "answer": "et",
+   "notion": "et / est",
+   "reminder": "« est » vient du verbe être : on peut le remplacer par « était ». « et » relie deux mots : on peut le remplacer par « et puis »."
+  },
+  {
+   "id": "homophone-et-est-8",
+   "title": "Il fait chaud et beau.",
+   "sentence": "Il fait chaud ___ beau.",
+   "answer": "et",
+   "notion": "et / est",
+   "reminder": "« est » vient du verbe être : on peut le remplacer par « était ». « et » relie deux mots : on peut le remplacer par « et puis »."
+  },
+  {
+   "id": "homophone-son-sont-1",
+   "title": "Léo range son cartable.",
+   "sentence": "Léo range ___ cartable.",
+   "answer": "son",
+   "notion": "son / sont",
+   "reminder": "« sont » vient du verbe être : on peut le remplacer par « étaient ». « son » veut dire que la chose est à lui ou à elle : on peut dire « mon »."
+  },
+  {
+   "id": "homophone-son-sont-2",
+   "title": "Elle donne son os au chien.",
+   "sentence": "Elle donne ___ os au chien.",
+   "answer": "son",
+   "notion": "son / sont",
+   "reminder": "« sont » vient du verbe être : on peut le remplacer par « étaient ». « son » veut dire que la chose est à lui ou à elle : on peut dire « mon »."
+  },
+  {
+   "id": "homophone-son-sont-3",
+   "title": "Il cherche son crayon.",
+   "sentence": "Il cherche ___ crayon.",
+   "answer": "son",
+   "notion": "son / sont",
+   "reminder": "« sont » vient du verbe être : on peut le remplacer par « étaient ». « son » veut dire que la chose est à lui ou à elle : on peut dire « mon »."
+  },
+  {
+   "id": "homophone-son-sont-4",
+   "title": "Le bébé dort dans son lit.",
+   "sentence": "Le bébé dort dans ___ lit.",
+   "answer": "son",
+   "notion": "son / sont",
+   "reminder": "« sont » vient du verbe être : on peut le remplacer par « étaient ». « son » veut dire que la chose est à lui ou à elle : on peut dire « mon »."
+  },
+  {
+   "id": "homophone-son-sont-5",
+   "title": "Les enfants sont dans la cour.",
+   "sentence": "Les enfants ___ dans la cour.",
+   "answer": "sont",
+   "notion": "son / sont",
+   "reminder": "« sont » vient du verbe être : on peut le remplacer par « étaient ». « son » veut dire que la chose est à lui ou à elle : on peut dire « mon »."
+  },
+  {
+   "id": "homophone-son-sont-6",
+   "title": "Mes amis sont gentils.",
+   "sentence": "Mes amis ___ gentils.",
+   "answer": "sont",
+   "notion": "son / sont",
+   "reminder": "« sont » vient du verbe être : on peut le remplacer par « étaient ». « son » veut dire que la chose est à lui ou à elle : on peut dire « mon »."
+  },
+  {
+   "id": "homophone-son-sont-7",
+   "title": "Les pommes sont rouges.",
+   "sentence": "Les pommes ___ rouges.",
+   "answer": "sont",
+   "notion": "son / sont",
+   "reminder": "« sont » vient du verbe être : on peut le remplacer par « étaient ». « son » veut dire que la chose est à lui ou à elle : on peut dire « mon »."
+  },
+  {
+   "id": "homophone-son-sont-8",
+   "title": "Les oiseaux sont dans le nid.",
+   "sentence": "Les oiseaux ___ dans le nid.",
+   "answer": "sont",
+   "notion": "son / sont",
+   "reminder": "« sont » vient du verbe être : on peut le remplacer par « étaient ». « son » veut dire que la chose est à lui ou à elle : on peut dire « mon »."
+  },
+  {
+   "id": "accord-petit-1",
+   "title": "Le chaton est petit.",
+   "sentence": "Le chaton est ___. (petit)",
+   "answer": "petit",
+   "notion": "accord de « petit »",
+   "reminder": "L'adjectif s'accorde avec le nom : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "accord-petit-2",
+   "title": "La souris est petite.",
+   "sentence": "La souris est ___. (petit)",
+   "answer": "petite",
+   "notion": "accord de « petit »",
+   "reminder": "L'adjectif s'accorde avec le nom : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "accord-petit-3",
+   "title": "Les poussins sont petits.",
+   "sentence": "Les poussins sont ___. (petit)",
+   "answer": "petits",
+   "notion": "accord de « petit »",
+   "reminder": "L'adjectif s'accorde avec le nom : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "accord-petit-4",
+   "title": "Les fourmis sont petites.",
+   "sentence": "Les fourmis sont ___. (petit)",
+   "answer": "petites",
+   "notion": "accord de « petit »",
+   "reminder": "L'adjectif s'accorde avec le nom : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "accord-grand-1",
+   "title": "Mon frère est grand.",
+   "sentence": "Mon frère est ___. (grand)",
+   "answer": "grand",
+   "notion": "accord de « grand »",
+   "reminder": "L'adjectif s'accorde avec le nom : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "accord-grand-2",
+   "title": "Ma sœur est grande.",
+   "sentence": "Ma sœur est ___. (grand)",
+   "answer": "grande",
+   "notion": "accord de « grand »",
+   "reminder": "L'adjectif s'accorde avec le nom : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "accord-grand-3",
+   "title": "Ces immeubles sont grands.",
+   "sentence": "Ces immeubles sont ___. (grand)",
+   "answer": "grands",
+   "notion": "accord de « grand »",
+   "reminder": "L'adjectif s'accorde avec le nom : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "accord-grand-4",
+   "title": "Les girafes sont grandes.",
+   "sentence": "Les girafes sont ___. (grand)",
+   "answer": "grandes",
+   "notion": "accord de « grand »",
+   "reminder": "L'adjectif s'accorde avec le nom : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "accord-joli-1",
+   "title": "Ce dessin est joli.",
+   "sentence": "Ce dessin est ___. (joli)",
+   "answer": "joli",
+   "notion": "accord de « joli »",
+   "reminder": "L'adjectif s'accorde avec le nom : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "accord-joli-2",
+   "title": "Cette robe est jolie.",
+   "sentence": "Cette robe est ___. (joli)",
+   "answer": "jolie",
+   "notion": "accord de « joli »",
+   "reminder": "L'adjectif s'accorde avec le nom : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "accord-joli-3",
+   "title": "Ces dessins sont jolis.",
+   "sentence": "Ces dessins sont ___. (joli)",
+   "answer": "jolis",
+   "notion": "accord de « joli »",
+   "reminder": "L'adjectif s'accorde avec le nom : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "accord-joli-4",
+   "title": "Ces robes sont jolies.",
+   "sentence": "Ces robes sont ___. (joli)",
+   "answer": "jolies",
+   "notion": "accord de « joli »",
+   "reminder": "L'adjectif s'accorde avec le nom : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "accord-noir-1",
+   "title": "Le chat noir dort.",
+   "sentence": "Le chat ___ dort. (noir)",
+   "answer": "noir",
+   "notion": "accord de « noir »",
+   "reminder": "L'adjectif s'accorde avec le nom : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "accord-noir-2",
+   "title": "La voiture noire roule.",
+   "sentence": "La voiture ___ roule. (noir)",
+   "answer": "noire",
+   "notion": "accord de « noir »",
+   "reminder": "L'adjectif s'accorde avec le nom : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "accord-noir-3",
+   "title": "Les chats noirs dorment.",
+   "sentence": "Les chats ___ dorment. (noir)",
+   "answer": "noirs",
+   "notion": "accord de « noir »",
+   "reminder": "L'adjectif s'accorde avec le nom : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "accord-noir-4",
+   "title": "Les poules noires picorent.",
+   "sentence": "Les poules ___ picorent. (noir)",
+   "answer": "noires",
+   "notion": "accord de « noir »",
+   "reminder": "L'adjectif s'accorde avec le nom : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "accord-vert-1",
+   "title": "Il porte un bonnet vert.",
+   "sentence": "Il porte un bonnet ___. (vert)",
+   "answer": "vert",
+   "notion": "accord de « vert »",
+   "reminder": "L'adjectif s'accorde avec le nom : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "accord-vert-2",
+   "title": "Je mange une salade verte.",
+   "sentence": "Je mange une salade ___. (vert)",
+   "answer": "verte",
+   "notion": "accord de « vert »",
+   "reminder": "L'adjectif s'accorde avec le nom : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "accord-vert-3",
+   "title": "J'ai des crayons verts.",
+   "sentence": "J'ai des crayons ___. (vert)",
+   "answer": "verts",
+   "notion": "accord de « vert »",
+   "reminder": "L'adjectif s'accorde avec le nom : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "accord-vert-4",
+   "title": "Elle cueille des pommes vertes.",
+   "sentence": "Elle cueille des pommes ___. (vert)",
+   "answer": "vertes",
+   "notion": "accord de « vert »",
+   "reminder": "L'adjectif s'accorde avec le nom : on ajoute -e au féminin et -s au pluriel."
+  },
+  {
+   "id": "nature-1-le",
+   "title": "Le petit chat dort. — « Le » : déterminant",
+   "word": "« Le » dans : Le petit chat dort.",
+   "nature": "déterminant",
+   "notion": "nature des mots",
+   "reminder": "Le déterminant se place devant le nom : le, la, les, un, une, des, mon, ce…"
+  },
+  {
+   "id": "nature-1-petit",
+   "title": "Le petit chat dort. — « petit » : adjectif",
+   "word": "« petit » dans : Le petit chat dort.",
+   "nature": "adjectif",
+   "notion": "nature des mots",
+   "reminder": "L'adjectif donne une précision sur le nom : sa couleur, sa taille, sa forme…"
+  },
+  {
+   "id": "nature-1-chat",
+   "title": "Le petit chat dort. — « chat » : nom",
+   "word": "« chat » dans : Le petit chat dort.",
+   "nature": "nom",
+   "notion": "nature des mots",
+   "reminder": "Le nom désigne une personne, un animal ou une chose. On peut mettre « le », « la » ou « un » devant."
+  },
+  {
+   "id": "nature-1-dort",
+   "title": "Le petit chat dort. — « dort » : verbe",
+   "word": "« dort » dans : Le petit chat dort.",
+   "nature": "verbe",
+   "notion": "nature des mots",
+   "reminder": "Le verbe dit ce que fait le sujet. Il change avec le temps : hier, aujourd'hui, demain."
+  },
+  {
+   "id": "nature-2-lea",
+   "title": "Léa mange une pomme rouge. — « Léa » : nom",
+   "word": "« Léa » dans : Léa mange une pomme rouge.",
+   "nature": "nom",
+   "notion": "nature des mots",
+   "reminder": "Le nom désigne une personne, un animal ou une chose. On peut mettre « le », « la » ou « un » devant."
+  },
+  {
+   "id": "nature-2-mange",
+   "title": "Léa mange une pomme rouge. — « mange » : verbe",
+   "word": "« mange » dans : Léa mange une pomme rouge.",
+   "nature": "verbe",
+   "notion": "nature des mots",
+   "reminder": "Le verbe dit ce que fait le sujet. Il change avec le temps : hier, aujourd'hui, demain."
+  },
+  {
+   "id": "nature-2-une",
+   "title": "Léa mange une pomme rouge. — « une » : déterminant",
+   "word": "« une » dans : Léa mange une pomme rouge.",
+   "nature": "déterminant",
+   "notion": "nature des mots",
+   "reminder": "Le déterminant se place devant le nom : le, la, les, un, une, des, mon, ce…"
+  },
+  {
+   "id": "nature-2-pomme",
+   "title": "Léa mange une pomme rouge. — « pomme » : nom",
+   "word": "« pomme » dans : Léa mange une pomme rouge.",
+   "nature": "nom",
+   "notion": "nature des mots",
+   "reminder": "Le nom désigne une personne, un animal ou une chose. On peut mettre « le », « la » ou « un » devant."
+  },
+  {
+   "id": "nature-2-rouge",
+   "title": "Léa mange une pomme rouge. — « rouge » : adjectif",
+   "word": "« rouge » dans : Léa mange une pomme rouge.",
+   "nature": "adjectif",
+   "notion": "nature des mots",
+   "reminder": "L'adjectif donne une précision sur le nom : sa couleur, sa taille, sa forme…"
+  },
+  {
+   "id": "nature-3-il",
+   "title": "Il lit un gros livre. — « Il » : pronom",
+   "word": "« Il » dans : Il lit un gros livre.",
+   "nature": "pronom",
+   "notion": "nature des mots",
+   "reminder": "Le pronom remplace un nom : je, tu, il, elle, nous, vous, ils, elles."
+  },
+  {
+   "id": "nature-3-lit",
+   "title": "Il lit un gros livre. — « lit » : verbe",
+   "word": "« lit » dans : Il lit un gros livre.",
+   "nature": "verbe",
+   "notion": "nature des mots",
+   "reminder": "Le verbe dit ce que fait le sujet. Il change avec le temps : hier, aujourd'hui, demain."
+  },
+  {
+   "id": "nature-3-un",
+   "title": "Il lit un gros livre. — « un » : déterminant",
+   "word": "« un » dans : Il lit un gros livre.",
+   "nature": "déterminant",
+   "notion": "nature des mots",
+   "reminder": "Le déterminant se place devant le nom : le, la, les, un, une, des, mon, ce…"
+  },
+  {
+   "id": "nature-3-gros",
+   "title": "Il lit un gros livre. — « gros » : adjectif",
+   "word": "« gros » dans : Il lit un gros livre.",
+   "nature": "adjectif",
+   "notion": "nature des mots",
+   "reminder": "L'adjectif donne une précision sur le nom : sa couleur, sa taille, sa forme…"
+  },
+  {
+   "id": "nature-3-livre",
+   "title": "Il lit un gros livre. — « livre » : nom",
+   "word": "« livre » dans : Il lit un gros livre.",
+   "nature": "nom",
+   "notion": "nature des mots",
+   "reminder": "Le nom désigne une personne, un animal ou une chose. On peut mettre « le », « la » ou « un » devant."
+  },
+  {
+   "id": "nature-4-nous",
+   "title": "Nous chantons une jolie chanson. — « Nous » : pronom",
+   "word": "« Nous » dans : Nous chantons une jolie chanson.",
+   "nature": "pronom",
+   "notion": "nature des mots",
+   "reminder": "Le pronom remplace un nom : je, tu, il, elle, nous, vous, ils, elles."
+  },
+  {
+   "id": "nature-4-chantons",
+   "title": "Nous chantons une jolie chanson. — « chantons » : verbe",
+   "word": "« chantons » dans : Nous chantons une jolie chanson.",
+   "nature": "verbe",
+   "notion": "nature des mots",
+   "reminder": "Le verbe dit ce que fait le sujet. Il change avec le temps : hier, aujourd'hui, demain."
+  },
+  {
+   "id": "nature-4-jolie",
+   "title": "Nous chantons une jolie chanson. — « jolie » : adjectif",
+   "word": "« jolie » dans : Nous chantons une jolie chanson.",
+   "nature": "adjectif",
+   "notion": "nature des mots",
+   "reminder": "L'adjectif donne une précision sur le nom : sa couleur, sa taille, sa forme…"
+  },
+  {
+   "id": "nature-4-chanson",
+   "title": "Nous chantons une jolie chanson. — « chanson » : nom",
+   "word": "« chanson » dans : Nous chantons une jolie chanson.",
+   "nature": "nom",
+   "notion": "nature des mots",
+   "reminder": "Le nom désigne une personne, un animal ou une chose. On peut mettre « le », « la » ou « un » devant."
+  },
+  {
+   "id": "nature-5-mon",
+   "title": "Mon chien court dans le jardin. — « Mon » : déterminant",
+   "word": "« Mon » dans : Mon chien court dans le jardin.",
+   "nature": "déterminant",
+   "notion": "nature des mots",
+   "reminder": "Le déterminant se place devant le nom : le, la, les, un, une, des, mon, ce…"
+  },
+  {
+   "id": "nature-5-chien",
+   "title": "Mon chien court dans le jardin. — « chien » : nom",
+   "word": "« chien » dans : Mon chien court dans le jardin.",
+   "nature": "nom",
+   "notion": "nature des mots",
+   "reminder": "Le nom désigne une personne, un animal ou une chose. On peut mettre « le », « la » ou « un » devant."
+  },
+  {
+   "id": "nature-5-court",
+   "title": "Mon chien court dans le jardin. — « court » : verbe",
+   "word": "« court » dans : Mon chien court dans le jardin.",
+   "nature": "verbe",
+   "notion": "nature des mots",
+   "reminder": "Le verbe dit ce que fait le sujet. Il change avec le temps : hier, aujourd'hui, demain."
+  },
+  {
+   "id": "nature-5-jardin",
+   "title": "Mon chien court dans le jardin. — « jardin » : nom",
+   "word": "« jardin » dans : Mon chien court dans le jardin.",
+   "nature": "nom",
+   "notion": "nature des mots",
+   "reminder": "Le nom désigne une personne, un animal ou une chose. On peut mettre « le », « la » ou « un » devant."
+  },
+  {
+   "id": "nature-6-les",
+   "title": "Les oiseaux construisent un nid. — « Les » : déterminant",
+   "word": "« Les » dans : Les oiseaux construisent un nid.",
+   "nature": "déterminant",
+   "notion": "nature des mots",
+   "reminder": "Le déterminant se place devant le nom : le, la, les, un, une, des, mon, ce…"
+  },
+  {
+   "id": "nature-6-oiseaux",
+   "title": "Les oiseaux construisent un nid. — « oiseaux » : nom",
+   "word": "« oiseaux » dans : Les oiseaux construisent un nid.",
+   "nature": "nom",
+   "notion": "nature des mots",
+   "reminder": "Le nom désigne une personne, un animal ou une chose. On peut mettre « le », « la » ou « un » devant."
+  },
+  {
+   "id": "nature-6-construisent",
+   "title": "Les oiseaux construisent un nid. — « construisent » : verbe",
+   "word": "« construisent » dans : Les oiseaux construisent un nid.",
+   "nature": "verbe",
+   "notion": "nature des mots",
+   "reminder": "Le verbe dit ce que fait le sujet. Il change avec le temps : hier, aujourd'hui, demain."
+  },
+  {
+   "id": "nature-6-nid",
+   "title": "Les oiseaux construisent un nid. — « nid » : nom",
+   "word": "« nid » dans : Les oiseaux construisent un nid.",
+   "nature": "nom",
+   "notion": "nature des mots",
+   "reminder": "Le nom désigne une personne, un animal ou une chose. On peut mettre « le », « la » ou « un » devant."
+  },
+  {
+   "id": "nature-7-elle",
+   "title": "Elle porte des bottes vertes. — « Elle » : pronom",
+   "word": "« Elle » dans : Elle porte des bottes vertes.",
+   "nature": "pronom",
+   "notion": "nature des mots",
+   "reminder": "Le pronom remplace un nom : je, tu, il, elle, nous, vous, ils, elles."
+  },
+  {
+   "id": "nature-7-porte",
+   "title": "Elle porte des bottes vertes. — « porte » : verbe",
+   "word": "« porte » dans : Elle porte des bottes vertes.",
+   "nature": "verbe",
+   "notion": "nature des mots",
+   "reminder": "Le verbe dit ce que fait le sujet. Il change avec le temps : hier, aujourd'hui, demain."
+  },
+  {
+   "id": "nature-7-des",
+   "title": "Elle porte des bottes vertes. — « des » : déterminant",
+   "word": "« des » dans : Elle porte des bottes vertes.",
+   "nature": "déterminant",
+   "notion": "nature des mots",
+   "reminder": "Le déterminant se place devant le nom : le, la, les, un, une, des, mon, ce…"
+  },
+  {
+   "id": "nature-7-bottes",
+   "title": "Elle porte des bottes vertes. — « bottes » : nom",
+   "word": "« bottes » dans : Elle porte des bottes vertes.",
+   "nature": "nom",
+   "notion": "nature des mots",
+   "reminder": "Le nom désigne une personne, un animal ou une chose. On peut mettre « le », « la » ou « un » devant."
+  },
+  {
+   "id": "nature-7-vertes",
+   "title": "Elle porte des bottes vertes. — « vertes » : adjectif",
+   "word": "« vertes » dans : Elle porte des bottes vertes.",
+   "nature": "adjectif",
+   "notion": "nature des mots",
+   "reminder": "L'adjectif donne une précision sur le nom : sa couleur, sa taille, sa forme…"
+  },
+  {
+   "id": "nature-8-ma",
+   "title": "Ma grande sœur joue du piano. — « Ma » : déterminant",
+   "word": "« Ma » dans : Ma grande sœur joue du piano.",
+   "nature": "déterminant",
+   "notion": "nature des mots",
+   "reminder": "Le déterminant se place devant le nom : le, la, les, un, une, des, mon, ce…"
+  },
+  {
+   "id": "nature-8-grande",
+   "title": "Ma grande sœur joue du piano. — « grande » : adjectif",
+   "word": "« grande » dans : Ma grande sœur joue du piano.",
+   "nature": "adjectif",
+   "notion": "nature des mots",
+   "reminder": "L'adjectif donne une précision sur le nom : sa couleur, sa taille, sa forme…"
+  },
+  {
+   "id": "nature-8-sur",
+   "title": "Ma grande sœur joue du piano. — « sœur » : nom",
+   "word": "« sœur » dans : Ma grande sœur joue du piano.",
+   "nature": "nom",
+   "notion": "nature des mots",
+   "reminder": "Le nom désigne une personne, un animal ou une chose. On peut mettre « le », « la » ou « un » devant."
+  },
+  {
+   "id": "nature-8-joue",
+   "title": "Ma grande sœur joue du piano. — « joue » : verbe",
+   "word": "« joue » dans : Ma grande sœur joue du piano.",
+   "nature": "verbe",
+   "notion": "nature des mots",
+   "reminder": "Le verbe dit ce que fait le sujet. Il change avec le temps : hier, aujourd'hui, demain."
+  },
+  {
+   "id": "nature-8-piano",
+   "title": "Ma grande sœur joue du piano. — « piano » : nom",
+   "word": "« piano » dans : Ma grande sœur joue du piano.",
+   "nature": "nom",
+   "notion": "nature des mots",
+   "reminder": "Le nom désigne une personne, un animal ou une chose. On peut mettre « le », « la » ou « un » devant."
+  },
+  {
+   "id": "nature-9-tu",
+   "title": "Tu dessines une maison bleue. — « Tu » : pronom",
+   "word": "« Tu » dans : Tu dessines une maison bleue.",
+   "nature": "pronom",
+   "notion": "nature des mots",
+   "reminder": "Le pronom remplace un nom : je, tu, il, elle, nous, vous, ils, elles."
+  },
+  {
+   "id": "nature-9-dessines",
+   "title": "Tu dessines une maison bleue. — « dessines » : verbe",
+   "word": "« dessines » dans : Tu dessines une maison bleue.",
+   "nature": "verbe",
+   "notion": "nature des mots",
+   "reminder": "Le verbe dit ce que fait le sujet. Il change avec le temps : hier, aujourd'hui, demain."
+  },
+  {
+   "id": "nature-9-maison",
+   "title": "Tu dessines une maison bleue. — « maison » : nom",
+   "word": "« maison » dans : Tu dessines une maison bleue.",
+   "nature": "nom",
+   "notion": "nature des mots",
+   "reminder": "Le nom désigne une personne, un animal ou une chose. On peut mettre « le », « la » ou « un » devant."
+  },
+  {
+   "id": "nature-9-bleue",
+   "title": "Tu dessines une maison bleue. — « bleue » : adjectif",
+   "word": "« bleue » dans : Tu dessines une maison bleue.",
+   "nature": "adjectif",
+   "notion": "nature des mots",
+   "reminder": "L'adjectif donne une précision sur le nom : sa couleur, sa taille, sa forme…"
+  },
+  {
+   "id": "nature-10-ce",
+   "title": "Ce gâteau est délicieux. — « Ce » : déterminant",
+   "word": "« Ce » dans : Ce gâteau est délicieux.",
+   "nature": "déterminant",
+   "notion": "nature des mots",
+   "reminder": "Le déterminant se place devant le nom : le, la, les, un, une, des, mon, ce…"
+  },
+  {
+   "id": "nature-10-gateau",
+   "title": "Ce gâteau est délicieux. — « gâteau » : nom",
+   "word": "« gâteau » dans : Ce gâteau est délicieux.",
+   "nature": "nom",
+   "notion": "nature des mots",
+   "reminder": "Le nom désigne une personne, un animal ou une chose. On peut mettre « le », « la » ou « un » devant."
+  },
+  {
+   "id": "nature-10-est",
+   "title": "Ce gâteau est délicieux. — « est » : verbe",
+   "word": "« est » dans : Ce gâteau est délicieux.",
+   "nature": "verbe",
+   "notion": "nature des mots",
+   "reminder": "Le verbe dit ce que fait le sujet. Il change avec le temps : hier, aujourd'hui, demain."
+  },
+  {
+   "id": "nature-10-delicieux",
+   "title": "Ce gâteau est délicieux. — « délicieux » : adjectif",
+   "word": "« délicieux » dans : Ce gâteau est délicieux.",
+   "nature": "adjectif",
+   "notion": "nature des mots",
+   "reminder": "L'adjectif donne une précision sur le nom : sa couleur, sa taille, sa forme…"
+  },
+  {
+   "id": "nature-11-ils",
+   "title": "Ils regardent la lune. — « Ils » : pronom",
+   "word": "« Ils » dans : Ils regardent la lune.",
+   "nature": "pronom",
+   "notion": "nature des mots",
+   "reminder": "Le pronom remplace un nom : je, tu, il, elle, nous, vous, ils, elles."
+  },
+  {
+   "id": "nature-11-regardent",
+   "title": "Ils regardent la lune. — « regardent » : verbe",
+   "word": "« regardent » dans : Ils regardent la lune.",
+   "nature": "verbe",
+   "notion": "nature des mots",
+   "reminder": "Le verbe dit ce que fait le sujet. Il change avec le temps : hier, aujourd'hui, demain."
+  },
+  {
+   "id": "nature-11-la",
+   "title": "Ils regardent la lune. — « la » : déterminant",
+   "word": "« la » dans : Ils regardent la lune.",
+   "nature": "déterminant",
+   "notion": "nature des mots",
+   "reminder": "Le déterminant se place devant le nom : le, la, les, un, une, des, mon, ce…"
+  },
+  {
+   "id": "nature-11-lune",
+   "title": "Ils regardent la lune. — « lune » : nom",
+   "word": "« lune » dans : Ils regardent la lune.",
+   "nature": "nom",
+   "notion": "nature des mots",
+   "reminder": "Le nom désigne une personne, un animal ou une chose. On peut mettre « le », « la » ou « un » devant."
+  },
+  {
+   "id": "nature-12-papa",
+   "title": "Papa prépare une soupe chaude. — « Papa » : nom",
+   "word": "« Papa » dans : Papa prépare une soupe chaude.",
+   "nature": "nom",
+   "notion": "nature des mots",
+   "reminder": "Le nom désigne une personne, un animal ou une chose. On peut mettre « le », « la » ou « un » devant."
+  },
+  {
+   "id": "nature-12-prepare",
+   "title": "Papa prépare une soupe chaude. — « prépare » : verbe",
+   "word": "« prépare » dans : Papa prépare une soupe chaude.",
+   "nature": "verbe",
+   "notion": "nature des mots",
+   "reminder": "Le verbe dit ce que fait le sujet. Il change avec le temps : hier, aujourd'hui, demain."
+  },
+  {
+   "id": "nature-12-soupe",
+   "title": "Papa prépare une soupe chaude. — « soupe » : nom",
+   "word": "« soupe » dans : Papa prépare une soupe chaude.",
+   "nature": "nom",
+   "notion": "nature des mots",
+   "reminder": "Le nom désigne une personne, un animal ou une chose. On peut mettre « le », « la » ou « un » devant."
+  },
+  {
+   "id": "nature-12-chaude",
+   "title": "Papa prépare une soupe chaude. — « chaude » : adjectif",
+   "word": "« chaude » dans : Papa prépare une soupe chaude.",
+   "nature": "adjectif",
+   "notion": "nature des mots",
+   "reminder": "L'adjectif donne une précision sur le nom : sa couleur, sa taille, sa forme…"
+  },
+  {
+   "id": "pluriel-un-chat",
+   "title": "un chat → des chats",
+   "word": "un chat",
+   "plural": "on ajoute un s",
+   "notion": "pluriel des noms",
+   "reminder": "En général, on ajoute un s à la fin du nom : un chat, des chats."
+  },
+  {
+   "id": "pluriel-une-fleur",
+   "title": "une fleur → des fleurs",
+   "word": "une fleur",
+   "plural": "on ajoute un s",
+   "notion": "pluriel des noms",
+   "reminder": "En général, on ajoute un s à la fin du nom : un chat, des chats."
+  },
+  {
+   "id": "pluriel-un-ami",
+   "title": "un ami → des amis",
+   "word": "un ami",
+   "plural": "on ajoute un s",
+   "notion": "pluriel des noms",
+   "reminder": "En général, on ajoute un s à la fin du nom : un chat, des chats."
+  },
+  {
+   "id": "pluriel-une-table",
+   "title": "une table → des tables",
+   "word": "une table",
+   "plural": "on ajoute un s",
+   "notion": "pluriel des noms",
+   "reminder": "En général, on ajoute un s à la fin du nom : un chat, des chats."
+  },
+  {
+   "id": "pluriel-un-livre",
+   "title": "un livre → des livres",
+   "word": "un livre",
+   "plural": "on ajoute un s",
+   "notion": "pluriel des noms",
+   "reminder": "En général, on ajoute un s à la fin du nom : un chat, des chats."
+  },
+  {
+   "id": "pluriel-un-clou",
+   "title": "un clou → des clous",
+   "word": "un clou",
+   "plural": "on ajoute un s",
+   "notion": "pluriel des noms",
+   "reminder": "En général, on ajoute un s à la fin du nom : un chat, des chats."
+  },
+  {
+   "id": "pluriel-un-trou",
+   "title": "un trou → des trous",
+   "word": "un trou",
+   "plural": "on ajoute un s",
+   "notion": "pluriel des noms",
+   "reminder": "En général, on ajoute un s à la fin du nom : un chat, des chats."
+  },
+  {
+   "id": "pluriel-un-kangourou",
+   "title": "un kangourou → des kangourous",
+   "word": "un kangourou",
+   "plural": "on ajoute un s",
+   "notion": "pluriel des noms",
+   "reminder": "En général, on ajoute un s à la fin du nom : un chat, des chats."
+  },
+  {
+   "id": "pluriel-un-bateau",
+   "title": "un bateau → des bateaux",
+   "word": "un bateau",
+   "plural": "on ajoute un x (-eau, -au, -eu)",
+   "notion": "pluriel des noms",
+   "reminder": "Les noms en -eau, -au et -eu prennent un x au pluriel : un bateau, des bateaux."
+  },
+  {
+   "id": "pluriel-un-gateau",
+   "title": "un gâteau → des gâteaux",
+   "word": "un gâteau",
+   "plural": "on ajoute un x (-eau, -au, -eu)",
+   "notion": "pluriel des noms",
+   "reminder": "Les noms en -eau, -au et -eu prennent un x au pluriel : un bateau, des bateaux."
+  },
+  {
+   "id": "pluriel-un-oiseau",
+   "title": "un oiseau → des oiseaux",
+   "word": "un oiseau",
+   "plural": "on ajoute un x (-eau, -au, -eu)",
+   "notion": "pluriel des noms",
+   "reminder": "Les noms en -eau, -au et -eu prennent un x au pluriel : un bateau, des bateaux."
+  },
+  {
+   "id": "pluriel-un-cheveu",
+   "title": "un cheveu → des cheveux",
+   "word": "un cheveu",
+   "plural": "on ajoute un x (-eau, -au, -eu)",
+   "notion": "pluriel des noms",
+   "reminder": "Les noms en -eau, -au et -eu prennent un x au pluriel : un bateau, des bateaux."
+  },
+  {
+   "id": "pluriel-un-jeu",
+   "title": "un jeu → des jeux",
+   "word": "un jeu",
+   "plural": "on ajoute un x (-eau, -au, -eu)",
+   "notion": "pluriel des noms",
+   "reminder": "Les noms en -eau, -au et -eu prennent un x au pluriel : un bateau, des bateaux."
+  },
+  {
+   "id": "pluriel-un-tuyau",
+   "title": "un tuyau → des tuyaux",
+   "word": "un tuyau",
+   "plural": "on ajoute un x (-eau, -au, -eu)",
+   "notion": "pluriel des noms",
+   "reminder": "Les noms en -eau, -au et -eu prennent un x au pluriel : un bateau, des bateaux."
+  },
+  {
+   "id": "pluriel-un-feu",
+   "title": "un feu → des feux",
+   "word": "un feu",
+   "plural": "on ajoute un x (-eau, -au, -eu)",
+   "notion": "pluriel des noms",
+   "reminder": "Les noms en -eau, -au et -eu prennent un x au pluriel : un bateau, des bateaux."
+  },
+  {
+   "id": "pluriel-une-souris",
+   "title": "une souris → des souris",
+   "word": "une souris",
+   "plural": "il ne change pas",
+   "notion": "pluriel des noms",
+   "reminder": "Les noms qui finissent déjà par s, x ou z ne changent pas au pluriel : une souris, des souris."
+  },
+  {
+   "id": "pluriel-un-nez",
+   "title": "un nez → des nez",
+   "word": "un nez",
+   "plural": "il ne change pas",
+   "notion": "pluriel des noms",
+   "reminder": "Les noms qui finissent déjà par s, x ou z ne changent pas au pluriel : une souris, des souris."
+  },
+  {
+   "id": "pluriel-un-prix",
+   "title": "un prix → des prix",
+   "word": "un prix",
+   "plural": "il ne change pas",
+   "notion": "pluriel des noms",
+   "reminder": "Les noms qui finissent déjà par s, x ou z ne changent pas au pluriel : une souris, des souris."
+  },
+  {
+   "id": "pluriel-un-bras",
+   "title": "un bras → des bras",
+   "word": "un bras",
+   "plural": "il ne change pas",
+   "notion": "pluriel des noms",
+   "reminder": "Les noms qui finissent déjà par s, x ou z ne changent pas au pluriel : une souris, des souris."
+  },
+  {
+   "id": "pluriel-une-noix",
+   "title": "une noix → des noix",
+   "word": "une noix",
+   "plural": "il ne change pas",
+   "notion": "pluriel des noms",
+   "reminder": "Les noms qui finissent déjà par s, x ou z ne changent pas au pluriel : une souris, des souris."
+  },
+  {
+   "id": "pluriel-un-repas",
+   "title": "un repas → des repas",
+   "word": "un repas",
+   "plural": "il ne change pas",
+   "notion": "pluriel des noms",
+   "reminder": "Les noms qui finissent déjà par s, x ou z ne changent pas au pluriel : une souris, des souris."
+  }
+ ]
+}

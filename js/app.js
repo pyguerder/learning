@@ -59,7 +59,7 @@ function renderValue(ds, attr, value, { size = "m", hint = false } = {}) {
 async function getDataset(id) {
   if (datasets.has(id)) return datasets.get(id);
   const entry = catalog.find((e) => e.id === id);
-  if (!entry) throw new Error(`Jeu de données inconnu : ${id}`);
+  if (!entry) throw new Error(`Jeu de données inconnu : ${id}`);
   const ds = await loadDataset(entry);
   datasets.set(id, ds);
   return ds;
@@ -220,11 +220,11 @@ function persistGame(game) {
 function gameHeader(game) {
   const n = game.settings.sequenceLength;
   return h("header", { class: "game-top" },
-    h("button", { class: "btn link", onclick: () => { if (confirm("Abandonner la séquence en cours ?")) { store.clearCurrentGame(); home(); } } }, "✕ Quitter"),
+    h("button", { class: "btn link", onclick: () => { if (confirm("Abandonner la séquence en cours ?")) { store.clearCurrentGame(); home(); } } }, "✕ Quitter"),
     h("div", { class: "game-progress" },
       h("span", {}, `Question ${game.index} / ${n}`),
       progressBar(Math.round((100 * (game.index - 1)) / n))),
-    h("span", { class: "score" }, `Réussies : ${game.questionsOk}`));
+    h("span", { class: "score" }, `Réussies : ${game.questionsOk}`));
 }
 
 function nextQuestion(game) {
@@ -240,19 +240,39 @@ function record(game, qt, item, correct) {
   store.recordAnswer(game.player, game.ds.id, statKey(qt, item), correct, MAX_BOX);
 }
 
-function feedbackArea(game, ok, cards) {
+// Delay before moving on by itself after a right answer: long enough to click "Fiche".
+const AUTO_NEXT_MS = 1800;
+
+/**
+ * Feedback after an answer. `cards` are shown at once (wrong answer); `cardsOnDemand` (right
+ * answer) are behind a "Fiche" button, whose click also cancels the automatic move on.
+ */
+function feedbackArea(game, ok, cards, cardsOnDemand) {
   const next = h("button", { class: "btn primary big", onclick: () => nextQuestion(game) }, game.index >= game.settings.sequenceLength ? "Voir le bilan" : "Suivant");
-  // The message and the "next" button sit in a bar that sticks to the bottom of the screen,
+  const cardsBox = (list) => h("div", { class: "cards" + (list.length > 1 ? " cards-pair" : "") }, ...list);
+  let timer = null;
+  const showCards = ok && cardsOnDemand?.length
+    ? h("button", {
+      class: "btn big", onclick: () => {
+        clearTimeout(timer);
+        showCards.remove();
+        area.prepend(cardsBox(cardsOnDemand));
+        next.focus({ preventScroll: true });
+      },
+    }, cardsOnDemand.length > 1 ? "Fiches" : "Fiche")
+    : null;
+  // The message and the buttons sit in a bar that sticks to the bottom of the screen,
   // so the player never has to scroll past the cards to continue.
   const area = h("div", { class: "feedback " + (ok ? "ok" : "ko") },
-    cards?.length ? h("div", { class: "cards" + (cards.length > 1 ? " cards-pair" : "") }, ...cards) : null,
+    cards?.length ? cardsBox(cards) : null,
     h("div", { class: "feedback-bar" },
-      h("p", { class: "feedback-msg" }, ok ? "Bravo !" : "Raté…"),
+      h("p", { class: "feedback-msg" }, ok ? "Bravo !" : "Raté…"),
+      showCards,
       next));
   setKeys((e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); nextQuestion(game); } });
   next.focus({ preventScroll: true });
   if (ok) {
-    const timer = setTimeout(() => { if (area.isConnected) nextQuestion(game); }, 1200);
+    timer = setTimeout(() => { if (area.isConnected) nextQuestion(game); }, AUTO_NEXT_MS);
     next.addEventListener("click", () => clearTimeout(timer));
   }
   return area;
@@ -271,7 +291,7 @@ function singleQuestion(game, q) {
       renderValue(ds, qt.find, o.value, { size: findType === "image" ? "s" : "m" })));
   const validate = q.multi ? h("button", { class: "btn primary", onclick: () => submit() }, "Valider") : null;
   const footer = h("div", { class: "q-footer" },
-    q.multi ? h("p", { class: "muted" }, "Une ou plusieurs bonnes réponses : sélectionnez-les puis validez.") : null,
+    q.multi ? h("p", { class: "muted" }, "Une ou plusieurs bonnes réponses : sélectionnez-les puis validez.") : null,
     validate);
 
   function choose(i) {
@@ -309,7 +329,8 @@ function singleQuestion(game, q) {
         if (!o.correct && owners.length === 1) cards.push(itemCard(ds, owners[0], { title: "Votre réponse" }));
       }
     }
-    footer.replaceChildren(feedbackArea(game, ok, cards));
+    const onDemand = ok ? [itemCard(ds, q.target)] : null;
+    footer.replaceChildren(feedbackArea(game, ok, cards, onDemand));
     footer.querySelector(".feedback").scrollIntoView({ behavior: "smooth", block: "nearest" });
   }
 
@@ -392,7 +413,8 @@ function matchQuestion(game, q) {
     if (allOk) game.questionsOk += 1;
     persistGame(game);
     const cards = q.items.filter((it) => missed.has(it)).map((it) => itemCard(ds, it));
-    footer.replaceChildren(feedbackArea(game, allOk, cards));
+    const onDemand = allOk ? q.items.map((it) => itemCard(ds, it)) : null;
+    footer.replaceChildren(feedbackArea(game, allOk, cards, onDemand));
   }
 
   screen(
@@ -434,7 +456,7 @@ function masteryPanel(ds, before, after) {
     h("h2", {}, `Progression — ${ds.title}`),
     ...masteryBar(after),
     discovered > 0 || newlyMastered > 0
-      ? h("p", {}, `Cette séquence : ${discovered} nouvelle(s) question(s) découverte(s), ${newlyMastered >= 0 ? "+" : ""}${newlyMastered} maîtrisée(s).`)
+      ? h("p", {}, `Cette séquence : ${discovered} nouvelle(s) question(s) découverte(s), ${newlyMastered >= 0 ? "+" : ""}${newlyMastered} maîtrisée(s).`)
       : null,
     h("p", { class: "muted small" },
       `Chaque élément compte une fois par type de question (${after.total} au total). ` +
@@ -448,7 +470,7 @@ function summary(game) {
   store.clearCurrentGame();
   store.recordSession(game.player, ds.id, { date: Date.now(), score: game.score, max: game.max, questionsOk: game.questionsOk, questions: game.questions, mastery: after.percent });
   const newlyUnlocked = unlockedTypes(ds, game.stats).filter((q) => !game.unlockedBefore.has(q.id));
-  const message = pct === 100 ? "Parfait !" : pct >= 80 ? "Excellent !" : pct >= 50 ? "Bien joué !" : "Continuez, ça va venir !";
+  const message = pct === 100 ? "Parfait !" : pct >= 80 ? "Excellent !" : pct >= 50 ? "Bien joué !" : "Continuez, ça va venir !";
   const hasMatch = game.max !== game.questions;
   screen(
     h("header", { class: "top" }, h("h1", {}, "Bilan")),
@@ -456,10 +478,10 @@ function summary(game) {
       h("p", { class: "big-score" }, `${game.questionsOk} / ${game.questions}`),
       h("p", { class: "lead" }, `${message} ${game.questionsOk} question(s) réussie(s) sur ${game.questions}.`),
       hasMatch
-        ? h("p", { class: "muted small" }, `En détail : ${game.score} bonnes réponses sur ${game.max} — chaque paire d'une association compte pour une réponse ; une association n'est réussie que si toutes ses paires sont trouvées du premier coup.`)
+        ? h("p", { class: "muted small" }, `En détail : ${game.score} bonnes réponses sur ${game.max} — chaque paire d'une association compte pour une réponse ; une association n'est réussie que si toutes ses paires sont trouvées du premier coup.`)
         : null),
     newlyUnlocked.length ? h("section", { class: "panel unlocked" },
-      h("h2", {}, "🔓 Nouveau type de question débloqué !"),
+      h("h2", {}, "🔓 Nouveau type de question débloqué !"),
       h("ul", {}, ...newlyUnlocked.map((q) => h("li", {}, q.prompt)))) : null,
     masteryPanel(ds, game.masteryBefore, after),
     h("section", { class: "panel" },
@@ -513,7 +535,7 @@ async function settingsScreen() {
         lines.push(h("li", {},
           h("span", {}, `${entry?.title || id} — ${pct}${sessions.length} séquence(s)`),
           h("button", { class: "btn small", onclick: () => {
-            if (confirm(`Réinitialiser la progression de ${p} sur « ${entry?.title || id} » ?`)) { store.resetPlayer(p, id); renderPlayers(); }
+            if (confirm(`Réinitialiser la progression de ${p} sur « ${entry?.title || id} » ?`)) { store.resetPlayer(p, id); renderPlayers(); }
           } }, "Réinitialiser")));
       }
       rows.push(h("div", { class: "player" },
@@ -524,7 +546,7 @@ async function settingsScreen() {
               if (confirm(`Réinitialiser toutes les données de ${p} ?`)) { store.resetPlayer(p); renderPlayers(); }
             } }, "Tout réinitialiser"),
             h("button", { class: "btn small danger", onclick: () => {
-              if (confirm(`Supprimer le joueur ${p} et toutes ses données ?`)) { store.deletePlayer(p); renderPlayers(); }
+              if (confirm(`Supprimer le joueur ${p} et toutes ses données ?`)) { store.deletePlayer(p); renderPlayers(); }
             } }, "Supprimer"))),
         lines.length ? h("ul", { class: "player-ds" }, ...lines) : h("p", { class: "muted" }, "Pas encore de partie.")));
     }
@@ -592,7 +614,7 @@ async function cardsScreen(dsId) {
     h("div", { class: "filters" }, otherDs, search, kindSel, groupSel),
     count,
     list,
-    h("p", { class: "muted small" }, "Images : Wikimedia Commons, sous licences libres (crédits sous chaque image). Données : Wikidata (CC0)."));
+    h("p", { class: "muted small" }, "Images : Wikimedia Commons, sous licences libres (crédits sous chaque image). Données : Wikidata (CC0)."));
   render();
 }
 
@@ -612,7 +634,7 @@ async function cardsScreen(dsId) {
     }
     home();
   } catch (e) {
-    screen(h("p", { class: "error" }, `Impossible de charger les jeux de données : ${e.message}. ` +
+    screen(h("p", { class: "error" }, `Impossible de charger les jeux de données : ${e.message}. ` +
       "Si vous avez ouvert index.html directement, lancez un petit serveur local (voir README)."));
   }
 })();

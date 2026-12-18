@@ -1,7 +1,7 @@
 {
  "id": "vie-marine-simple",
  "title": "Vie marine",
- "description": "Animaux et algues de la mer : reconnaître et classer.",
+ "description": "Animaux et algues de la mer : reconnaître et classer.",
  "language": "fr",
  "itemLabel": "êtres vivants",
  "attributes": {
@@ -21,7 +21,7 @@
    "role": "group"
   },
   "fact": {
-   "label": "Le savais-tu ?",
+   "label": "Le savais-tu ?",
    "type": "text",
    "role": "info"
   }
@@ -32,28 +32,28 @@
    "given": "image",
    "find": "name",
    "mode": "single",
-   "prompt": "Qui est-ce ?"
+   "prompt": "Qui est-ce ?"
   },
   {
    "id": "name>image",
    "given": "name",
    "find": "image",
    "mode": "single",
-   "prompt": "Quelle est la bonne photo ?"
+   "prompt": "Quelle est la bonne photo ?"
   },
   {
    "id": "image>group",
    "given": "image",
    "find": "group",
    "mode": "single",
-   "prompt": "À quel groupe appartient-il ?"
+   "prompt": "À quel groupe appartient-il ?"
   },
   {
    "id": "name>group",
    "given": "name",
    "find": "group",
    "mode": "single",
-   "prompt": "À quel groupe appartient-il ?"
+   "prompt": "À quel groupe appartient-il ?"
   },
   {
    "id": "image<>name",
@@ -67,7 +67,7 @@
    "given": "group",
    "find": "name",
    "mode": "single",
-   "prompt": "Lesquels font partie de ce groupe ?",
+   "prompt": "Lesquels font partie de ce groupe ?",
    "unlock": {
     "after": [
      "image>group",
@@ -123,7 +123,7 @@
     "file": "Atlantic mobula lisbon.jpg"
    },
    "group": "Poissons",
-   "fact": "La raie est une cousine du requin : son squelette est en cartilage, pas en os.",
+   "fact": "La raie est une cousine du requin : son squelette est en cartilage, pas en os.",
    "wikidata": {
     "P225": [
      "Batomorphi"
@@ -252,7 +252,7 @@
     "file": "Gymnothorax meleagris head 1.jpg"
    },
    "group": "Poissons",
-   "fact": "La murène ouvre et ferme sans cesse la bouche : ce n'est pas pour menacer, c'est pour respirer.",
+   "fact": "La murène ouvre et ferme sans cesse la bouche : ce n'est pas pour menacer, c'est pour respirer.",
    "wikidata": {
     "P225": [
      "Muraenidae"
@@ -296,7 +296,7 @@
     "file": "Mola mola.jpg"
    },
    "group": "Poissons",
-   "fact": "Le poisson-lune est l'un des poissons osseux les plus lourds : il peut dépasser 2 tonnes.",
+   "fact": "Le poisson-lune est l'un des poissons osseux les plus lourds : il peut dépasser 2 tonnes.",
    "wikidata": {
     "P225": [
      "Mola mola"
@@ -317,7 +317,7 @@
     "file": "Scomber scombrus.jpg"
    },
    "group": "Poissons",
-   "fact": "Le maquereau n'a pas de vessie natatoire : il doit nager sans arrêt pour ne pas couler.",
+   "fact": "Le maquereau n'a pas de vessie natatoire : il doit nager sans arrêt pour ne pas couler.",
    "wikidata": {
     "P225": [
      "Scomber scombrus"
@@ -338,7 +338,7 @@
     "file": "Solea solea 1.jpg"
    },
    "group": "Poissons",
-   "fact": "La jeune sole a un œil de chaque côté ; en grandissant, un œil se déplace et les deux se retrouvent du même côté.",
+   "fact": "La jeune sole a un œil de chaque côté ; en grandissant, un œil se déplace et les deux se retrouvent du même côté.",
    "wikidata": {
     "P225": [
      "Solea solea"
@@ -424,7 +424,7 @@
     "file": "Quoy's parrotfish (Scarus quoyi) (26887272167).jpg"
    },
    "group": "Poissons",
-   "fact": "Le poisson-perroquet croque le corail ; ce qu'il rejette forme une partie du sable blanc des plages tropicales.",
+   "fact": "Le poisson-perroquet croque le corail ; ce qu'il rejette forme une partie du sable blanc des plages tropicales.",
    "wikidata": {
     "P225": [
      "Scaridae"
@@ -445,7 +445,7 @@
     "file": "Blue tang (Paracanthurus hepatus) 02.jpg"
    },
    "group": "Poissons",
-   "fact": "Il porte de chaque côté de la queue une lame tranchante comme un scalpel : d'où son nom.",
+   "fact": "Il porte de chaque côté de la queue une lame tranchante comme un scalpel : d'où son nom.",
    "wikidata": {
     "P225": [
      "Paracanthurus hepatus"
@@ -532,7 +532,7 @@
     "file": "Atlantic Cod, Atlantischer Kabeljau (Gadus morhua).jpg"
    },
    "group": "Poissons",
-   "fact": "Le cabillaud et la morue sont le même poisson : on dit « morue » quand il est salé et séché.",
+   "fact": "Le cabillaud et la morue sont le même poisson : on dit « morue » quand il est salé et séché.",
    "wikidata": {
     "P225": [
      "Gadus morhua"
@@ -598,7 +598,7 @@
     "file": "Lactoria cornuta SeaDonuts1.jpg"
    },
    "group": "Poissons",
-   "fact": "Il porte deux petites cornes sur la tête, comme une vache : c'est ce qui lui a donné son nom.",
+   "fact": "Il porte deux petites cornes sur la tête, comme une vache : c'est ce qui lui a donné son nom.",
    "wikidata": {
     "P225": [
      "Lactoria cornuta"
@@ -619,7 +619,7 @@
     "file": "Kofferfisch (Ostracion cubicus) 02.jpg"
    },
    "group": "Poissons",
-   "fact": "Son corps est enfermé dans une carapace rigide en forme de boîte : seules ses nageoires bougent quand il nage.",
+   "fact": "Son corps est enfermé dans une carapace rigide en forme de boîte : seules ses nageoires bougent quand il nage.",
    "wikidata": {
     "P225": [
      "Ostracion cubicus"
@@ -641,7 +641,7 @@
     "file": "Pez ángel emperador (Pomacanthus imperator), mar Rojo, Egipto, 2023-04-17, DD 104.jpg"
    },
    "group": "Poissons",
-   "fact": "Le jeune poisson-ange a des couleurs très différentes de l'adulte : on croirait deux poissons différents.",
+   "fact": "Le jeune poisson-ange a des couleurs très différentes de l'adulte : on croirait deux poissons différents.",
    "wikidata": {
     "P225": [
      "Pomacanthidae"
@@ -663,7 +663,7 @@
     "file": "Pterois volitans Manado-e edit.jpg"
    },
    "group": "Poissons",
-   "fact": "Ses longues nageoires en éventail cachent des épines venimeuses : mieux vaut ne pas le toucher.",
+   "fact": "Ses longues nageoires en éventail cachent des épines venimeuses : mieux vaut ne pas le toucher.",
    "wikidata": {
     "P225": [
      "Pterois volitans"
@@ -685,7 +685,7 @@
     "file": "Synanceia verrucosa Prague 2011 2.jpg"
    },
    "group": "Poissons",
-   "fact": "Immobile sur le fond, il ressemble à un caillou ; c'est l'un des poissons les plus venimeux du monde.",
+   "fact": "Immobile sur le fond, il ressemble à un caillou ; c'est l'un des poissons les plus venimeux du monde.",
    "wikidata": {
     "P225": [
      "Synanceia verrucosa"
@@ -729,7 +729,7 @@
     "file": "Cheilinus undulatus - R Vasconcellos - 582969181.jpeg"
    },
    "group": "Poissons",
-   "fact": "Il peut dépasser 2 mètres ; la bosse sur son front rappelle le chapeau de Napoléon.",
+   "fact": "Il peut dépasser 2 mètres ; la bosse sur son front rappelle le chapeau de Napoléon.",
    "wikidata": {
     "P225": [
      "Cheilinus undulatus"
@@ -750,7 +750,7 @@
     "file": "Leafy Seadragon Phycodurus eques 2500px PLW edit.jpg"
    },
    "group": "Poissons",
-   "fact": "Son corps est couvert de lambeaux qui ressemblent à des algues ; comme chez l'hippocampe, c'est le papa qui porte les œufs.",
+   "fact": "Son corps est couvert de lambeaux qui ressemblent à des algues ; comme chez l'hippocampe, c'est le papa qui porte les œufs.",
    "wikidata": {
     "P225": [
      "Phycodurus eques"
@@ -793,7 +793,7 @@
     "file": "PacificWhiteSidedDolphine.jpg"
    },
    "group": "Mammifères marins",
-   "fact": "Le dauphin respire de l'air par un évent sur le dessus de la tête : c'est un mammifère, pas un poisson.",
+   "fact": "Le dauphin respire de l'air par un évent sur le dessus de la tête : c'est un mammifère, pas un poisson.",
    "wikidata": {
     "P225": [
      "Delphinidae"
@@ -881,7 +881,7 @@
     "file": "Blanchon-idlm2006.jpg"
    },
    "group": "Mammifères marins",
-   "fact": "Sur terre, le phoque rampe sur le ventre : ses pattes arrière ne peuvent pas se replier sous son corps.",
+   "fact": "Sur terre, le phoque rampe sur le ventre : ses pattes arrière ne peuvent pas se replier sous son corps.",
    "wikidata": {
     "P225": [
      "Phocidae"
@@ -946,7 +946,7 @@
     "file": "Endangered Florida manatee (Trichechus manatus) (7636816484).jpg"
    },
    "group": "Mammifères marins",
-   "fact": "Le lamantin broute les herbes sous l'eau : on le surnomme « vache de mer ».",
+   "fact": "Le lamantin broute les herbes sous l'eau : on le surnomme « vache de mer ».",
    "wikidata": {
     "P225": [
      "Trichechus"
@@ -1119,7 +1119,7 @@
     "file": "Serpiente marina de hocico ancho (Laticauda colubrina), Anilao, Filipinas, 2023-08-23, DD 08.jpg"
    },
    "group": "Reptiles",
-   "fact": "Le serpent de mer respire de l'air mais peut rester longtemps sous l'eau ; certains respirent même un peu par la peau.",
+   "fact": "Le serpent de mer respire de l'air mais peut rester longtemps sous l'eau ; certains respirent même un peu par la peau.",
    "wikidata": {
     "P225": [
      "Hydrophiinae"
@@ -1140,7 +1140,7 @@
     "file": "Iguanamarina.jpg"
    },
    "group": "Reptiles",
-   "fact": "L'iguane marin des Galápagos est le seul lézard au monde qui se nourrit en mer : il broute les algues sous l'eau.",
+   "fact": "L'iguane marin des Galápagos est le seul lézard au monde qui se nourrit en mer : il broute les algues sous l'eau.",
    "wikidata": {
     "P225": [
      "Amblyrhynchus cristatus"
@@ -1162,7 +1162,7 @@
     "file": "Laurie's crocodile in the garden.jpg"
    },
    "group": "Reptiles",
-   "fact": "Le crocodile marin est le plus grand reptile vivant : il peut atteindre 6 mètres.",
+   "fact": "Le crocodile marin est le plus grand reptile vivant : il peut atteindre 6 mètres.",
    "wikidata": {
     "P225": [
      "Crocodylus porosus"
@@ -1207,7 +1207,7 @@
     "file": "Larus argentatus01.jpg"
    },
    "group": "Oiseaux marins",
-   "fact": "Le goéland, bien plus grand que la mouette, peut boire de l'eau de mer : des glandes près des yeux éliminent le sel.",
+   "fact": "Le goéland, bien plus grand que la mouette, peut boire de l'eau de mer : des glandes près des yeux éliminent le sel.",
    "wikidata": {
     "P225": [
      "Larus argentatus"
@@ -1295,7 +1295,7 @@
     "file": "Phalacrocorax aristotelis.jpg"
    },
    "group": "Oiseaux marins",
-   "fact": "Les plumes du cormoran ne sont pas imperméables : il les fait sécher au soleil, ailes déployées.",
+   "fact": "Les plumes du cormoran ne sont pas imperméables : il les fait sécher au soleil, ailes déployées.",
    "wikidata": {
     "P225": [
      "Phalacrocoracidae"
@@ -1362,7 +1362,7 @@
     "file": "Short tailed Albatross1.jpg"
    },
    "group": "Oiseaux marins",
-   "fact": "L'albatros hurleur a la plus grande envergure des oiseaux : plus de 3 mètres d'une aile à l'autre.",
+   "fact": "L'albatros hurleur a la plus grande envergure des oiseaux : plus de 3 mètres d'une aile à l'autre.",
    "wikidata": {
     "P225": [
      "Diomedeidae"
@@ -1470,7 +1470,7 @@
     "file": "KreeftbijDenOsse.jpg"
    },
    "group": "Crustacés",
-   "fact": "Vivant, le homard est bleu foncé ; il ne devient rouge qu'à la cuisson.",
+   "fact": "Vivant, le homard est bleu foncé ; il ne devient rouge qu'à la cuisson.",
    "wikidata": {
     "P225": [
      "Homarus"
@@ -1664,7 +1664,7 @@
     "file": "Calamar de arrecifes (Sepioteuthis lessoniana), Nosy Iranja, Madagascar, 2025-09-17, DD 134.jpg"
    },
    "group": "Mollusques",
-   "fact": "Le calmar colossal a les plus grands yeux du monde animal : environ 27 cm de diamètre.",
+   "fact": "Le calmar colossal a les plus grands yeux du monde animal : environ 27 cm de diamètre.",
    "wikidata": {
     "P225": [
      "Teuthida"
@@ -2004,7 +2004,7 @@
     "file": "Brain coral.jpg"
    },
    "group": "Cnidaires",
-   "fact": "Le corail est un animal : un récif est formé de milliers de minuscules polypes.",
+   "fact": "Le corail est un animal : un récif est formé de milliers de minuscules polypes.",
    "wikidata": {
     "P225": [
      "Scleractinia"
@@ -2047,7 +2047,7 @@
     "file": "Portuguese Man-O-War (Physalia physalis).jpg"
    },
    "group": "Cnidaires",
-   "fact": "La physalie n'est pas une méduse mais une colonie d'organismes ; ses filaments très urticants dépassent souvent 10 mètres.",
+   "fact": "La physalie n'est pas une méduse mais une colonie d'organismes ; ses filaments très urticants dépassent souvent 10 mètres.",
    "wikidata": {
     "P225": [
      "Physalia physalis"
@@ -2089,7 +2089,7 @@
     "file": "Vaasspons2.jpg"
    },
    "group": "Éponges",
-   "fact": "L'éponge est l'un des animaux les plus simples : elle n'a ni bouche, ni muscles, ni organes.",
+   "fact": "L'éponge est l'un des animaux les plus simples : elle n'a ni bouche, ni muscles, ni organes.",
    "wikidata": {
     "P225": [
      "Porifera"

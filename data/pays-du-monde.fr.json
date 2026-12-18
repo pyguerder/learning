@@ -36,49 +36,49 @@
    "given": "flag",
    "find": "name",
    "mode": "single",
-   "prompt": "À quel pays appartient ce drapeau ?"
+   "prompt": "À quel pays appartient ce drapeau ?"
   },
   {
    "id": "silhouette>name",
    "given": "silhouette",
    "find": "name",
    "mode": "single",
-   "prompt": "Quel est ce pays ?"
+   "prompt": "Quel est ce pays ?"
   },
   {
    "id": "name>flag",
    "given": "name",
    "find": "flag",
    "mode": "single",
-   "prompt": "Quel est le drapeau de ce pays ?"
+   "prompt": "Quel est le drapeau de ce pays ?"
   },
   {
    "id": "name>silhouette",
    "given": "name",
    "find": "silhouette",
    "mode": "single",
-   "prompt": "Quelle est la forme de ce pays ?"
+   "prompt": "Quelle est la forme de ce pays ?"
   },
   {
    "id": "name>capital",
    "given": "name",
    "find": "capital",
    "mode": "single",
-   "prompt": "Quelle est la capitale de ce pays ?"
+   "prompt": "Quelle est la capitale de ce pays ?"
   },
   {
    "id": "capital>name",
    "given": "capital",
    "find": "name",
    "mode": "single",
-   "prompt": "De quel pays est-ce la capitale ?"
+   "prompt": "De quel pays est-ce la capitale ?"
   },
   {
    "id": "silhouette>capital",
    "given": "silhouette",
    "find": "capital",
    "mode": "single",
-   "prompt": "Quelle est la capitale de ce pays ?",
+   "prompt": "Quelle est la capitale de ce pays ?",
    "unlock": {
     "after": [
      "name>capital",
@@ -92,7 +92,7 @@
    "given": "capital",
    "find": "flag",
    "mode": "single",
-   "prompt": "Quel est le drapeau du pays de cette capitale ?",
+   "prompt": "Quel est le drapeau du pays de cette capitale ?",
    "unlock": {
     "after": [
      "name>capital",
@@ -106,7 +106,7 @@
    "given": "name",
    "find": "region",
    "mode": "single",
-   "prompt": "Dans quelle région du monde se trouve ce pays ?"
+   "prompt": "Dans quelle région du monde se trouve ce pays ?"
   },
   {
    "id": "flag<>name",

@@ -9,8 +9,14 @@ Available datasets:
 | Dataset | File | Contents |
 |---|---|---|
 | Pays du monde (countries of the world) | `data/pays-du-monde.fr.json` | 197 countries: name, flag, silhouette, capital, region |
-| Conjugaison (conjugation, CE1-CE2) | `data/conjugaison-ce1-ce2.fr.json` | 15 verbs (être, avoir, -er verbs, frequent irregular verbs) × présent, futur, imparfait, passé composé × 6 persons: sentence to complete, infinitive, tense |
-| Grammaire (grammar, CE1-CE2) | `data/grammaire-ce1-ce2.fr.json` | Grammatical homophones (a/à, et/est, son/sont, then on/ont, ou/où, ces/ses), adjective agreement, parts of speech, noun plurals |
+| Conjugaison CE1 (conjugation) | `data/conjugaison-ce1.fr.json` | 15 verbs (être, avoir, -er verbs, frequent irregular verbs) × présent, futur × 6 persons: sentence to complete, infinitive, tense |
+| Conjugaison CE2 (conjugation) | `data/conjugaison-ce2.fr.json` | Same 15 verbs × présent, futur, imparfait, passé composé × 6 persons |
+| Conjugaison CM1 (conjugation) | `data/conjugaison-cm1.fr.json` | 20 verbs (adds commencer, 2nd group finir/choisir, mettre, savoir) × CE2 tenses + passé simple (3rd persons); verb group |
+| Conjugaison CM2 (conjugation) | `data/conjugaison-cm2.fr.json` | Same 20 verbs × futur, imparfait, passé simple (3rd persons), passé composé, plus-que-parfait, conditionnel présent, impératif présent |
+| Grammaire CE1 (grammar) | `data/grammaire-ce1.fr.json` | Homophones a/à, et/est, son/sont, regular adjective agreement, parts of speech, noun plurals (-s, -x, unchanged) |
+| Grammaire CE2 (grammar) | `data/grammaire-ce2.fr.json` | CE1 notions, plus on/ont, ou/où, ces/ses, irregular adjectives, plurals in -al and -ou |
+| Grammaire CM1 (grammar) | `data/grammaire-cm1.fr.json` | Homophones (ce/se, c'est/s'est, mes/mais, leur/leurs, la/l'a/là, peu/peut/peux), -é/-er/-ez/-ait, subject-verb agreement, parts of speech (adverb, preposition, conjunction), functions, sentence types |
+| Grammaire CM2 (grammar) | `data/grammaire-cm2.fr.json` | Homophones (quelle/qu'elle, ni/n'y, sans/s'en, dans/d'en), futur vs conditionnel, past participle with être, functions, kinds of adverbials, noun phrase expansions, simple/complex sentences |
 | Vie marine (simple) (marine life) | `data/vie-marine-simple.fr.json` | 99 marine living things (animals, algae and plants) in 12 groups: name, photo, group, « Le savais-tu ? » (did you know?) |
 | Biologie marine (marine biology, diving course) | `data/biologie-marine.fr.json` | 15 groups (criterion, diving sign), their sub-groups and species (vernacular name, alias, photo); species lists provided by the author |
 
@@ -207,8 +213,9 @@ Commons. Each image stores its URL and credits.
 | Command | Purpose |
 |---|---|
 | `python3 tools/build_countries.py` | Regenerates the « Pays du monde » dataset from Wikidata and Commons (`--skip-silhouettes` to avoid re-downloading existing outlines) |
-| `python3 tools/build_conjugaison.py` | Regenerates « Conjugaison »: conjugation tables, sentences and reminders written by hand in the script (no external source) |
-| `python3 tools/build_grammaire.py` | Regenerates « Grammaire »: homophone sentences, adjectives, parts of speech and plurals written by hand in the script |
+| `python3 tools/build_conjugaison.py` | Regenerates « Conjugaison » CE1, CE2, CM1 and CM2: conjugation tables, sentences and reminders written by hand in the script (no external source) |
+| `python3 tools/build_grammaire.py` | Regenerates « Grammaire » CE1 and CE2: homophone sentences, adjectives, parts of speech and plurals written by hand in the script |
+| `python3 tools/build_grammaire_cm.py` | Regenerates « Grammaire » CM1 and CM2: homophones, verb endings, agreements, parts of speech, functions and sentence structure, written by hand in the script |
 | `python3 tools/build_marine_simple.py` | Regenerates « Vie marine »: list of items, groups and « Le savais-tu ? » in the script; Wikidata P18 photo or a hand-picked Commons file (`IMAGE_OVERRIDES`); no images copied into the repository |
 | `python3 tools/build_biologie_marine.py` | Regenerates « Biologie marine »: groups (criterion, how to make the sign), sub-groups and species written in the script; species photo from Wikidata P18 or a Commons file; sign images from `data/images/signes/<group-slug>.*` |
 | `python3 tools/check_datasets.py` | Check: structure, licenses, dead URLs, missing local files, changed Wikidata values (`--no-urls`, `--no-wikidata`, or a dataset id to target one) |

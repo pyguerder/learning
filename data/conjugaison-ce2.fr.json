@@ -1,7 +1,7 @@
 {
- "id": "conjugaison-ce1-ce2",
- "title": "Conjugaison",
- "description": "Présent, futur, imparfait et passé composé (CE1-CE2).",
+ "id": "conjugaison-ce2",
+ "title": "Conjugaison CE2",
+ "description": "Présent, futur, imparfait et passé composé (CE2).",
  "language": "fr",
  "itemLabel": "forme",
  "attributes": {
@@ -55,7 +55,7 @@
    "given": "conjugated",
    "find": "infinitive",
    "mode": "single",
-   "prompt": "Quel est l'infinitif de ce verbe ?"
+   "prompt": "Quel est l'infinitif de ce verbe ?"
   },
   {
    "id": "sentence>form:futur",
@@ -134,7 +134,7 @@
    "given": "conjugated",
    "find": "tense",
    "mode": "single",
-   "prompt": "À quel temps est ce verbe ?",
+   "prompt": "À quel temps est ce verbe ?",
    "unlock": {
     "after": [
      "sentence>form:present",
@@ -154,7 +154,7 @@
    "infinitive": "être",
    "tense": "présent",
    "table": "être au présent",
-   "reminder": "être au présent : je suis, tu es, il est, nous sommes, vous êtes, ils sont."
+   "reminder": "être au présent : je suis, tu es, il est, nous sommes, vous êtes, ils sont."
   },
   {
    "id": "etre-present-2s",
@@ -164,7 +164,7 @@
    "infinitive": "être",
    "tense": "présent",
    "table": "être au présent",
-   "reminder": "être au présent : je suis, tu es, il est, nous sommes, vous êtes, ils sont."
+   "reminder": "être au présent : je suis, tu es, il est, nous sommes, vous êtes, ils sont."
   },
   {
    "id": "etre-present-3s",
@@ -174,7 +174,7 @@
    "infinitive": "être",
    "tense": "présent",
    "table": "être au présent",
-   "reminder": "être au présent : je suis, tu es, il est, nous sommes, vous êtes, ils sont."
+   "reminder": "être au présent : je suis, tu es, il est, nous sommes, vous êtes, ils sont."
   },
   {
    "id": "etre-present-1p",
@@ -184,7 +184,7 @@
    "infinitive": "être",
    "tense": "présent",
    "table": "être au présent",
-   "reminder": "être au présent : je suis, tu es, il est, nous sommes, vous êtes, ils sont."
+   "reminder": "être au présent : je suis, tu es, il est, nous sommes, vous êtes, ils sont."
   },
   {
    "id": "etre-present-2p",
@@ -194,7 +194,7 @@
    "infinitive": "être",
    "tense": "présent",
    "table": "être au présent",
-   "reminder": "être au présent : je suis, tu es, il est, nous sommes, vous êtes, ils sont."
+   "reminder": "être au présent : je suis, tu es, il est, nous sommes, vous êtes, ils sont."
   },
   {
    "id": "etre-present-3p",
@@ -204,7 +204,7 @@
    "infinitive": "être",
    "tense": "présent",
    "table": "être au présent",
-   "reminder": "être au présent : je suis, tu es, il est, nous sommes, vous êtes, ils sont."
+   "reminder": "être au présent : je suis, tu es, il est, nous sommes, vous êtes, ils sont."
   },
   {
    "id": "etre-futur-1s",
@@ -214,7 +214,7 @@
    "infinitive": "être",
    "tense": "futur",
    "table": "être au futur",
-   "reminder": "être au futur : je serai, tu seras, il sera, nous serons, vous serez, ils seront."
+   "reminder": "être au futur : je serai, tu seras, il sera, nous serons, vous serez, ils seront."
   },
   {
    "id": "etre-futur-2s",
@@ -224,7 +224,7 @@
    "infinitive": "être",
    "tense": "futur",
    "table": "être au futur",
-   "reminder": "être au futur : je serai, tu seras, il sera, nous serons, vous serez, ils seront."
+   "reminder": "être au futur : je serai, tu seras, il sera, nous serons, vous serez, ils seront."
   },
   {
    "id": "etre-futur-3s",
@@ -234,7 +234,7 @@
    "infinitive": "être",
    "tense": "futur",
    "table": "être au futur",
-   "reminder": "être au futur : je serai, tu seras, il sera, nous serons, vous serez, ils seront."
+   "reminder": "être au futur : je serai, tu seras, il sera, nous serons, vous serez, ils seront."
   },
   {
    "id": "etre-futur-1p",
@@ -244,7 +244,7 @@
    "infinitive": "être",
    "tense": "futur",
    "table": "être au futur",
-   "reminder": "être au futur : je serai, tu seras, il sera, nous serons, vous serez, ils seront."
+   "reminder": "être au futur : je serai, tu seras, il sera, nous serons, vous serez, ils seront."
   },
   {
    "id": "etre-futur-2p",
@@ -254,7 +254,7 @@
    "infinitive": "être",
    "tense": "futur",
    "table": "être au futur",
-   "reminder": "être au futur : je serai, tu seras, il sera, nous serons, vous serez, ils seront."
+   "reminder": "être au futur : je serai, tu seras, il sera, nous serons, vous serez, ils seront."
   },
   {
    "id": "etre-futur-3p",
@@ -264,7 +264,7 @@
    "infinitive": "être",
    "tense": "futur",
    "table": "être au futur",
-   "reminder": "être au futur : je serai, tu seras, il sera, nous serons, vous serez, ils seront."
+   "reminder": "être au futur : je serai, tu seras, il sera, nous serons, vous serez, ils seront."
   },
   {
    "id": "etre-imparfait-1s",
@@ -274,7 +274,7 @@
    "infinitive": "être",
    "tense": "imparfait",
    "table": "être à l'imparfait",
-   "reminder": "être à l'imparfait : j'étais, tu étais, il était, nous étions, vous étiez, ils étaient."
+   "reminder": "être à l'imparfait : j'étais, tu étais, il était, nous étions, vous étiez, ils étaient."
   },
   {
    "id": "etre-imparfait-2s",
@@ -284,7 +284,7 @@
    "infinitive": "être",
    "tense": "imparfait",
    "table": "être à l'imparfait",
-   "reminder": "être à l'imparfait : j'étais, tu étais, il était, nous étions, vous étiez, ils étaient."
+   "reminder": "être à l'imparfait : j'étais, tu étais, il était, nous étions, vous étiez, ils étaient."
   },
   {
    "id": "etre-imparfait-3s",
@@ -294,7 +294,7 @@
    "infinitive": "être",
    "tense": "imparfait",
    "table": "être à l'imparfait",
-   "reminder": "être à l'imparfait : j'étais, tu étais, il était, nous étions, vous étiez, ils étaient."
+   "reminder": "être à l'imparfait : j'étais, tu étais, il était, nous étions, vous étiez, ils étaient."
   },
   {
    "id": "etre-imparfait-1p",
@@ -304,7 +304,7 @@
    "infinitive": "être",
    "tense": "imparfait",
    "table": "être à l'imparfait",
-   "reminder": "être à l'imparfait : j'étais, tu étais, il était, nous étions, vous étiez, ils étaient."
+   "reminder": "être à l'imparfait : j'étais, tu étais, il était, nous étions, vous étiez, ils étaient."
   },
   {
    "id": "etre-imparfait-2p",
@@ -314,7 +314,7 @@
    "infinitive": "être",
    "tense": "imparfait",
    "table": "être à l'imparfait",
-   "reminder": "être à l'imparfait : j'étais, tu étais, il était, nous étions, vous étiez, ils étaient."
+   "reminder": "être à l'imparfait : j'étais, tu étais, il était, nous étions, vous étiez, ils étaient."
   },
   {
    "id": "etre-imparfait-3p",
@@ -324,7 +324,7 @@
    "infinitive": "être",
    "tense": "imparfait",
    "table": "être à l'imparfait",
-   "reminder": "être à l'imparfait : j'étais, tu étais, il était, nous étions, vous étiez, ils étaient."
+   "reminder": "être à l'imparfait : j'étais, tu étais, il était, nous étions, vous étiez, ils étaient."
   },
   {
    "id": "etre-passe-compose-1s",
@@ -334,7 +334,7 @@
    "infinitive": "être",
    "tense": "passé composé",
    "table": "être au passé composé",
-   "reminder": "être au passé composé : j'ai été, tu as été, il a été, nous avons été, vous avez été, ils ont été."
+   "reminder": "être au passé composé : j'ai été, tu as été, il a été, nous avons été, vous avez été, ils ont été."
   },
   {
    "id": "etre-passe-compose-2s",
@@ -344,7 +344,7 @@
    "infinitive": "être",
    "tense": "passé composé",
    "table": "être au passé composé",
-   "reminder": "être au passé composé : j'ai été, tu as été, il a été, nous avons été, vous avez été, ils ont été."
+   "reminder": "être au passé composé : j'ai été, tu as été, il a été, nous avons été, vous avez été, ils ont été."
   },
   {
    "id": "etre-passe-compose-3s",
@@ -354,7 +354,7 @@
    "infinitive": "être",
    "tense": "passé composé",
    "table": "être au passé composé",
-   "reminder": "être au passé composé : j'ai été, tu as été, il a été, nous avons été, vous avez été, ils ont été."
+   "reminder": "être au passé composé : j'ai été, tu as été, il a été, nous avons été, vous avez été, ils ont été."
   },
   {
    "id": "etre-passe-compose-1p",
@@ -364,7 +364,7 @@
    "infinitive": "être",
    "tense": "passé composé",
    "table": "être au passé composé",
-   "reminder": "être au passé composé : j'ai été, tu as été, il a été, nous avons été, vous avez été, ils ont été."
+   "reminder": "être au passé composé : j'ai été, tu as été, il a été, nous avons été, vous avez été, ils ont été."
   },
   {
    "id": "etre-passe-compose-2p",
@@ -374,7 +374,7 @@
    "infinitive": "être",
    "tense": "passé composé",
    "table": "être au passé composé",
-   "reminder": "être au passé composé : j'ai été, tu as été, il a été, nous avons été, vous avez été, ils ont été."
+   "reminder": "être au passé composé : j'ai été, tu as été, il a été, nous avons été, vous avez été, ils ont été."
   },
   {
    "id": "etre-passe-compose-3p",
@@ -384,7 +384,7 @@
    "infinitive": "être",
    "tense": "passé composé",
    "table": "être au passé composé",
-   "reminder": "être au passé composé : j'ai été, tu as été, il a été, nous avons été, vous avez été, ils ont été."
+   "reminder": "être au passé composé : j'ai été, tu as été, il a été, nous avons été, vous avez été, ils ont été."
   },
   {
    "id": "avoir-present-1s",
@@ -394,7 +394,7 @@
    "infinitive": "avoir",
    "tense": "présent",
    "table": "avoir au présent",
-   "reminder": "avoir au présent : j'ai, tu as, il a, nous avons, vous avez, ils ont."
+   "reminder": "avoir au présent : j'ai, tu as, il a, nous avons, vous avez, ils ont."
   },
   {
    "id": "avoir-present-2s",
@@ -404,7 +404,7 @@
    "infinitive": "avoir",
    "tense": "présent",
    "table": "avoir au présent",
-   "reminder": "avoir au présent : j'ai, tu as, il a, nous avons, vous avez, ils ont."
+   "reminder": "avoir au présent : j'ai, tu as, il a, nous avons, vous avez, ils ont."
   },
   {
    "id": "avoir-present-3s",
@@ -414,7 +414,7 @@
    "infinitive": "avoir",
    "tense": "présent",
    "table": "avoir au présent",
-   "reminder": "avoir au présent : j'ai, tu as, il a, nous avons, vous avez, ils ont."
+   "reminder": "avoir au présent : j'ai, tu as, il a, nous avons, vous avez, ils ont."
   },
   {
    "id": "avoir-present-1p",
@@ -424,7 +424,7 @@
    "infinitive": "avoir",
    "tense": "présent",
    "table": "avoir au présent",
-   "reminder": "avoir au présent : j'ai, tu as, il a, nous avons, vous avez, ils ont."
+   "reminder": "avoir au présent : j'ai, tu as, il a, nous avons, vous avez, ils ont."
   },
   {
    "id": "avoir-present-2p",
@@ -434,7 +434,7 @@
    "infinitive": "avoir",
    "tense": "présent",
    "table": "avoir au présent",
-   "reminder": "avoir au présent : j'ai, tu as, il a, nous avons, vous avez, ils ont."
+   "reminder": "avoir au présent : j'ai, tu as, il a, nous avons, vous avez, ils ont."
   },
   {
    "id": "avoir-present-3p",
@@ -444,7 +444,7 @@
    "infinitive": "avoir",
    "tense": "présent",
    "table": "avoir au présent",
-   "reminder": "avoir au présent : j'ai, tu as, il a, nous avons, vous avez, ils ont."
+   "reminder": "avoir au présent : j'ai, tu as, il a, nous avons, vous avez, ils ont."
   },
   {
    "id": "avoir-futur-1s",
@@ -454,7 +454,7 @@
    "infinitive": "avoir",
    "tense": "futur",
    "table": "avoir au futur",
-   "reminder": "avoir au futur : j'aurai, tu auras, il aura, nous aurons, vous aurez, ils auront."
+   "reminder": "avoir au futur : j'aurai, tu auras, il aura, nous aurons, vous aurez, ils auront."
   },
   {
    "id": "avoir-futur-2s",
@@ -464,7 +464,7 @@
    "infinitive": "avoir",
    "tense": "futur",
    "table": "avoir au futur",
-   "reminder": "avoir au futur : j'aurai, tu auras, il aura, nous aurons, vous aurez, ils auront."
+   "reminder": "avoir au futur : j'aurai, tu auras, il aura, nous aurons, vous aurez, ils auront."
   },
   {
    "id": "avoir-futur-3s",
@@ -474,7 +474,7 @@
    "infinitive": "avoir",
    "tense": "futur",
    "table": "avoir au futur",
-   "reminder": "avoir au futur : j'aurai, tu auras, il aura, nous aurons, vous aurez, ils auront."
+   "reminder": "avoir au futur : j'aurai, tu auras, il aura, nous aurons, vous aurez, ils auront."
   },
   {
    "id": "avoir-futur-1p",
@@ -484,7 +484,7 @@
    "infinitive": "avoir",
    "tense": "futur",
    "table": "avoir au futur",
-   "reminder": "avoir au futur : j'aurai, tu auras, il aura, nous aurons, vous aurez, ils auront."
+   "reminder": "avoir au futur : j'aurai, tu auras, il aura, nous aurons, vous aurez, ils auront."
   },
   {
    "id": "avoir-futur-2p",
@@ -494,7 +494,7 @@
    "infinitive": "avoir",
    "tense": "futur",
    "table": "avoir au futur",
-   "reminder": "avoir au futur : j'aurai, tu auras, il aura, nous aurons, vous aurez, ils auront."
+   "reminder": "avoir au futur : j'aurai, tu auras, il aura, nous aurons, vous aurez, ils auront."
   },
   {
    "id": "avoir-futur-3p",
@@ -504,7 +504,7 @@
    "infinitive": "avoir",
    "tense": "futur",
    "table": "avoir au futur",
-   "reminder": "avoir au futur : j'aurai, tu auras, il aura, nous aurons, vous aurez, ils auront."
+   "reminder": "avoir au futur : j'aurai, tu auras, il aura, nous aurons, vous aurez, ils auront."
   },
   {
    "id": "avoir-imparfait-1s",
@@ -514,7 +514,7 @@
    "infinitive": "avoir",
    "tense": "imparfait",
    "table": "avoir à l'imparfait",
-   "reminder": "avoir à l'imparfait : j'avais, tu avais, il avait, nous avions, vous aviez, ils avaient."
+   "reminder": "avoir à l'imparfait : j'avais, tu avais, il avait, nous avions, vous aviez, ils avaient."
   },
   {
    "id": "avoir-imparfait-2s",
@@ -524,7 +524,7 @@
    "infinitive": "avoir",
    "tense": "imparfait",
    "table": "avoir à l'imparfait",
-   "reminder": "avoir à l'imparfait : j'avais, tu avais, il avait, nous avions, vous aviez, ils avaient."
+   "reminder": "avoir à l'imparfait : j'avais, tu avais, il avait, nous avions, vous aviez, ils avaient."
   },
   {
    "id": "avoir-imparfait-3s",
@@ -534,7 +534,7 @@
    "infinitive": "avoir",
    "tense": "imparfait",
    "table": "avoir à l'imparfait",
-   "reminder": "avoir à l'imparfait : j'avais, tu avais, il avait, nous avions, vous aviez, ils avaient."
+   "reminder": "avoir à l'imparfait : j'avais, tu avais, il avait, nous avions, vous aviez, ils avaient."
   },
   {
    "id": "avoir-imparfait-1p",
@@ -544,7 +544,7 @@
    "infinitive": "avoir",
    "tense": "imparfait",
    "table": "avoir à l'imparfait",
-   "reminder": "avoir à l'imparfait : j'avais, tu avais, il avait, nous avions, vous aviez, ils avaient."
+   "reminder": "avoir à l'imparfait : j'avais, tu avais, il avait, nous avions, vous aviez, ils avaient."
   },
   {
    "id": "avoir-imparfait-2p",
@@ -554,7 +554,7 @@
    "infinitive": "avoir",
    "tense": "imparfait",
    "table": "avoir à l'imparfait",
-   "reminder": "avoir à l'imparfait : j'avais, tu avais, il avait, nous avions, vous aviez, ils avaient."
+   "reminder": "avoir à l'imparfait : j'avais, tu avais, il avait, nous avions, vous aviez, ils avaient."
   },
   {
    "id": "avoir-imparfait-3p",
@@ -564,7 +564,7 @@
    "infinitive": "avoir",
    "tense": "imparfait",
    "table": "avoir à l'imparfait",
-   "reminder": "avoir à l'imparfait : j'avais, tu avais, il avait, nous avions, vous aviez, ils avaient."
+   "reminder": "avoir à l'imparfait : j'avais, tu avais, il avait, nous avions, vous aviez, ils avaient."
   },
   {
    "id": "avoir-passe-compose-1s",
@@ -574,7 +574,7 @@
    "infinitive": "avoir",
    "tense": "passé composé",
    "table": "avoir au passé composé",
-   "reminder": "avoir au passé composé : j'ai eu, tu as eu, il a eu, nous avons eu, vous avez eu, ils ont eu."
+   "reminder": "avoir au passé composé : j'ai eu, tu as eu, il a eu, nous avons eu, vous avez eu, ils ont eu."
   },
   {
    "id": "avoir-passe-compose-2s",
@@ -584,7 +584,7 @@
    "infinitive": "avoir",
    "tense": "passé composé",
    "table": "avoir au passé composé",
-   "reminder": "avoir au passé composé : j'ai eu, tu as eu, il a eu, nous avons eu, vous avez eu, ils ont eu."
+   "reminder": "avoir au passé composé : j'ai eu, tu as eu, il a eu, nous avons eu, vous avez eu, ils ont eu."
   },
   {
    "id": "avoir-passe-compose-3s",
@@ -594,7 +594,7 @@
    "infinitive": "avoir",
    "tense": "passé composé",
    "table": "avoir au passé composé",
-   "reminder": "avoir au passé composé : j'ai eu, tu as eu, il a eu, nous avons eu, vous avez eu, ils ont eu."
+   "reminder": "avoir au passé composé : j'ai eu, tu as eu, il a eu, nous avons eu, vous avez eu, ils ont eu."
   },
   {
    "id": "avoir-passe-compose-1p",
@@ -604,7 +604,7 @@
    "infinitive": "avoir",
    "tense": "passé composé",
    "table": "avoir au passé composé",
-   "reminder": "avoir au passé composé : j'ai eu, tu as eu, il a eu, nous avons eu, vous avez eu, ils ont eu."
+   "reminder": "avoir au passé composé : j'ai eu, tu as eu, il a eu, nous avons eu, vous avez eu, ils ont eu."
   },
   {
    "id": "avoir-passe-compose-2p",
@@ -614,7 +614,7 @@
    "infinitive": "avoir",
    "tense": "passé composé",
    "table": "avoir au passé composé",
-   "reminder": "avoir au passé composé : j'ai eu, tu as eu, il a eu, nous avons eu, vous avez eu, ils ont eu."
+   "reminder": "avoir au passé composé : j'ai eu, tu as eu, il a eu, nous avons eu, vous avez eu, ils ont eu."
   },
   {
    "id": "avoir-passe-compose-3p",
@@ -624,7 +624,7 @@
    "infinitive": "avoir",
    "tense": "passé composé",
    "table": "avoir au passé composé",
-   "reminder": "avoir au passé composé : j'ai eu, tu as eu, il a eu, nous avons eu, vous avez eu, ils ont eu."
+   "reminder": "avoir au passé composé : j'ai eu, tu as eu, il a eu, nous avons eu, vous avez eu, ils ont eu."
   },
   {
    "id": "chanter-present-1s",
@@ -634,7 +634,7 @@
    "infinitive": "chanter",
    "tense": "présent",
    "table": "chanter au présent",
-   "reminder": "chanter au présent : je chante, tu chantes, il chante, nous chantons, vous chantez, ils chantent."
+   "reminder": "chanter au présent : je chante, tu chantes, il chante, nous chantons, vous chantez, ils chantent."
   },
   {
    "id": "chanter-present-2s",
@@ -644,7 +644,7 @@
    "infinitive": "chanter",
    "tense": "présent",
    "table": "chanter au présent",
-   "reminder": "chanter au présent : je chante, tu chantes, il chante, nous chantons, vous chantez, ils chantent."
+   "reminder": "chanter au présent : je chante, tu chantes, il chante, nous chantons, vous chantez, ils chantent."
   },
   {
    "id": "chanter-present-3s",
@@ -654,7 +654,7 @@
    "infinitive": "chanter",
    "tense": "présent",
    "table": "chanter au présent",
-   "reminder": "chanter au présent : je chante, tu chantes, il chante, nous chantons, vous chantez, ils chantent."
+   "reminder": "chanter au présent : je chante, tu chantes, il chante, nous chantons, vous chantez, ils chantent."
   },
   {
    "id": "chanter-present-1p",
@@ -664,7 +664,7 @@
    "infinitive": "chanter",
    "tense": "présent",
    "table": "chanter au présent",
-   "reminder": "chanter au présent : je chante, tu chantes, il chante, nous chantons, vous chantez, ils chantent."
+   "reminder": "chanter au présent : je chante, tu chantes, il chante, nous chantons, vous chantez, ils chantent."
   },
   {
    "id": "chanter-present-2p",
@@ -674,7 +674,7 @@
    "infinitive": "chanter",
    "tense": "présent",
    "table": "chanter au présent",
-   "reminder": "chanter au présent : je chante, tu chantes, il chante, nous chantons, vous chantez, ils chantent."
+   "reminder": "chanter au présent : je chante, tu chantes, il chante, nous chantons, vous chantez, ils chantent."
   },
   {
    "id": "chanter-present-3p",
@@ -684,7 +684,7 @@
    "infinitive": "chanter",
    "tense": "présent",
    "table": "chanter au présent",
-   "reminder": "chanter au présent : je chante, tu chantes, il chante, nous chantons, vous chantez, ils chantent."
+   "reminder": "chanter au présent : je chante, tu chantes, il chante, nous chantons, vous chantez, ils chantent."
   },
   {
    "id": "chanter-futur-1s",
@@ -694,7 +694,7 @@
    "infinitive": "chanter",
    "tense": "futur",
    "table": "chanter au futur",
-   "reminder": "chanter au futur : je chanterai, tu chanteras, il chantera, nous chanterons, vous chanterez, ils chanteront."
+   "reminder": "chanter au futur : je chanterai, tu chanteras, il chantera, nous chanterons, vous chanterez, ils chanteront."
   },
   {
    "id": "chanter-futur-2s",
@@ -704,7 +704,7 @@
    "infinitive": "chanter",
    "tense": "futur",
    "table": "chanter au futur",
-   "reminder": "chanter au futur : je chanterai, tu chanteras, il chantera, nous chanterons, vous chanterez, ils chanteront."
+   "reminder": "chanter au futur : je chanterai, tu chanteras, il chantera, nous chanterons, vous chanterez, ils chanteront."
   },
   {
    "id": "chanter-futur-3s",
@@ -714,7 +714,7 @@
    "infinitive": "chanter",
    "tense": "futur",
    "table": "chanter au futur",
-   "reminder": "chanter au futur : je chanterai, tu chanteras, il chantera, nous chanterons, vous chanterez, ils chanteront."
+   "reminder": "chanter au futur : je chanterai, tu chanteras, il chantera, nous chanterons, vous chanterez, ils chanteront."
   },
   {
    "id": "chanter-futur-1p",
@@ -724,7 +724,7 @@
    "infinitive": "chanter",
    "tense": "futur",
    "table": "chanter au futur",
-   "reminder": "chanter au futur : je chanterai, tu chanteras, il chantera, nous chanterons, vous chanterez, ils chanteront."
+   "reminder": "chanter au futur : je chanterai, tu chanteras, il chantera, nous chanterons, vous chanterez, ils chanteront."
   },
   {
    "id": "chanter-futur-2p",
@@ -734,7 +734,7 @@
    "infinitive": "chanter",
    "tense": "futur",
    "table": "chanter au futur",
-   "reminder": "chanter au futur : je chanterai, tu chanteras, il chantera, nous chanterons, vous chanterez, ils chanteront."
+   "reminder": "chanter au futur : je chanterai, tu chanteras, il chantera, nous chanterons, vous chanterez, ils chanteront."
   },
   {
    "id": "chanter-futur-3p",
@@ -744,7 +744,7 @@
    "infinitive": "chanter",
    "tense": "futur",
    "table": "chanter au futur",
-   "reminder": "chanter au futur : je chanterai, tu chanteras, il chantera, nous chanterons, vous chanterez, ils chanteront."
+   "reminder": "chanter au futur : je chanterai, tu chanteras, il chantera, nous chanterons, vous chanterez, ils chanteront."
   },
   {
    "id": "chanter-imparfait-1s",
@@ -754,7 +754,7 @@
    "infinitive": "chanter",
    "tense": "imparfait",
    "table": "chanter à l'imparfait",
-   "reminder": "chanter à l'imparfait : je chantais, tu chantais, il chantait, nous chantions, vous chantiez, ils chantaient."
+   "reminder": "chanter à l'imparfait : je chantais, tu chantais, il chantait, nous chantions, vous chantiez, ils chantaient."
   },
   {
    "id": "chanter-imparfait-2s",
@@ -764,7 +764,7 @@
    "infinitive": "chanter",
    "tense": "imparfait",
    "table": "chanter à l'imparfait",
-   "reminder": "chanter à l'imparfait : je chantais, tu chantais, il chantait, nous chantions, vous chantiez, ils chantaient."
+   "reminder": "chanter à l'imparfait : je chantais, tu chantais, il chantait, nous chantions, vous chantiez, ils chantaient."
   },
   {
    "id": "chanter-imparfait-3s",
@@ -774,7 +774,7 @@
    "infinitive": "chanter",
    "tense": "imparfait",
    "table": "chanter à l'imparfait",
-   "reminder": "chanter à l'imparfait : je chantais, tu chantais, il chantait, nous chantions, vous chantiez, ils chantaient."
+   "reminder": "chanter à l'imparfait : je chantais, tu chantais, il chantait, nous chantions, vous chantiez, ils chantaient."
   },
   {
    "id": "chanter-imparfait-1p",
@@ -784,7 +784,7 @@
    "infinitive": "chanter",
    "tense": "imparfait",
    "table": "chanter à l'imparfait",
-   "reminder": "chanter à l'imparfait : je chantais, tu chantais, il chantait, nous chantions, vous chantiez, ils chantaient."
+   "reminder": "chanter à l'imparfait : je chantais, tu chantais, il chantait, nous chantions, vous chantiez, ils chantaient."
   },
   {
    "id": "chanter-imparfait-2p",
@@ -794,7 +794,7 @@
    "infinitive": "chanter",
    "tense": "imparfait",
    "table": "chanter à l'imparfait",
-   "reminder": "chanter à l'imparfait : je chantais, tu chantais, il chantait, nous chantions, vous chantiez, ils chantaient."
+   "reminder": "chanter à l'imparfait : je chantais, tu chantais, il chantait, nous chantions, vous chantiez, ils chantaient."
   },
   {
    "id": "chanter-imparfait-3p",
@@ -804,7 +804,7 @@
    "infinitive": "chanter",
    "tense": "imparfait",
    "table": "chanter à l'imparfait",
-   "reminder": "chanter à l'imparfait : je chantais, tu chantais, il chantait, nous chantions, vous chantiez, ils chantaient."
+   "reminder": "chanter à l'imparfait : je chantais, tu chantais, il chantait, nous chantions, vous chantiez, ils chantaient."
   },
   {
    "id": "chanter-passe-compose-1s",
@@ -814,7 +814,7 @@
    "infinitive": "chanter",
    "tense": "passé composé",
    "table": "chanter au passé composé",
-   "reminder": "chanter au passé composé : j'ai chanté, tu as chanté, il a chanté, nous avons chanté, vous avez chanté, ils ont chanté."
+   "reminder": "chanter au passé composé : j'ai chanté, tu as chanté, il a chanté, nous avons chanté, vous avez chanté, ils ont chanté."
   },
   {
    "id": "chanter-passe-compose-2s",
@@ -824,7 +824,7 @@
    "infinitive": "chanter",
    "tense": "passé composé",
    "table": "chanter au passé composé",
-   "reminder": "chanter au passé composé : j'ai chanté, tu as chanté, il a chanté, nous avons chanté, vous avez chanté, ils ont chanté."
+   "reminder": "chanter au passé composé : j'ai chanté, tu as chanté, il a chanté, nous avons chanté, vous avez chanté, ils ont chanté."
   },
   {
    "id": "chanter-passe-compose-3s",
@@ -834,7 +834,7 @@
    "infinitive": "chanter",
    "tense": "passé composé",
    "table": "chanter au passé composé",
-   "reminder": "chanter au passé composé : j'ai chanté, tu as chanté, il a chanté, nous avons chanté, vous avez chanté, ils ont chanté."
+   "reminder": "chanter au passé composé : j'ai chanté, tu as chanté, il a chanté, nous avons chanté, vous avez chanté, ils ont chanté."
   },
   {
    "id": "chanter-passe-compose-1p",
@@ -844,7 +844,7 @@
    "infinitive": "chanter",
    "tense": "passé composé",
    "table": "chanter au passé composé",
-   "reminder": "chanter au passé composé : j'ai chanté, tu as chanté, il a chanté, nous avons chanté, vous avez chanté, ils ont chanté."
+   "reminder": "chanter au passé composé : j'ai chanté, tu as chanté, il a chanté, nous avons chanté, vous avez chanté, ils ont chanté."
   },
   {
    "id": "chanter-passe-compose-2p",
@@ -854,7 +854,7 @@
    "infinitive": "chanter",
    "tense": "passé composé",
    "table": "chanter au passé composé",
-   "reminder": "chanter au passé composé : j'ai chanté, tu as chanté, il a chanté, nous avons chanté, vous avez chanté, ils ont chanté."
+   "reminder": "chanter au passé composé : j'ai chanté, tu as chanté, il a chanté, nous avons chanté, vous avez chanté, ils ont chanté."
   },
   {
    "id": "chanter-passe-compose-3p",
@@ -864,7 +864,7 @@
    "infinitive": "chanter",
    "tense": "passé composé",
    "table": "chanter au passé composé",
-   "reminder": "chanter au passé composé : j'ai chanté, tu as chanté, il a chanté, nous avons chanté, vous avez chanté, ils ont chanté."
+   "reminder": "chanter au passé composé : j'ai chanté, tu as chanté, il a chanté, nous avons chanté, vous avez chanté, ils ont chanté."
   },
   {
    "id": "jouer-present-1s",
@@ -874,7 +874,7 @@
    "infinitive": "jouer",
    "tense": "présent",
    "table": "jouer au présent",
-   "reminder": "jouer au présent : je joue, tu joues, il joue, nous jouons, vous jouez, ils jouent."
+   "reminder": "jouer au présent : je joue, tu joues, il joue, nous jouons, vous jouez, ils jouent."
   },
   {
    "id": "jouer-present-2s",
@@ -884,7 +884,7 @@
    "infinitive": "jouer",
    "tense": "présent",
    "table": "jouer au présent",
-   "reminder": "jouer au présent : je joue, tu joues, il joue, nous jouons, vous jouez, ils jouent."
+   "reminder": "jouer au présent : je joue, tu joues, il joue, nous jouons, vous jouez, ils jouent."
   },
   {
    "id": "jouer-present-3s",
@@ -894,7 +894,7 @@
    "infinitive": "jouer",
    "tense": "présent",
    "table": "jouer au présent",
-   "reminder": "jouer au présent : je joue, tu joues, il joue, nous jouons, vous jouez, ils jouent."
+   "reminder": "jouer au présent : je joue, tu joues, il joue, nous jouons, vous jouez, ils jouent."
   },
   {
    "id": "jouer-present-1p",
@@ -904,7 +904,7 @@
    "infinitive": "jouer",
    "tense": "présent",
    "table": "jouer au présent",
-   "reminder": "jouer au présent : je joue, tu joues, il joue, nous jouons, vous jouez, ils jouent."
+   "reminder": "jouer au présent : je joue, tu joues, il joue, nous jouons, vous jouez, ils jouent."
   },
   {
    "id": "jouer-present-2p",
@@ -914,7 +914,7 @@
    "infinitive": "jouer",
    "tense": "présent",
    "table": "jouer au présent",
-   "reminder": "jouer au présent : je joue, tu joues, il joue, nous jouons, vous jouez, ils jouent."
+   "reminder": "jouer au présent : je joue, tu joues, il joue, nous jouons, vous jouez, ils jouent."
   },
   {
    "id": "jouer-present-3p",
@@ -924,7 +924,7 @@
    "infinitive": "jouer",
    "tense": "présent",
    "table": "jouer au présent",
-   "reminder": "jouer au présent : je joue, tu joues, il joue, nous jouons, vous jouez, ils jouent."
+   "reminder": "jouer au présent : je joue, tu joues, il joue, nous jouons, vous jouez, ils jouent."
   },
   {
    "id": "jouer-futur-1s",
@@ -934,7 +934,7 @@
    "infinitive": "jouer",
    "tense": "futur",
    "table": "jouer au futur",
-   "reminder": "jouer au futur : je jouerai, tu joueras, il jouera, nous jouerons, vous jouerez, ils joueront."
+   "reminder": "jouer au futur : je jouerai, tu joueras, il jouera, nous jouerons, vous jouerez, ils joueront."
   },
   {
    "id": "jouer-futur-2s",
@@ -944,7 +944,7 @@
    "infinitive": "jouer",
    "tense": "futur",
    "table": "jouer au futur",
-   "reminder": "jouer au futur : je jouerai, tu joueras, il jouera, nous jouerons, vous jouerez, ils joueront."
+   "reminder": "jouer au futur : je jouerai, tu joueras, il jouera, nous jouerons, vous jouerez, ils joueront."
   },
   {
    "id": "jouer-futur-3s",
@@ -954,7 +954,7 @@
    "infinitive": "jouer",
    "tense": "futur",
    "table": "jouer au futur",
-   "reminder": "jouer au futur : je jouerai, tu joueras, il jouera, nous jouerons, vous jouerez, ils joueront."
+   "reminder": "jouer au futur : je jouerai, tu joueras, il jouera, nous jouerons, vous jouerez, ils joueront."
   },
   {
    "id": "jouer-futur-1p",
@@ -964,7 +964,7 @@
    "infinitive": "jouer",
    "tense": "futur",
    "table": "jouer au futur",
-   "reminder": "jouer au futur : je jouerai, tu joueras, il jouera, nous jouerons, vous jouerez, ils joueront."
+   "reminder": "jouer au futur : je jouerai, tu joueras, il jouera, nous jouerons, vous jouerez, ils joueront."
   },
   {
    "id": "jouer-futur-2p",
@@ -974,7 +974,7 @@
    "infinitive": "jouer",
    "tense": "futur",
    "table": "jouer au futur",
-   "reminder": "jouer au futur : je jouerai, tu joueras, il jouera, nous jouerons, vous jouerez, ils joueront."
+   "reminder": "jouer au futur : je jouerai, tu joueras, il jouera, nous jouerons, vous jouerez, ils joueront."
   },
   {
    "id": "jouer-futur-3p",
@@ -984,7 +984,7 @@
    "infinitive": "jouer",
    "tense": "futur",
    "table": "jouer au futur",
-   "reminder": "jouer au futur : je jouerai, tu joueras, il jouera, nous jouerons, vous jouerez, ils joueront."
+   "reminder": "jouer au futur : je jouerai, tu joueras, il jouera, nous jouerons, vous jouerez, ils joueront."
   },
   {
    "id": "jouer-imparfait-1s",
@@ -994,7 +994,7 @@
    "infinitive": "jouer",
    "tense": "imparfait",
    "table": "jouer à l'imparfait",
-   "reminder": "jouer à l'imparfait : je jouais, tu jouais, il jouait, nous jouions, vous jouiez, ils jouaient."
+   "reminder": "jouer à l'imparfait : je jouais, tu jouais, il jouait, nous jouions, vous jouiez, ils jouaient."
   },
   {
    "id": "jouer-imparfait-2s",
@@ -1004,7 +1004,7 @@
    "infinitive": "jouer",
    "tense": "imparfait",
    "table": "jouer à l'imparfait",
-   "reminder": "jouer à l'imparfait : je jouais, tu jouais, il jouait, nous jouions, vous jouiez, ils jouaient."
+   "reminder": "jouer à l'imparfait : je jouais, tu jouais, il jouait, nous jouions, vous jouiez, ils jouaient."
   },
   {
    "id": "jouer-imparfait-3s",
@@ -1014,7 +1014,7 @@
    "infinitive": "jouer",
    "tense": "imparfait",
    "table": "jouer à l'imparfait",
-   "reminder": "jouer à l'imparfait : je jouais, tu jouais, il jouait, nous jouions, vous jouiez, ils jouaient."
+   "reminder": "jouer à l'imparfait : je jouais, tu jouais, il jouait, nous jouions, vous jouiez, ils jouaient."
   },
   {
    "id": "jouer-imparfait-1p",
@@ -1024,7 +1024,7 @@
    "infinitive": "jouer",
    "tense": "imparfait",
    "table": "jouer à l'imparfait",
-   "reminder": "jouer à l'imparfait : je jouais, tu jouais, il jouait, nous jouions, vous jouiez, ils jouaient."
+   "reminder": "jouer à l'imparfait : je jouais, tu jouais, il jouait, nous jouions, vous jouiez, ils jouaient."
   },
   {
    "id": "jouer-imparfait-2p",
@@ -1034,7 +1034,7 @@
    "infinitive": "jouer",
    "tense": "imparfait",
    "table": "jouer à l'imparfait",
-   "reminder": "jouer à l'imparfait : je jouais, tu jouais, il jouait, nous jouions, vous jouiez, ils jouaient."
+   "reminder": "jouer à l'imparfait : je jouais, tu jouais, il jouait, nous jouions, vous jouiez, ils jouaient."
   },
   {
    "id": "jouer-imparfait-3p",
@@ -1044,7 +1044,7 @@
    "infinitive": "jouer",
    "tense": "imparfait",
    "table": "jouer à l'imparfait",
-   "reminder": "jouer à l'imparfait : je jouais, tu jouais, il jouait, nous jouions, vous jouiez, ils jouaient."
+   "reminder": "jouer à l'imparfait : je jouais, tu jouais, il jouait, nous jouions, vous jouiez, ils jouaient."
   },
   {
    "id": "jouer-passe-compose-1s",
@@ -1054,7 +1054,7 @@
    "infinitive": "jouer",
    "tense": "passé composé",
    "table": "jouer au passé composé",
-   "reminder": "jouer au passé composé : j'ai joué, tu as joué, il a joué, nous avons joué, vous avez joué, ils ont joué."
+   "reminder": "jouer au passé composé : j'ai joué, tu as joué, il a joué, nous avons joué, vous avez joué, ils ont joué."
   },
   {
    "id": "jouer-passe-compose-2s",
@@ -1064,7 +1064,7 @@
    "infinitive": "jouer",
    "tense": "passé composé",
    "table": "jouer au passé composé",
-   "reminder": "jouer au passé composé : j'ai joué, tu as joué, il a joué, nous avons joué, vous avez joué, ils ont joué."
+   "reminder": "jouer au passé composé : j'ai joué, tu as joué, il a joué, nous avons joué, vous avez joué, ils ont joué."
   },
   {
    "id": "jouer-passe-compose-3s",
@@ -1074,7 +1074,7 @@
    "infinitive": "jouer",
    "tense": "passé composé",
    "table": "jouer au passé composé",
-   "reminder": "jouer au passé composé : j'ai joué, tu as joué, il a joué, nous avons joué, vous avez joué, ils ont joué."
+   "reminder": "jouer au passé composé : j'ai joué, tu as joué, il a joué, nous avons joué, vous avez joué, ils ont joué."
   },
   {
    "id": "jouer-passe-compose-1p",
@@ -1084,7 +1084,7 @@
    "infinitive": "jouer",
    "tense": "passé composé",
    "table": "jouer au passé composé",
-   "reminder": "jouer au passé composé : j'ai joué, tu as joué, il a joué, nous avons joué, vous avez joué, ils ont joué."
+   "reminder": "jouer au passé composé : j'ai joué, tu as joué, il a joué, nous avons joué, vous avez joué, ils ont joué."
   },
   {
    "id": "jouer-passe-compose-2p",
@@ -1094,7 +1094,7 @@
    "infinitive": "jouer",
    "tense": "passé composé",
    "table": "jouer au passé composé",
-   "reminder": "jouer au passé composé : j'ai joué, tu as joué, il a joué, nous avons joué, vous avez joué, ils ont joué."
+   "reminder": "jouer au passé composé : j'ai joué, tu as joué, il a joué, nous avons joué, vous avez joué, ils ont joué."
   },
   {
    "id": "jouer-passe-compose-3p",
@@ -1104,7 +1104,7 @@
    "infinitive": "jouer",
    "tense": "passé composé",
    "table": "jouer au passé composé",
-   "reminder": "jouer au passé composé : j'ai joué, tu as joué, il a joué, nous avons joué, vous avez joué, ils ont joué."
+   "reminder": "jouer au passé composé : j'ai joué, tu as joué, il a joué, nous avons joué, vous avez joué, ils ont joué."
   },
   {
    "id": "aimer-present-1s",
@@ -1114,7 +1114,7 @@
    "infinitive": "aimer",
    "tense": "présent",
    "table": "aimer au présent",
-   "reminder": "aimer au présent : j'aime, tu aimes, il aime, nous aimons, vous aimez, ils aiment."
+   "reminder": "aimer au présent : j'aime, tu aimes, il aime, nous aimons, vous aimez, ils aiment."
   },
   {
    "id": "aimer-present-2s",
@@ -1124,7 +1124,7 @@
    "infinitive": "aimer",
    "tense": "présent",
    "table": "aimer au présent",
-   "reminder": "aimer au présent : j'aime, tu aimes, il aime, nous aimons, vous aimez, ils aiment."
+   "reminder": "aimer au présent : j'aime, tu aimes, il aime, nous aimons, vous aimez, ils aiment."
   },
   {
    "id": "aimer-present-3s",
@@ -1134,7 +1134,7 @@
    "infinitive": "aimer",
    "tense": "présent",
    "table": "aimer au présent",
-   "reminder": "aimer au présent : j'aime, tu aimes, il aime, nous aimons, vous aimez, ils aiment."
+   "reminder": "aimer au présent : j'aime, tu aimes, il aime, nous aimons, vous aimez, ils aiment."
   },
   {
    "id": "aimer-present-1p",
@@ -1144,7 +1144,7 @@
    "infinitive": "aimer",
    "tense": "présent",
    "table": "aimer au présent",
-   "reminder": "aimer au présent : j'aime, tu aimes, il aime, nous aimons, vous aimez, ils aiment."
+   "reminder": "aimer au présent : j'aime, tu aimes, il aime, nous aimons, vous aimez, ils aiment."
   },
   {
    "id": "aimer-present-2p",
@@ -1154,7 +1154,7 @@
    "infinitive": "aimer",
    "tense": "présent",
    "table": "aimer au présent",
-   "reminder": "aimer au présent : j'aime, tu aimes, il aime, nous aimons, vous aimez, ils aiment."
+   "reminder": "aimer au présent : j'aime, tu aimes, il aime, nous aimons, vous aimez, ils aiment."
   },
   {
    "id": "aimer-present-3p",
@@ -1164,7 +1164,7 @@
    "infinitive": "aimer",
    "tense": "présent",
    "table": "aimer au présent",
-   "reminder": "aimer au présent : j'aime, tu aimes, il aime, nous aimons, vous aimez, ils aiment."
+   "reminder": "aimer au présent : j'aime, tu aimes, il aime, nous aimons, vous aimez, ils aiment."
   },
   {
    "id": "aimer-futur-1s",
@@ -1174,7 +1174,7 @@
    "infinitive": "aimer",
    "tense": "futur",
    "table": "aimer au futur",
-   "reminder": "aimer au futur : j'aimerai, tu aimeras, il aimera, nous aimerons, vous aimerez, ils aimeront."
+   "reminder": "aimer au futur : j'aimerai, tu aimeras, il aimera, nous aimerons, vous aimerez, ils aimeront."
   },
   {
    "id": "aimer-futur-2s",
@@ -1184,7 +1184,7 @@
    "infinitive": "aimer",
    "tense": "futur",
    "table": "aimer au futur",
-   "reminder": "aimer au futur : j'aimerai, tu aimeras, il aimera, nous aimerons, vous aimerez, ils aimeront."
+   "reminder": "aimer au futur : j'aimerai, tu aimeras, il aimera, nous aimerons, vous aimerez, ils aimeront."
   },
   {
    "id": "aimer-futur-3s",
@@ -1194,7 +1194,7 @@
    "infinitive": "aimer",
    "tense": "futur",
    "table": "aimer au futur",
-   "reminder": "aimer au futur : j'aimerai, tu aimeras, il aimera, nous aimerons, vous aimerez, ils aimeront."
+   "reminder": "aimer au futur : j'aimerai, tu aimeras, il aimera, nous aimerons, vous aimerez, ils aimeront."
   },
   {
    "id": "aimer-futur-1p",
@@ -1204,7 +1204,7 @@
    "infinitive": "aimer",
    "tense": "futur",
    "table": "aimer au futur",
-   "reminder": "aimer au futur : j'aimerai, tu aimeras, il aimera, nous aimerons, vous aimerez, ils aimeront."
+   "reminder": "aimer au futur : j'aimerai, tu aimeras, il aimera, nous aimerons, vous aimerez, ils aimeront."
   },
   {
    "id": "aimer-futur-2p",
@@ -1214,7 +1214,7 @@
    "infinitive": "aimer",
    "tense": "futur",
    "table": "aimer au futur",
-   "reminder": "aimer au futur : j'aimerai, tu aimeras, il aimera, nous aimerons, vous aimerez, ils aimeront."
+   "reminder": "aimer au futur : j'aimerai, tu aimeras, il aimera, nous aimerons, vous aimerez, ils aimeront."
   },
   {
    "id": "aimer-futur-3p",
@@ -1224,7 +1224,7 @@
    "infinitive": "aimer",
    "tense": "futur",
    "table": "aimer au futur",
-   "reminder": "aimer au futur : j'aimerai, tu aimeras, il aimera, nous aimerons, vous aimerez, ils aimeront."
+   "reminder": "aimer au futur : j'aimerai, tu aimeras, il aimera, nous aimerons, vous aimerez, ils aimeront."
   },
   {
    "id": "aimer-imparfait-1s",
@@ -1234,7 +1234,7 @@
    "infinitive": "aimer",
    "tense": "imparfait",
    "table": "aimer à l'imparfait",
-   "reminder": "aimer à l'imparfait : j'aimais, tu aimais, il aimait, nous aimions, vous aimiez, ils aimaient."
+   "reminder": "aimer à l'imparfait : j'aimais, tu aimais, il aimait, nous aimions, vous aimiez, ils aimaient."
   },
   {
    "id": "aimer-imparfait-2s",
@@ -1244,7 +1244,7 @@
    "infinitive": "aimer",
    "tense": "imparfait",
    "table": "aimer à l'imparfait",
-   "reminder": "aimer à l'imparfait : j'aimais, tu aimais, il aimait, nous aimions, vous aimiez, ils aimaient."
+   "reminder": "aimer à l'imparfait : j'aimais, tu aimais, il aimait, nous aimions, vous aimiez, ils aimaient."
   },
   {
    "id": "aimer-imparfait-3s",
@@ -1254,7 +1254,7 @@
    "infinitive": "aimer",
    "tense": "imparfait",
    "table": "aimer à l'imparfait",
-   "reminder": "aimer à l'imparfait : j'aimais, tu aimais, il aimait, nous aimions, vous aimiez, ils aimaient."
+   "reminder": "aimer à l'imparfait : j'aimais, tu aimais, il aimait, nous aimions, vous aimiez, ils aimaient."
   },
   {
    "id": "aimer-imparfait-1p",
@@ -1264,7 +1264,7 @@
    "infinitive": "aimer",
    "tense": "imparfait",
    "table": "aimer à l'imparfait",
-   "reminder": "aimer à l'imparfait : j'aimais, tu aimais, il aimait, nous aimions, vous aimiez, ils aimaient."
+   "reminder": "aimer à l'imparfait : j'aimais, tu aimais, il aimait, nous aimions, vous aimiez, ils aimaient."
   },
   {
    "id": "aimer-imparfait-2p",
@@ -1274,7 +1274,7 @@
    "infinitive": "aimer",
    "tense": "imparfait",
    "table": "aimer à l'imparfait",
-   "reminder": "aimer à l'imparfait : j'aimais, tu aimais, il aimait, nous aimions, vous aimiez, ils aimaient."
+   "reminder": "aimer à l'imparfait : j'aimais, tu aimais, il aimait, nous aimions, vous aimiez, ils aimaient."
   },
   {
    "id": "aimer-imparfait-3p",
@@ -1284,7 +1284,7 @@
    "infinitive": "aimer",
    "tense": "imparfait",
    "table": "aimer à l'imparfait",
-   "reminder": "aimer à l'imparfait : j'aimais, tu aimais, il aimait, nous aimions, vous aimiez, ils aimaient."
+   "reminder": "aimer à l'imparfait : j'aimais, tu aimais, il aimait, nous aimions, vous aimiez, ils aimaient."
   },
   {
    "id": "aimer-passe-compose-1s",
@@ -1294,7 +1294,7 @@
    "infinitive": "aimer",
    "tense": "passé composé",
    "table": "aimer au passé composé",
-   "reminder": "aimer au passé composé : j'ai aimé, tu as aimé, il a aimé, nous avons aimé, vous avez aimé, ils ont aimé."
+   "reminder": "aimer au passé composé : j'ai aimé, tu as aimé, il a aimé, nous avons aimé, vous avez aimé, ils ont aimé."
   },
   {
    "id": "aimer-passe-compose-2s",
@@ -1304,7 +1304,7 @@
    "infinitive": "aimer",
    "tense": "passé composé",
    "table": "aimer au passé composé",
-   "reminder": "aimer au passé composé : j'ai aimé, tu as aimé, il a aimé, nous avons aimé, vous avez aimé, ils ont aimé."
+   "reminder": "aimer au passé composé : j'ai aimé, tu as aimé, il a aimé, nous avons aimé, vous avez aimé, ils ont aimé."
   },
   {
    "id": "aimer-passe-compose-3s",
@@ -1314,7 +1314,7 @@
    "infinitive": "aimer",
    "tense": "passé composé",
    "table": "aimer au passé composé",
-   "reminder": "aimer au passé composé : j'ai aimé, tu as aimé, il a aimé, nous avons aimé, vous avez aimé, ils ont aimé."
+   "reminder": "aimer au passé composé : j'ai aimé, tu as aimé, il a aimé, nous avons aimé, vous avez aimé, ils ont aimé."
   },
   {
    "id": "aimer-passe-compose-1p",
@@ -1324,7 +1324,7 @@
    "infinitive": "aimer",
    "tense": "passé composé",
    "table": "aimer au passé composé",
-   "reminder": "aimer au passé composé : j'ai aimé, tu as aimé, il a aimé, nous avons aimé, vous avez aimé, ils ont aimé."
+   "reminder": "aimer au passé composé : j'ai aimé, tu as aimé, il a aimé, nous avons aimé, vous avez aimé, ils ont aimé."
   },
   {
    "id": "aimer-passe-compose-2p",
@@ -1334,7 +1334,7 @@
    "infinitive": "aimer",
    "tense": "passé composé",
    "table": "aimer au passé composé",
-   "reminder": "aimer au passé composé : j'ai aimé, tu as aimé, il a aimé, nous avons aimé, vous avez aimé, ils ont aimé."
+   "reminder": "aimer au passé composé : j'ai aimé, tu as aimé, il a aimé, nous avons aimé, vous avez aimé, ils ont aimé."
   },
   {
    "id": "aimer-passe-compose-3p",
@@ -1344,7 +1344,7 @@
    "infinitive": "aimer",
    "tense": "passé composé",
    "table": "aimer au passé composé",
-   "reminder": "aimer au passé composé : j'ai aimé, tu as aimé, il a aimé, nous avons aimé, vous avez aimé, ils ont aimé."
+   "reminder": "aimer au passé composé : j'ai aimé, tu as aimé, il a aimé, nous avons aimé, vous avez aimé, ils ont aimé."
   },
   {
    "id": "manger-present-1s",
@@ -1354,7 +1354,7 @@
    "infinitive": "manger",
    "tense": "présent",
    "table": "manger au présent",
-   "reminder": "manger au présent : je mange, tu manges, il mange, nous mangeons, vous mangez, ils mangent."
+   "reminder": "manger au présent : je mange, tu manges, il mange, nous mangeons, vous mangez, ils mangent."
   },
   {
    "id": "manger-present-2s",
@@ -1364,7 +1364,7 @@
    "infinitive": "manger",
    "tense": "présent",
    "table": "manger au présent",
-   "reminder": "manger au présent : je mange, tu manges, il mange, nous mangeons, vous mangez, ils mangent."
+   "reminder": "manger au présent : je mange, tu manges, il mange, nous mangeons, vous mangez, ils mangent."
   },
   {
    "id": "manger-present-3s",
@@ -1374,7 +1374,7 @@
    "infinitive": "manger",
    "tense": "présent",
    "table": "manger au présent",
-   "reminder": "manger au présent : je mange, tu manges, il mange, nous mangeons, vous mangez, ils mangent."
+   "reminder": "manger au présent : je mange, tu manges, il mange, nous mangeons, vous mangez, ils mangent."
   },
   {
    "id": "manger-present-1p",
@@ -1384,7 +1384,7 @@
    "infinitive": "manger",
    "tense": "présent",
    "table": "manger au présent",
-   "reminder": "manger au présent : je mange, tu manges, il mange, nous mangeons, vous mangez, ils mangent."
+   "reminder": "manger au présent : je mange, tu manges, il mange, nous mangeons, vous mangez, ils mangent."
   },
   {
    "id": "manger-present-2p",
@@ -1394,7 +1394,7 @@
    "infinitive": "manger",
    "tense": "présent",
    "table": "manger au présent",
-   "reminder": "manger au présent : je mange, tu manges, il mange, nous mangeons, vous mangez, ils mangent."
+   "reminder": "manger au présent : je mange, tu manges, il mange, nous mangeons, vous mangez, ils mangent."
   },
   {
    "id": "manger-present-3p",
@@ -1404,7 +1404,7 @@
    "infinitive": "manger",
    "tense": "présent",
    "table": "manger au présent",
-   "reminder": "manger au présent : je mange, tu manges, il mange, nous mangeons, vous mangez, ils mangent."
+   "reminder": "manger au présent : je mange, tu manges, il mange, nous mangeons, vous mangez, ils mangent."
   },
   {
    "id": "manger-futur-1s",
@@ -1414,7 +1414,7 @@
    "infinitive": "manger",
    "tense": "futur",
    "table": "manger au futur",
-   "reminder": "manger au futur : je mangerai, tu mangeras, il mangera, nous mangerons, vous mangerez, ils mangeront."
+   "reminder": "manger au futur : je mangerai, tu mangeras, il mangera, nous mangerons, vous mangerez, ils mangeront."
   },
   {
    "id": "manger-futur-2s",
@@ -1424,7 +1424,7 @@
    "infinitive": "manger",
    "tense": "futur",
    "table": "manger au futur",
-   "reminder": "manger au futur : je mangerai, tu mangeras, il mangera, nous mangerons, vous mangerez, ils mangeront."
+   "reminder": "manger au futur : je mangerai, tu mangeras, il mangera, nous mangerons, vous mangerez, ils mangeront."
   },
   {
    "id": "manger-futur-3s",
@@ -1434,7 +1434,7 @@
    "infinitive": "manger",
    "tense": "futur",
    "table": "manger au futur",
-   "reminder": "manger au futur : je mangerai, tu mangeras, il mangera, nous mangerons, vous mangerez, ils mangeront."
+   "reminder": "manger au futur : je mangerai, tu mangeras, il mangera, nous mangerons, vous mangerez, ils mangeront."
   },
   {
    "id": "manger-futur-1p",
@@ -1444,7 +1444,7 @@
    "infinitive": "manger",
    "tense": "futur",
    "table": "manger au futur",
-   "reminder": "manger au futur : je mangerai, tu mangeras, il mangera, nous mangerons, vous mangerez, ils mangeront."
+   "reminder": "manger au futur : je mangerai, tu mangeras, il mangera, nous mangerons, vous mangerez, ils mangeront."
   },
   {
    "id": "manger-futur-2p",
@@ -1454,7 +1454,7 @@
    "infinitive": "manger",
    "tense": "futur",
    "table": "manger au futur",
-   "reminder": "manger au futur : je mangerai, tu mangeras, il mangera, nous mangerons, vous mangerez, ils mangeront."
+   "reminder": "manger au futur : je mangerai, tu mangeras, il mangera, nous mangerons, vous mangerez, ils mangeront."
   },
   {
    "id": "manger-futur-3p",
@@ -1464,7 +1464,7 @@
    "infinitive": "manger",
    "tense": "futur",
    "table": "manger au futur",
-   "reminder": "manger au futur : je mangerai, tu mangeras, il mangera, nous mangerons, vous mangerez, ils mangeront."
+   "reminder": "manger au futur : je mangerai, tu mangeras, il mangera, nous mangerons, vous mangerez, ils mangeront."
   },
   {
    "id": "manger-imparfait-1s",
@@ -1474,7 +1474,7 @@
    "infinitive": "manger",
    "tense": "imparfait",
    "table": "manger à l'imparfait",
-   "reminder": "manger à l'imparfait : je mangeais, tu mangeais, il mangeait, nous mangions, vous mangiez, ils mangeaient."
+   "reminder": "manger à l'imparfait : je mangeais, tu mangeais, il mangeait, nous mangions, vous mangiez, ils mangeaient."
   },
   {
    "id": "manger-imparfait-2s",
@@ -1484,7 +1484,7 @@
    "infinitive": "manger",
    "tense": "imparfait",
    "table": "manger à l'imparfait",
-   "reminder": "manger à l'imparfait : je mangeais, tu mangeais, il mangeait, nous mangions, vous mangiez, ils mangeaient."
+   "reminder": "manger à l'imparfait : je mangeais, tu mangeais, il mangeait, nous mangions, vous mangiez, ils mangeaient."
   },
   {
    "id": "manger-imparfait-3s",
@@ -1494,7 +1494,7 @@
    "infinitive": "manger",
    "tense": "imparfait",
    "table": "manger à l'imparfait",
-   "reminder": "manger à l'imparfait : je mangeais, tu mangeais, il mangeait, nous mangions, vous mangiez, ils mangeaient."
+   "reminder": "manger à l'imparfait : je mangeais, tu mangeais, il mangeait, nous mangions, vous mangiez, ils mangeaient."
   },
   {
    "id": "manger-imparfait-1p",
@@ -1504,7 +1504,7 @@
    "infinitive": "manger",
    "tense": "imparfait",
    "table": "manger à l'imparfait",
-   "reminder": "manger à l'imparfait : je mangeais, tu mangeais, il mangeait, nous mangions, vous mangiez, ils mangeaient."
+   "reminder": "manger à l'imparfait : je mangeais, tu mangeais, il mangeait, nous mangions, vous mangiez, ils mangeaient."
   },
   {
    "id": "manger-imparfait-2p",
@@ -1514,7 +1514,7 @@
    "infinitive": "manger",
    "tense": "imparfait",
    "table": "manger à l'imparfait",
-   "reminder": "manger à l'imparfait : je mangeais, tu mangeais, il mangeait, nous mangions, vous mangiez, ils mangeaient."
+   "reminder": "manger à l'imparfait : je mangeais, tu mangeais, il mangeait, nous mangions, vous mangiez, ils mangeaient."
   },
   {
    "id": "manger-imparfait-3p",
@@ -1524,7 +1524,7 @@
    "infinitive": "manger",
    "tense": "imparfait",
    "table": "manger à l'imparfait",
-   "reminder": "manger à l'imparfait : je mangeais, tu mangeais, il mangeait, nous mangions, vous mangiez, ils mangeaient."
+   "reminder": "manger à l'imparfait : je mangeais, tu mangeais, il mangeait, nous mangions, vous mangiez, ils mangeaient."
   },
   {
    "id": "manger-passe-compose-1s",
@@ -1534,7 +1534,7 @@
    "infinitive": "manger",
    "tense": "passé composé",
    "table": "manger au passé composé",
-   "reminder": "manger au passé composé : j'ai mangé, tu as mangé, il a mangé, nous avons mangé, vous avez mangé, ils ont mangé."
+   "reminder": "manger au passé composé : j'ai mangé, tu as mangé, il a mangé, nous avons mangé, vous avez mangé, ils ont mangé."
   },
   {
    "id": "manger-passe-compose-2s",
@@ -1544,7 +1544,7 @@
    "infinitive": "manger",
    "tense": "passé composé",
    "table": "manger au passé composé",
-   "reminder": "manger au passé composé : j'ai mangé, tu as mangé, il a mangé, nous avons mangé, vous avez mangé, ils ont mangé."
+   "reminder": "manger au passé composé : j'ai mangé, tu as mangé, il a mangé, nous avons mangé, vous avez mangé, ils ont mangé."
   },
   {
    "id": "manger-passe-compose-3s",
@@ -1554,7 +1554,7 @@
    "infinitive": "manger",
    "tense": "passé composé",
    "table": "manger au passé composé",
-   "reminder": "manger au passé composé : j'ai mangé, tu as mangé, il a mangé, nous avons mangé, vous avez mangé, ils ont mangé."
+   "reminder": "manger au passé composé : j'ai mangé, tu as mangé, il a mangé, nous avons mangé, vous avez mangé, ils ont mangé."
   },
   {
    "id": "manger-passe-compose-1p",
@@ -1564,7 +1564,7 @@
    "infinitive": "manger",
    "tense": "passé composé",
    "table": "manger au passé composé",
-   "reminder": "manger au passé composé : j'ai mangé, tu as mangé, il a mangé, nous avons mangé, vous avez mangé, ils ont mangé."
+   "reminder": "manger au passé composé : j'ai mangé, tu as mangé, il a mangé, nous avons mangé, vous avez mangé, ils ont mangé."
   },
   {
    "id": "manger-passe-compose-2p",
@@ -1574,7 +1574,7 @@
    "infinitive": "manger",
    "tense": "passé composé",
    "table": "manger au passé composé",
-   "reminder": "manger au passé composé : j'ai mangé, tu as mangé, il a mangé, nous avons mangé, vous avez mangé, ils ont mangé."
+   "reminder": "manger au passé composé : j'ai mangé, tu as mangé, il a mangé, nous avons mangé, vous avez mangé, ils ont mangé."
   },
   {
    "id": "manger-passe-compose-3p",
@@ -1584,7 +1584,7 @@
    "infinitive": "manger",
    "tense": "passé composé",
    "table": "manger au passé composé",
-   "reminder": "manger au passé composé : j'ai mangé, tu as mangé, il a mangé, nous avons mangé, vous avez mangé, ils ont mangé."
+   "reminder": "manger au passé composé : j'ai mangé, tu as mangé, il a mangé, nous avons mangé, vous avez mangé, ils ont mangé."
   },
   {
    "id": "aller-present-1s",
@@ -1594,7 +1594,7 @@
    "infinitive": "aller",
    "tense": "présent",
    "table": "aller au présent",
-   "reminder": "aller au présent : je vais, tu vas, il va, nous allons, vous allez, ils vont."
+   "reminder": "aller au présent : je vais, tu vas, il va, nous allons, vous allez, ils vont."
   },
   {
    "id": "aller-present-2s",
@@ -1604,7 +1604,7 @@
    "infinitive": "aller",
    "tense": "présent",
    "table": "aller au présent",
-   "reminder": "aller au présent : je vais, tu vas, il va, nous allons, vous allez, ils vont."
+   "reminder": "aller au présent : je vais, tu vas, il va, nous allons, vous allez, ils vont."
   },
   {
    "id": "aller-present-3s",
@@ -1614,7 +1614,7 @@
    "infinitive": "aller",
    "tense": "présent",
    "table": "aller au présent",
-   "reminder": "aller au présent : je vais, tu vas, il va, nous allons, vous allez, ils vont."
+   "reminder": "aller au présent : je vais, tu vas, il va, nous allons, vous allez, ils vont."
   },
   {
    "id": "aller-present-1p",
@@ -1624,7 +1624,7 @@
    "infinitive": "aller",
    "tense": "présent",
    "table": "aller au présent",
-   "reminder": "aller au présent : je vais, tu vas, il va, nous allons, vous allez, ils vont."
+   "reminder": "aller au présent : je vais, tu vas, il va, nous allons, vous allez, ils vont."
   },
   {
    "id": "aller-present-2p",
@@ -1634,7 +1634,7 @@
    "infinitive": "aller",
    "tense": "présent",
    "table": "aller au présent",
-   "reminder": "aller au présent : je vais, tu vas, il va, nous allons, vous allez, ils vont."
+   "reminder": "aller au présent : je vais, tu vas, il va, nous allons, vous allez, ils vont."
   },
   {
    "id": "aller-present-3p",
@@ -1644,7 +1644,7 @@
    "infinitive": "aller",
    "tense": "présent",
    "table": "aller au présent",
-   "reminder": "aller au présent : je vais, tu vas, il va, nous allons, vous allez, ils vont."
+   "reminder": "aller au présent : je vais, tu vas, il va, nous allons, vous allez, ils vont."
   },
   {
    "id": "aller-futur-1s",
@@ -1654,7 +1654,7 @@
    "infinitive": "aller",
    "tense": "futur",
    "table": "aller au futur",
-   "reminder": "aller au futur : j'irai, tu iras, il ira, nous irons, vous irez, ils iront."
+   "reminder": "aller au futur : j'irai, tu iras, il ira, nous irons, vous irez, ils iront."
   },
   {
    "id": "aller-futur-2s",
@@ -1664,7 +1664,7 @@
    "infinitive": "aller",
    "tense": "futur",
    "table": "aller au futur",
-   "reminder": "aller au futur : j'irai, tu iras, il ira, nous irons, vous irez, ils iront."
+   "reminder": "aller au futur : j'irai, tu iras, il ira, nous irons, vous irez, ils iront."
   },
   {
    "id": "aller-futur-3s",
@@ -1674,7 +1674,7 @@
    "infinitive": "aller",
    "tense": "futur",
    "table": "aller au futur",
-   "reminder": "aller au futur : j'irai, tu iras, il ira, nous irons, vous irez, ils iront."
+   "reminder": "aller au futur : j'irai, tu iras, il ira, nous irons, vous irez, ils iront."
   },
   {
    "id": "aller-futur-1p",
@@ -1684,7 +1684,7 @@
    "infinitive": "aller",
    "tense": "futur",
    "table": "aller au futur",
-   "reminder": "aller au futur : j'irai, tu iras, il ira, nous irons, vous irez, ils iront."
+   "reminder": "aller au futur : j'irai, tu iras, il ira, nous irons, vous irez, ils iront."
   },
   {
    "id": "aller-futur-2p",
@@ -1694,7 +1694,7 @@
    "infinitive": "aller",
    "tense": "futur",
    "table": "aller au futur",
-   "reminder": "aller au futur : j'irai, tu iras, il ira, nous irons, vous irez, ils iront."
+   "reminder": "aller au futur : j'irai, tu iras, il ira, nous irons, vous irez, ils iront."
   },
   {
    "id": "aller-futur-3p",
@@ -1704,7 +1704,7 @@
    "infinitive": "aller",
    "tense": "futur",
    "table": "aller au futur",
-   "reminder": "aller au futur : j'irai, tu iras, il ira, nous irons, vous irez, ils iront."
+   "reminder": "aller au futur : j'irai, tu iras, il ira, nous irons, vous irez, ils iront."
   },
   {
    "id": "aller-imparfait-1s",
@@ -1714,7 +1714,7 @@
    "infinitive": "aller",
    "tense": "imparfait",
    "table": "aller à l'imparfait",
-   "reminder": "aller à l'imparfait : j'allais, tu allais, il allait, nous allions, vous alliez, ils allaient."
+   "reminder": "aller à l'imparfait : j'allais, tu allais, il allait, nous allions, vous alliez, ils allaient."
   },
   {
    "id": "aller-imparfait-2s",
@@ -1724,7 +1724,7 @@
    "infinitive": "aller",
    "tense": "imparfait",
    "table": "aller à l'imparfait",
-   "reminder": "aller à l'imparfait : j'allais, tu allais, il allait, nous allions, vous alliez, ils allaient."
+   "reminder": "aller à l'imparfait : j'allais, tu allais, il allait, nous allions, vous alliez, ils allaient."
   },
   {
    "id": "aller-imparfait-3s",
@@ -1734,7 +1734,7 @@
    "infinitive": "aller",
    "tense": "imparfait",
    "table": "aller à l'imparfait",
-   "reminder": "aller à l'imparfait : j'allais, tu allais, il allait, nous allions, vous alliez, ils allaient."
+   "reminder": "aller à l'imparfait : j'allais, tu allais, il allait, nous allions, vous alliez, ils allaient."
   },
   {
    "id": "aller-imparfait-1p",
@@ -1744,7 +1744,7 @@
    "infinitive": "aller",
    "tense": "imparfait",
    "table": "aller à l'imparfait",
-   "reminder": "aller à l'imparfait : j'allais, tu allais, il allait, nous allions, vous alliez, ils allaient."
+   "reminder": "aller à l'imparfait : j'allais, tu allais, il allait, nous allions, vous alliez, ils allaient."
   },
   {
    "id": "aller-imparfait-2p",
@@ -1754,7 +1754,7 @@
    "infinitive": "aller",
    "tense": "imparfait",
    "table": "aller à l'imparfait",
-   "reminder": "aller à l'imparfait : j'allais, tu allais, il allait, nous allions, vous alliez, ils allaient."
+   "reminder": "aller à l'imparfait : j'allais, tu allais, il allait, nous allions, vous alliez, ils allaient."
   },
   {
    "id": "aller-imparfait-3p",
@@ -1764,7 +1764,7 @@
    "infinitive": "aller",
    "tense": "imparfait",
    "table": "aller à l'imparfait",
-   "reminder": "aller à l'imparfait : j'allais, tu allais, il allait, nous allions, vous alliez, ils allaient."
+   "reminder": "aller à l'imparfait : j'allais, tu allais, il allait, nous allions, vous alliez, ils allaient."
   },
   {
    "id": "aller-passe-compose-1s",
@@ -1774,7 +1774,7 @@
    "infinitive": "aller",
    "tense": "passé composé",
    "table": "aller au passé composé",
-   "reminder": "aller au passé composé : je suis allé, tu es allé, il est allé, nous sommes allés, vous êtes allés, ils sont allés. Avec « être », le participe s'accorde avec le sujet : elle est allée, elles sont allées."
+   "reminder": "aller au passé composé : je suis allé, tu es allé, il est allé, nous sommes allés, vous êtes allés, ils sont allés. Avec « être », le participe s'accorde avec le sujet : elle est allée, elles sont allées."
   },
   {
    "id": "aller-passe-compose-2s",
@@ -1784,7 +1784,7 @@
    "infinitive": "aller",
    "tense": "passé composé",
    "table": "aller au passé composé",
-   "reminder": "aller au passé composé : je suis allé, tu es allé, il est allé, nous sommes allés, vous êtes allés, ils sont allés. Avec « être », le participe s'accorde avec le sujet : elle est allée, elles sont allées."
+   "reminder": "aller au passé composé : je suis allé, tu es allé, il est allé, nous sommes allés, vous êtes allés, ils sont allés. Avec « être », le participe s'accorde avec le sujet : elle est allée, elles sont allées."
   },
   {
    "id": "aller-passe-compose-3s",
@@ -1794,7 +1794,7 @@
    "infinitive": "aller",
    "tense": "passé composé",
    "table": "aller au passé composé",
-   "reminder": "aller au passé composé : je suis allé, tu es allé, il est allé, nous sommes allés, vous êtes allés, ils sont allés. Avec « être », le participe s'accorde avec le sujet : elle est allée, elles sont allées."
+   "reminder": "aller au passé composé : je suis allé, tu es allé, il est allé, nous sommes allés, vous êtes allés, ils sont allés. Avec « être », le participe s'accorde avec le sujet : elle est allée, elles sont allées."
   },
   {
    "id": "aller-passe-compose-1p",
@@ -1804,7 +1804,7 @@
    "infinitive": "aller",
    "tense": "passé composé",
    "table": "aller au passé composé",
-   "reminder": "aller au passé composé : je suis allé, tu es allé, il est allé, nous sommes allés, vous êtes allés, ils sont allés. Avec « être », le participe s'accorde avec le sujet : elle est allée, elles sont allées."
+   "reminder": "aller au passé composé : je suis allé, tu es allé, il est allé, nous sommes allés, vous êtes allés, ils sont allés. Avec « être », le participe s'accorde avec le sujet : elle est allée, elles sont allées."
   },
   {
    "id": "aller-passe-compose-2p",
@@ -1814,7 +1814,7 @@
    "infinitive": "aller",
    "tense": "passé composé",
    "table": "aller au passé composé",
-   "reminder": "aller au passé composé : je suis allé, tu es allé, il est allé, nous sommes allés, vous êtes allés, ils sont allés. Avec « être », le participe s'accorde avec le sujet : elle est allée, elles sont allées."
+   "reminder": "aller au passé composé : je suis allé, tu es allé, il est allé, nous sommes allés, vous êtes allés, ils sont allés. Avec « être », le participe s'accorde avec le sujet : elle est allée, elles sont allées."
   },
   {
    "id": "aller-passe-compose-3p",
@@ -1824,7 +1824,7 @@
    "infinitive": "aller",
    "tense": "passé composé",
    "table": "aller au passé composé",
-   "reminder": "aller au passé composé : je suis allé, tu es allé, il est allé, nous sommes allés, vous êtes allés, ils sont allés. Avec « être », le participe s'accorde avec le sujet : elle est allée, elles sont allées."
+   "reminder": "aller au passé composé : je suis allé, tu es allé, il est allé, nous sommes allés, vous êtes allés, ils sont allés. Avec « être », le participe s'accorde avec le sujet : elle est allée, elles sont allées."
   },
   {
    "id": "dire-present-1s",
@@ -1834,7 +1834,7 @@
    "infinitive": "dire",
    "tense": "présent",
    "table": "dire au présent",
-   "reminder": "dire au présent : je dis, tu dis, il dit, nous disons, vous dites, ils disent."
+   "reminder": "dire au présent : je dis, tu dis, il dit, nous disons, vous dites, ils disent."
   },
   {
    "id": "dire-present-2s",
@@ -1844,7 +1844,7 @@
    "infinitive": "dire",
    "tense": "présent",
    "table": "dire au présent",
-   "reminder": "dire au présent : je dis, tu dis, il dit, nous disons, vous dites, ils disent."
+   "reminder": "dire au présent : je dis, tu dis, il dit, nous disons, vous dites, ils disent."
   },
   {
    "id": "dire-present-3s",
@@ -1854,7 +1854,7 @@
    "infinitive": "dire",
    "tense": "présent",
    "table": "dire au présent",
-   "reminder": "dire au présent : je dis, tu dis, il dit, nous disons, vous dites, ils disent."
+   "reminder": "dire au présent : je dis, tu dis, il dit, nous disons, vous dites, ils disent."
   },
   {
    "id": "dire-present-1p",
@@ -1864,7 +1864,7 @@
    "infinitive": "dire",
    "tense": "présent",
    "table": "dire au présent",
-   "reminder": "dire au présent : je dis, tu dis, il dit, nous disons, vous dites, ils disent."
+   "reminder": "dire au présent : je dis, tu dis, il dit, nous disons, vous dites, ils disent."
   },
   {
    "id": "dire-present-2p",
@@ -1874,7 +1874,7 @@
    "infinitive": "dire",
    "tense": "présent",
    "table": "dire au présent",
-   "reminder": "dire au présent : je dis, tu dis, il dit, nous disons, vous dites, ils disent."
+   "reminder": "dire au présent : je dis, tu dis, il dit, nous disons, vous dites, ils disent."
   },
   {
    "id": "dire-present-3p",
@@ -1884,7 +1884,7 @@
    "infinitive": "dire",
    "tense": "présent",
    "table": "dire au présent",
-   "reminder": "dire au présent : je dis, tu dis, il dit, nous disons, vous dites, ils disent."
+   "reminder": "dire au présent : je dis, tu dis, il dit, nous disons, vous dites, ils disent."
   },
   {
    "id": "dire-futur-1s",
@@ -1894,7 +1894,7 @@
    "infinitive": "dire",
    "tense": "futur",
    "table": "dire au futur",
-   "reminder": "dire au futur : je dirai, tu diras, il dira, nous dirons, vous direz, ils diront."
+   "reminder": "dire au futur : je dirai, tu diras, il dira, nous dirons, vous direz, ils diront."
   },
   {
    "id": "dire-futur-2s",
@@ -1904,7 +1904,7 @@
    "infinitive": "dire",
    "tense": "futur",
    "table": "dire au futur",
-   "reminder": "dire au futur : je dirai, tu diras, il dira, nous dirons, vous direz, ils diront."
+   "reminder": "dire au futur : je dirai, tu diras, il dira, nous dirons, vous direz, ils diront."
   },
   {
    "id": "dire-futur-3s",
@@ -1914,7 +1914,7 @@
    "infinitive": "dire",
    "tense": "futur",
    "table": "dire au futur",
-   "reminder": "dire au futur : je dirai, tu diras, il dira, nous dirons, vous direz, ils diront."
+   "reminder": "dire au futur : je dirai, tu diras, il dira, nous dirons, vous direz, ils diront."
   },
   {
    "id": "dire-futur-1p",
@@ -1924,7 +1924,7 @@
    "infinitive": "dire",
    "tense": "futur",
    "table": "dire au futur",
-   "reminder": "dire au futur : je dirai, tu diras, il dira, nous dirons, vous direz, ils diront."
+   "reminder": "dire au futur : je dirai, tu diras, il dira, nous dirons, vous direz, ils diront."
   },
   {
    "id": "dire-futur-2p",
@@ -1934,7 +1934,7 @@
    "infinitive": "dire",
    "tense": "futur",
    "table": "dire au futur",
-   "reminder": "dire au futur : je dirai, tu diras, il dira, nous dirons, vous direz, ils diront."
+   "reminder": "dire au futur : je dirai, tu diras, il dira, nous dirons, vous direz, ils diront."
   },
   {
    "id": "dire-futur-3p",
@@ -1944,7 +1944,7 @@
    "infinitive": "dire",
    "tense": "futur",
    "table": "dire au futur",
-   "reminder": "dire au futur : je dirai, tu diras, il dira, nous dirons, vous direz, ils diront."
+   "reminder": "dire au futur : je dirai, tu diras, il dira, nous dirons, vous direz, ils diront."
   },
   {
    "id": "dire-imparfait-1s",
@@ -1954,7 +1954,7 @@
    "infinitive": "dire",
    "tense": "imparfait",
    "table": "dire à l'imparfait",
-   "reminder": "dire à l'imparfait : je disais, tu disais, il disait, nous disions, vous disiez, ils disaient."
+   "reminder": "dire à l'imparfait : je disais, tu disais, il disait, nous disions, vous disiez, ils disaient."
   },
   {
    "id": "dire-imparfait-2s",
@@ -1964,7 +1964,7 @@
    "infinitive": "dire",
    "tense": "imparfait",
    "table": "dire à l'imparfait",
-   "reminder": "dire à l'imparfait : je disais, tu disais, il disait, nous disions, vous disiez, ils disaient."
+   "reminder": "dire à l'imparfait : je disais, tu disais, il disait, nous disions, vous disiez, ils disaient."
   },
   {
    "id": "dire-imparfait-3s",
@@ -1974,7 +1974,7 @@
    "infinitive": "dire",
    "tense": "imparfait",
    "table": "dire à l'imparfait",
-   "reminder": "dire à l'imparfait : je disais, tu disais, il disait, nous disions, vous disiez, ils disaient."
+   "reminder": "dire à l'imparfait : je disais, tu disais, il disait, nous disions, vous disiez, ils disaient."
   },
   {
    "id": "dire-imparfait-1p",
@@ -1984,7 +1984,7 @@
    "infinitive": "dire",
    "tense": "imparfait",
    "table": "dire à l'imparfait",
-   "reminder": "dire à l'imparfait : je disais, tu disais, il disait, nous disions, vous disiez, ils disaient."
+   "reminder": "dire à l'imparfait : je disais, tu disais, il disait, nous disions, vous disiez, ils disaient."
   },
   {
    "id": "dire-imparfait-2p",
@@ -1994,7 +1994,7 @@
    "infinitive": "dire",
    "tense": "imparfait",
    "table": "dire à l'imparfait",
-   "reminder": "dire à l'imparfait : je disais, tu disais, il disait, nous disions, vous disiez, ils disaient."
+   "reminder": "dire à l'imparfait : je disais, tu disais, il disait, nous disions, vous disiez, ils disaient."
   },
   {
    "id": "dire-imparfait-3p",
@@ -2004,7 +2004,7 @@
    "infinitive": "dire",
    "tense": "imparfait",
    "table": "dire à l'imparfait",
-   "reminder": "dire à l'imparfait : je disais, tu disais, il disait, nous disions, vous disiez, ils disaient."
+   "reminder": "dire à l'imparfait : je disais, tu disais, il disait, nous disions, vous disiez, ils disaient."
   },
   {
    "id": "dire-passe-compose-1s",
@@ -2014,7 +2014,7 @@
    "infinitive": "dire",
    "tense": "passé composé",
    "table": "dire au passé composé",
-   "reminder": "dire au passé composé : j'ai dit, tu as dit, il a dit, nous avons dit, vous avez dit, ils ont dit."
+   "reminder": "dire au passé composé : j'ai dit, tu as dit, il a dit, nous avons dit, vous avez dit, ils ont dit."
   },
   {
    "id": "dire-passe-compose-2s",
@@ -2024,7 +2024,7 @@
    "infinitive": "dire",
    "tense": "passé composé",
    "table": "dire au passé composé",
-   "reminder": "dire au passé composé : j'ai dit, tu as dit, il a dit, nous avons dit, vous avez dit, ils ont dit."
+   "reminder": "dire au passé composé : j'ai dit, tu as dit, il a dit, nous avons dit, vous avez dit, ils ont dit."
   },
   {
    "id": "dire-passe-compose-3s",
@@ -2034,7 +2034,7 @@
    "infinitive": "dire",
    "tense": "passé composé",
    "table": "dire au passé composé",
-   "reminder": "dire au passé composé : j'ai dit, tu as dit, il a dit, nous avons dit, vous avez dit, ils ont dit."
+   "reminder": "dire au passé composé : j'ai dit, tu as dit, il a dit, nous avons dit, vous avez dit, ils ont dit."
   },
   {
    "id": "dire-passe-compose-1p",
@@ -2044,7 +2044,7 @@
    "infinitive": "dire",
    "tense": "passé composé",
    "table": "dire au passé composé",
-   "reminder": "dire au passé composé : j'ai dit, tu as dit, il a dit, nous avons dit, vous avez dit, ils ont dit."
+   "reminder": "dire au passé composé : j'ai dit, tu as dit, il a dit, nous avons dit, vous avez dit, ils ont dit."
   },
   {
    "id": "dire-passe-compose-2p",
@@ -2054,7 +2054,7 @@
    "infinitive": "dire",
    "tense": "passé composé",
    "table": "dire au passé composé",
-   "reminder": "dire au passé composé : j'ai dit, tu as dit, il a dit, nous avons dit, vous avez dit, ils ont dit."
+   "reminder": "dire au passé composé : j'ai dit, tu as dit, il a dit, nous avons dit, vous avez dit, ils ont dit."
   },
   {
    "id": "dire-passe-compose-3p",
@@ -2064,7 +2064,7 @@
    "infinitive": "dire",
    "tense": "passé composé",
    "table": "dire au passé composé",
-   "reminder": "dire au passé composé : j'ai dit, tu as dit, il a dit, nous avons dit, vous avez dit, ils ont dit."
+   "reminder": "dire au passé composé : j'ai dit, tu as dit, il a dit, nous avons dit, vous avez dit, ils ont dit."
   },
   {
    "id": "faire-present-1s",
@@ -2074,7 +2074,7 @@
    "infinitive": "faire",
    "tense": "présent",
    "table": "faire au présent",
-   "reminder": "faire au présent : je fais, tu fais, il fait, nous faisons, vous faites, ils font."
+   "reminder": "faire au présent : je fais, tu fais, il fait, nous faisons, vous faites, ils font."
   },
   {
    "id": "faire-present-2s",
@@ -2084,7 +2084,7 @@
    "infinitive": "faire",
    "tense": "présent",
    "table": "faire au présent",
-   "reminder": "faire au présent : je fais, tu fais, il fait, nous faisons, vous faites, ils font."
+   "reminder": "faire au présent : je fais, tu fais, il fait, nous faisons, vous faites, ils font."
   },
   {
    "id": "faire-present-3s",
@@ -2094,7 +2094,7 @@
    "infinitive": "faire",
    "tense": "présent",
    "table": "faire au présent",
-   "reminder": "faire au présent : je fais, tu fais, il fait, nous faisons, vous faites, ils font."
+   "reminder": "faire au présent : je fais, tu fais, il fait, nous faisons, vous faites, ils font."
   },
   {
    "id": "faire-present-1p",
@@ -2104,7 +2104,7 @@
    "infinitive": "faire",
    "tense": "présent",
    "table": "faire au présent",
-   "reminder": "faire au présent : je fais, tu fais, il fait, nous faisons, vous faites, ils font."
+   "reminder": "faire au présent : je fais, tu fais, il fait, nous faisons, vous faites, ils font."
   },
   {
    "id": "faire-present-2p",
@@ -2114,7 +2114,7 @@
    "infinitive": "faire",
    "tense": "présent",
    "table": "faire au présent",
-   "reminder": "faire au présent : je fais, tu fais, il fait, nous faisons, vous faites, ils font."
+   "reminder": "faire au présent : je fais, tu fais, il fait, nous faisons, vous faites, ils font."
   },
   {
    "id": "faire-present-3p",
@@ -2124,7 +2124,7 @@
    "infinitive": "faire",
    "tense": "présent",
    "table": "faire au présent",
-   "reminder": "faire au présent : je fais, tu fais, il fait, nous faisons, vous faites, ils font."
+   "reminder": "faire au présent : je fais, tu fais, il fait, nous faisons, vous faites, ils font."
   },
   {
    "id": "faire-futur-1s",
@@ -2134,7 +2134,7 @@
    "infinitive": "faire",
    "tense": "futur",
    "table": "faire au futur",
-   "reminder": "faire au futur : je ferai, tu feras, il fera, nous ferons, vous ferez, ils feront."
+   "reminder": "faire au futur : je ferai, tu feras, il fera, nous ferons, vous ferez, ils feront."
   },
   {
    "id": "faire-futur-2s",
@@ -2144,7 +2144,7 @@
    "infinitive": "faire",
    "tense": "futur",
    "table": "faire au futur",
-   "reminder": "faire au futur : je ferai, tu feras, il fera, nous ferons, vous ferez, ils feront."
+   "reminder": "faire au futur : je ferai, tu feras, il fera, nous ferons, vous ferez, ils feront."
   },
   {
    "id": "faire-futur-3s",
@@ -2154,7 +2154,7 @@
    "infinitive": "faire",
    "tense": "futur",
    "table": "faire au futur",
-   "reminder": "faire au futur : je ferai, tu feras, il fera, nous ferons, vous ferez, ils feront."
+   "reminder": "faire au futur : je ferai, tu feras, il fera, nous ferons, vous ferez, ils feront."
   },
   {
    "id": "faire-futur-1p",
@@ -2164,7 +2164,7 @@
    "infinitive": "faire",
    "tense": "futur",
    "table": "faire au futur",
-   "reminder": "faire au futur : je ferai, tu feras, il fera, nous ferons, vous ferez, ils feront."
+   "reminder": "faire au futur : je ferai, tu feras, il fera, nous ferons, vous ferez, ils feront."
   },
   {
    "id": "faire-futur-2p",
@@ -2174,7 +2174,7 @@
    "infinitive": "faire",
    "tense": "futur",
    "table": "faire au futur",
-   "reminder": "faire au futur : je ferai, tu feras, il fera, nous ferons, vous ferez, ils feront."
+   "reminder": "faire au futur : je ferai, tu feras, il fera, nous ferons, vous ferez, ils feront."
   },
   {
    "id": "faire-futur-3p",
@@ -2184,7 +2184,7 @@
    "infinitive": "faire",
    "tense": "futur",
    "table": "faire au futur",
-   "reminder": "faire au futur : je ferai, tu feras, il fera, nous ferons, vous ferez, ils feront."
+   "reminder": "faire au futur : je ferai, tu feras, il fera, nous ferons, vous ferez, ils feront."
   },
   {
    "id": "faire-imparfait-1s",
@@ -2194,7 +2194,7 @@
    "infinitive": "faire",
    "tense": "imparfait",
    "table": "faire à l'imparfait",
-   "reminder": "faire à l'imparfait : je faisais, tu faisais, il faisait, nous faisions, vous faisiez, ils faisaient."
+   "reminder": "faire à l'imparfait : je faisais, tu faisais, il faisait, nous faisions, vous faisiez, ils faisaient."
   },
   {
    "id": "faire-imparfait-2s",
@@ -2204,7 +2204,7 @@
    "infinitive": "faire",
    "tense": "imparfait",
    "table": "faire à l'imparfait",
-   "reminder": "faire à l'imparfait : je faisais, tu faisais, il faisait, nous faisions, vous faisiez, ils faisaient."
+   "reminder": "faire à l'imparfait : je faisais, tu faisais, il faisait, nous faisions, vous faisiez, ils faisaient."
   },
   {
    "id": "faire-imparfait-3s",
@@ -2214,7 +2214,7 @@
    "infinitive": "faire",
    "tense": "imparfait",
    "table": "faire à l'imparfait",
-   "reminder": "faire à l'imparfait : je faisais, tu faisais, il faisait, nous faisions, vous faisiez, ils faisaient."
+   "reminder": "faire à l'imparfait : je faisais, tu faisais, il faisait, nous faisions, vous faisiez, ils faisaient."
   },
   {
    "id": "faire-imparfait-1p",
@@ -2224,7 +2224,7 @@
    "infinitive": "faire",
    "tense": "imparfait",
    "table": "faire à l'imparfait",
-   "reminder": "faire à l'imparfait : je faisais, tu faisais, il faisait, nous faisions, vous faisiez, ils faisaient."
+   "reminder": "faire à l'imparfait : je faisais, tu faisais, il faisait, nous faisions, vous faisiez, ils faisaient."
   },
   {
    "id": "faire-imparfait-2p",
@@ -2234,7 +2234,7 @@
    "infinitive": "faire",
    "tense": "imparfait",
    "table": "faire à l'imparfait",
-   "reminder": "faire à l'imparfait : je faisais, tu faisais, il faisait, nous faisions, vous faisiez, ils faisaient."
+   "reminder": "faire à l'imparfait : je faisais, tu faisais, il faisait, nous faisions, vous faisiez, ils faisaient."
   },
   {
    "id": "faire-imparfait-3p",
@@ -2244,7 +2244,7 @@
    "infinitive": "faire",
    "tense": "imparfait",
    "table": "faire à l'imparfait",
-   "reminder": "faire à l'imparfait : je faisais, tu faisais, il faisait, nous faisions, vous faisiez, ils faisaient."
+   "reminder": "faire à l'imparfait : je faisais, tu faisais, il faisait, nous faisions, vous faisiez, ils faisaient."
   },
   {
    "id": "faire-passe-compose-1s",
@@ -2254,7 +2254,7 @@
    "infinitive": "faire",
    "tense": "passé composé",
    "table": "faire au passé composé",
-   "reminder": "faire au passé composé : j'ai fait, tu as fait, il a fait, nous avons fait, vous avez fait, ils ont fait."
+   "reminder": "faire au passé composé : j'ai fait, tu as fait, il a fait, nous avons fait, vous avez fait, ils ont fait."
   },
   {
    "id": "faire-passe-compose-2s",
@@ -2264,7 +2264,7 @@
    "infinitive": "faire",
    "tense": "passé composé",
    "table": "faire au passé composé",
-   "reminder": "faire au passé composé : j'ai fait, tu as fait, il a fait, nous avons fait, vous avez fait, ils ont fait."
+   "reminder": "faire au passé composé : j'ai fait, tu as fait, il a fait, nous avons fait, vous avez fait, ils ont fait."
   },
   {
    "id": "faire-passe-compose-3s",
@@ -2274,7 +2274,7 @@
    "infinitive": "faire",
    "tense": "passé composé",
    "table": "faire au passé composé",
-   "reminder": "faire au passé composé : j'ai fait, tu as fait, il a fait, nous avons fait, vous avez fait, ils ont fait."
+   "reminder": "faire au passé composé : j'ai fait, tu as fait, il a fait, nous avons fait, vous avez fait, ils ont fait."
   },
   {
    "id": "faire-passe-compose-1p",
@@ -2284,7 +2284,7 @@
    "infinitive": "faire",
    "tense": "passé composé",
    "table": "faire au passé composé",
-   "reminder": "faire au passé composé : j'ai fait, tu as fait, il a fait, nous avons fait, vous avez fait, ils ont fait."
+   "reminder": "faire au passé composé : j'ai fait, tu as fait, il a fait, nous avons fait, vous avez fait, ils ont fait."
   },
   {
    "id": "faire-passe-compose-2p",
@@ -2294,7 +2294,7 @@
    "infinitive": "faire",
    "tense": "passé composé",
    "table": "faire au passé composé",
-   "reminder": "faire au passé composé : j'ai fait, tu as fait, il a fait, nous avons fait, vous avez fait, ils ont fait."
+   "reminder": "faire au passé composé : j'ai fait, tu as fait, il a fait, nous avons fait, vous avez fait, ils ont fait."
   },
   {
    "id": "faire-passe-compose-3p",
@@ -2304,7 +2304,7 @@
    "infinitive": "faire",
    "tense": "passé composé",
    "table": "faire au passé composé",
-   "reminder": "faire au passé composé : j'ai fait, tu as fait, il a fait, nous avons fait, vous avez fait, ils ont fait."
+   "reminder": "faire au passé composé : j'ai fait, tu as fait, il a fait, nous avons fait, vous avez fait, ils ont fait."
   },
   {
    "id": "pouvoir-present-1s",
@@ -2314,7 +2314,7 @@
    "infinitive": "pouvoir",
    "tense": "présent",
    "table": "pouvoir au présent",
-   "reminder": "pouvoir au présent : je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent."
+   "reminder": "pouvoir au présent : je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent."
   },
   {
    "id": "pouvoir-present-2s",
@@ -2324,7 +2324,7 @@
    "infinitive": "pouvoir",
    "tense": "présent",
    "table": "pouvoir au présent",
-   "reminder": "pouvoir au présent : je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent."
+   "reminder": "pouvoir au présent : je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent."
   },
   {
    "id": "pouvoir-present-3s",
@@ -2334,7 +2334,7 @@
    "infinitive": "pouvoir",
    "tense": "présent",
    "table": "pouvoir au présent",
-   "reminder": "pouvoir au présent : je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent."
+   "reminder": "pouvoir au présent : je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent."
   },
   {
    "id": "pouvoir-present-1p",
@@ -2344,7 +2344,7 @@
    "infinitive": "pouvoir",
    "tense": "présent",
    "table": "pouvoir au présent",
-   "reminder": "pouvoir au présent : je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent."
+   "reminder": "pouvoir au présent : je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent."
   },
   {
    "id": "pouvoir-present-2p",
@@ -2354,7 +2354,7 @@
    "infinitive": "pouvoir",
    "tense": "présent",
    "table": "pouvoir au présent",
-   "reminder": "pouvoir au présent : je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent."
+   "reminder": "pouvoir au présent : je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent."
   },
   {
    "id": "pouvoir-present-3p",
@@ -2364,7 +2364,7 @@
    "infinitive": "pouvoir",
    "tense": "présent",
    "table": "pouvoir au présent",
-   "reminder": "pouvoir au présent : je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent."
+   "reminder": "pouvoir au présent : je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent."
   },
   {
    "id": "pouvoir-futur-1s",
@@ -2374,7 +2374,7 @@
    "infinitive": "pouvoir",
    "tense": "futur",
    "table": "pouvoir au futur",
-   "reminder": "pouvoir au futur : je pourrai, tu pourras, il pourra, nous pourrons, vous pourrez, ils pourront."
+   "reminder": "pouvoir au futur : je pourrai, tu pourras, il pourra, nous pourrons, vous pourrez, ils pourront."
   },
   {
    "id": "pouvoir-futur-2s",
@@ -2384,7 +2384,7 @@
    "infinitive": "pouvoir",
    "tense": "futur",
    "table": "pouvoir au futur",
-   "reminder": "pouvoir au futur : je pourrai, tu pourras, il pourra, nous pourrons, vous pourrez, ils pourront."
+   "reminder": "pouvoir au futur : je pourrai, tu pourras, il pourra, nous pourrons, vous pourrez, ils pourront."
   },
   {
    "id": "pouvoir-futur-3s",
@@ -2394,7 +2394,7 @@
    "infinitive": "pouvoir",
    "tense": "futur",
    "table": "pouvoir au futur",
-   "reminder": "pouvoir au futur : je pourrai, tu pourras, il pourra, nous pourrons, vous pourrez, ils pourront."
+   "reminder": "pouvoir au futur : je pourrai, tu pourras, il pourra, nous pourrons, vous pourrez, ils pourront."
   },
   {
    "id": "pouvoir-futur-1p",
@@ -2404,7 +2404,7 @@
    "infinitive": "pouvoir",
    "tense": "futur",
    "table": "pouvoir au futur",
-   "reminder": "pouvoir au futur : je pourrai, tu pourras, il pourra, nous pourrons, vous pourrez, ils pourront."
+   "reminder": "pouvoir au futur : je pourrai, tu pourras, il pourra, nous pourrons, vous pourrez, ils pourront."
   },
   {
    "id": "pouvoir-futur-2p",
@@ -2414,7 +2414,7 @@
    "infinitive": "pouvoir",
    "tense": "futur",
    "table": "pouvoir au futur",
-   "reminder": "pouvoir au futur : je pourrai, tu pourras, il pourra, nous pourrons, vous pourrez, ils pourront."
+   "reminder": "pouvoir au futur : je pourrai, tu pourras, il pourra, nous pourrons, vous pourrez, ils pourront."
   },
   {
    "id": "pouvoir-futur-3p",
@@ -2424,7 +2424,7 @@
    "infinitive": "pouvoir",
    "tense": "futur",
    "table": "pouvoir au futur",
-   "reminder": "pouvoir au futur : je pourrai, tu pourras, il pourra, nous pourrons, vous pourrez, ils pourront."
+   "reminder": "pouvoir au futur : je pourrai, tu pourras, il pourra, nous pourrons, vous pourrez, ils pourront."
   },
   {
    "id": "pouvoir-imparfait-1s",
@@ -2434,7 +2434,7 @@
    "infinitive": "pouvoir",
    "tense": "imparfait",
    "table": "pouvoir à l'imparfait",
-   "reminder": "pouvoir à l'imparfait : je pouvais, tu pouvais, il pouvait, nous pouvions, vous pouviez, ils pouvaient."
+   "reminder": "pouvoir à l'imparfait : je pouvais, tu pouvais, il pouvait, nous pouvions, vous pouviez, ils pouvaient."
   },
   {
    "id": "pouvoir-imparfait-2s",
@@ -2444,7 +2444,7 @@
    "infinitive": "pouvoir",
    "tense": "imparfait",
    "table": "pouvoir à l'imparfait",
-   "reminder": "pouvoir à l'imparfait : je pouvais, tu pouvais, il pouvait, nous pouvions, vous pouviez, ils pouvaient."
+   "reminder": "pouvoir à l'imparfait : je pouvais, tu pouvais, il pouvait, nous pouvions, vous pouviez, ils pouvaient."
   },
   {
    "id": "pouvoir-imparfait-3s",
@@ -2454,7 +2454,7 @@
    "infinitive": "pouvoir",
    "tense": "imparfait",
    "table": "pouvoir à l'imparfait",
-   "reminder": "pouvoir à l'imparfait : je pouvais, tu pouvais, il pouvait, nous pouvions, vous pouviez, ils pouvaient."
+   "reminder": "pouvoir à l'imparfait : je pouvais, tu pouvais, il pouvait, nous pouvions, vous pouviez, ils pouvaient."
   },
   {
    "id": "pouvoir-imparfait-1p",
@@ -2464,7 +2464,7 @@
    "infinitive": "pouvoir",
    "tense": "imparfait",
    "table": "pouvoir à l'imparfait",
-   "reminder": "pouvoir à l'imparfait : je pouvais, tu pouvais, il pouvait, nous pouvions, vous pouviez, ils pouvaient."
+   "reminder": "pouvoir à l'imparfait : je pouvais, tu pouvais, il pouvait, nous pouvions, vous pouviez, ils pouvaient."
   },
   {
    "id": "pouvoir-imparfait-2p",
@@ -2474,7 +2474,7 @@
    "infinitive": "pouvoir",
    "tense": "imparfait",
    "table": "pouvoir à l'imparfait",
-   "reminder": "pouvoir à l'imparfait : je pouvais, tu pouvais, il pouvait, nous pouvions, vous pouviez, ils pouvaient."
+   "reminder": "pouvoir à l'imparfait : je pouvais, tu pouvais, il pouvait, nous pouvions, vous pouviez, ils pouvaient."
   },
   {
    "id": "pouvoir-imparfait-3p",
@@ -2484,7 +2484,7 @@
    "infinitive": "pouvoir",
    "tense": "imparfait",
    "table": "pouvoir à l'imparfait",
-   "reminder": "pouvoir à l'imparfait : je pouvais, tu pouvais, il pouvait, nous pouvions, vous pouviez, ils pouvaient."
+   "reminder": "pouvoir à l'imparfait : je pouvais, tu pouvais, il pouvait, nous pouvions, vous pouviez, ils pouvaient."
   },
   {
    "id": "pouvoir-passe-compose-1s",
@@ -2494,7 +2494,7 @@
    "infinitive": "pouvoir",
    "tense": "passé composé",
    "table": "pouvoir au passé composé",
-   "reminder": "pouvoir au passé composé : j'ai pu, tu as pu, il a pu, nous avons pu, vous avez pu, ils ont pu."
+   "reminder": "pouvoir au passé composé : j'ai pu, tu as pu, il a pu, nous avons pu, vous avez pu, ils ont pu."
   },
   {
    "id": "pouvoir-passe-compose-2s",
@@ -2504,7 +2504,7 @@
    "infinitive": "pouvoir",
    "tense": "passé composé",
    "table": "pouvoir au passé composé",
-   "reminder": "pouvoir au passé composé : j'ai pu, tu as pu, il a pu, nous avons pu, vous avez pu, ils ont pu."
+   "reminder": "pouvoir au passé composé : j'ai pu, tu as pu, il a pu, nous avons pu, vous avez pu, ils ont pu."
   },
   {
    "id": "pouvoir-passe-compose-3s",
@@ -2514,7 +2514,7 @@
    "infinitive": "pouvoir",
    "tense": "passé composé",
    "table": "pouvoir au passé composé",
-   "reminder": "pouvoir au passé composé : j'ai pu, tu as pu, il a pu, nous avons pu, vous avez pu, ils ont pu."
+   "reminder": "pouvoir au passé composé : j'ai pu, tu as pu, il a pu, nous avons pu, vous avez pu, ils ont pu."
   },
   {
    "id": "pouvoir-passe-compose-1p",
@@ -2524,7 +2524,7 @@
    "infinitive": "pouvoir",
    "tense": "passé composé",
    "table": "pouvoir au passé composé",
-   "reminder": "pouvoir au passé composé : j'ai pu, tu as pu, il a pu, nous avons pu, vous avez pu, ils ont pu."
+   "reminder": "pouvoir au passé composé : j'ai pu, tu as pu, il a pu, nous avons pu, vous avez pu, ils ont pu."
   },
   {
    "id": "pouvoir-passe-compose-2p",
@@ -2534,7 +2534,7 @@
    "infinitive": "pouvoir",
    "tense": "passé composé",
    "table": "pouvoir au passé composé",
-   "reminder": "pouvoir au passé composé : j'ai pu, tu as pu, il a pu, nous avons pu, vous avez pu, ils ont pu."
+   "reminder": "pouvoir au passé composé : j'ai pu, tu as pu, il a pu, nous avons pu, vous avez pu, ils ont pu."
   },
   {
    "id": "pouvoir-passe-compose-3p",
@@ -2544,7 +2544,7 @@
    "infinitive": "pouvoir",
    "tense": "passé composé",
    "table": "pouvoir au passé composé",
-   "reminder": "pouvoir au passé composé : j'ai pu, tu as pu, il a pu, nous avons pu, vous avez pu, ils ont pu."
+   "reminder": "pouvoir au passé composé : j'ai pu, tu as pu, il a pu, nous avons pu, vous avez pu, ils ont pu."
   },
   {
    "id": "partir-present-1s",
@@ -2554,7 +2554,7 @@
    "infinitive": "partir",
    "tense": "présent",
    "table": "partir au présent",
-   "reminder": "partir au présent : je pars, tu pars, il part, nous partons, vous partez, ils partent."
+   "reminder": "partir au présent : je pars, tu pars, il part, nous partons, vous partez, ils partent."
   },
   {
    "id": "partir-present-2s",
@@ -2564,7 +2564,7 @@
    "infinitive": "partir",
    "tense": "présent",
    "table": "partir au présent",
-   "reminder": "partir au présent : je pars, tu pars, il part, nous partons, vous partez, ils partent."
+   "reminder": "partir au présent : je pars, tu pars, il part, nous partons, vous partez, ils partent."
   },
   {
    "id": "partir-present-3s",
@@ -2574,7 +2574,7 @@
    "infinitive": "partir",
    "tense": "présent",
    "table": "partir au présent",
-   "reminder": "partir au présent : je pars, tu pars, il part, nous partons, vous partez, ils partent."
+   "reminder": "partir au présent : je pars, tu pars, il part, nous partons, vous partez, ils partent."
   },
   {
    "id": "partir-present-1p",
@@ -2584,7 +2584,7 @@
    "infinitive": "partir",
    "tense": "présent",
    "table": "partir au présent",
-   "reminder": "partir au présent : je pars, tu pars, il part, nous partons, vous partez, ils partent."
+   "reminder": "partir au présent : je pars, tu pars, il part, nous partons, vous partez, ils partent."
   },
   {
    "id": "partir-present-2p",
@@ -2594,7 +2594,7 @@
    "infinitive": "partir",
    "tense": "présent",
    "table": "partir au présent",
-   "reminder": "partir au présent : je pars, tu pars, il part, nous partons, vous partez, ils partent."
+   "reminder": "partir au présent : je pars, tu pars, il part, nous partons, vous partez, ils partent."
   },
   {
    "id": "partir-present-3p",
@@ -2604,7 +2604,7 @@
    "infinitive": "partir",
    "tense": "présent",
    "table": "partir au présent",
-   "reminder": "partir au présent : je pars, tu pars, il part, nous partons, vous partez, ils partent."
+   "reminder": "partir au présent : je pars, tu pars, il part, nous partons, vous partez, ils partent."
   },
   {
    "id": "partir-futur-1s",
@@ -2614,7 +2614,7 @@
    "infinitive": "partir",
    "tense": "futur",
    "table": "partir au futur",
-   "reminder": "partir au futur : je partirai, tu partiras, il partira, nous partirons, vous partirez, ils partiront."
+   "reminder": "partir au futur : je partirai, tu partiras, il partira, nous partirons, vous partirez, ils partiront."
   },
   {
    "id": "partir-futur-2s",
@@ -2624,7 +2624,7 @@
    "infinitive": "partir",
    "tense": "futur",
    "table": "partir au futur",
-   "reminder": "partir au futur : je partirai, tu partiras, il partira, nous partirons, vous partirez, ils partiront."
+   "reminder": "partir au futur : je partirai, tu partiras, il partira, nous partirons, vous partirez, ils partiront."
   },
   {
    "id": "partir-futur-3s",
@@ -2634,7 +2634,7 @@
    "infinitive": "partir",
    "tense": "futur",
    "table": "partir au futur",
-   "reminder": "partir au futur : je partirai, tu partiras, il partira, nous partirons, vous partirez, ils partiront."
+   "reminder": "partir au futur : je partirai, tu partiras, il partira, nous partirons, vous partirez, ils partiront."
   },
   {
    "id": "partir-futur-1p",
@@ -2644,7 +2644,7 @@
    "infinitive": "partir",
    "tense": "futur",
    "table": "partir au futur",
-   "reminder": "partir au futur : je partirai, tu partiras, il partira, nous partirons, vous partirez, ils partiront."
+   "reminder": "partir au futur : je partirai, tu partiras, il partira, nous partirons, vous partirez, ils partiront."
   },
   {
    "id": "partir-futur-2p",
@@ -2654,7 +2654,7 @@
    "infinitive": "partir",
    "tense": "futur",
    "table": "partir au futur",
-   "reminder": "partir au futur : je partirai, tu partiras, il partira, nous partirons, vous partirez, ils partiront."
+   "reminder": "partir au futur : je partirai, tu partiras, il partira, nous partirons, vous partirez, ils partiront."
   },
   {
    "id": "partir-futur-3p",
@@ -2664,7 +2664,7 @@
    "infinitive": "partir",
    "tense": "futur",
    "table": "partir au futur",
-   "reminder": "partir au futur : je partirai, tu partiras, il partira, nous partirons, vous partirez, ils partiront."
+   "reminder": "partir au futur : je partirai, tu partiras, il partira, nous partirons, vous partirez, ils partiront."
   },
   {
    "id": "partir-imparfait-1s",
@@ -2674,7 +2674,7 @@
    "infinitive": "partir",
    "tense": "imparfait",
    "table": "partir à l'imparfait",
-   "reminder": "partir à l'imparfait : je partais, tu partais, il partait, nous partions, vous partiez, ils partaient."
+   "reminder": "partir à l'imparfait : je partais, tu partais, il partait, nous partions, vous partiez, ils partaient."
   },
   {
    "id": "partir-imparfait-2s",
@@ -2684,7 +2684,7 @@
    "infinitive": "partir",
    "tense": "imparfait",
    "table": "partir à l'imparfait",
-   "reminder": "partir à l'imparfait : je partais, tu partais, il partait, nous partions, vous partiez, ils partaient."
+   "reminder": "partir à l'imparfait : je partais, tu partais, il partait, nous partions, vous partiez, ils partaient."
   },
   {
    "id": "partir-imparfait-3s",
@@ -2694,7 +2694,7 @@
    "infinitive": "partir",
    "tense": "imparfait",
    "table": "partir à l'imparfait",
-   "reminder": "partir à l'imparfait : je partais, tu partais, il partait, nous partions, vous partiez, ils partaient."
+   "reminder": "partir à l'imparfait : je partais, tu partais, il partait, nous partions, vous partiez, ils partaient."
   },
   {
    "id": "partir-imparfait-1p",
@@ -2704,7 +2704,7 @@
    "infinitive": "partir",
    "tense": "imparfait",
    "table": "partir à l'imparfait",
-   "reminder": "partir à l'imparfait : je partais, tu partais, il partait, nous partions, vous partiez, ils partaient."
+   "reminder": "partir à l'imparfait : je partais, tu partais, il partait, nous partions, vous partiez, ils partaient."
   },
   {
    "id": "partir-imparfait-2p",
@@ -2714,7 +2714,7 @@
    "infinitive": "partir",
    "tense": "imparfait",
    "table": "partir à l'imparfait",
-   "reminder": "partir à l'imparfait : je partais, tu partais, il partait, nous partions, vous partiez, ils partaient."
+   "reminder": "partir à l'imparfait : je partais, tu partais, il partait, nous partions, vous partiez, ils partaient."
   },
   {
    "id": "partir-imparfait-3p",
@@ -2724,7 +2724,7 @@
    "infinitive": "partir",
    "tense": "imparfait",
    "table": "partir à l'imparfait",
-   "reminder": "partir à l'imparfait : je partais, tu partais, il partait, nous partions, vous partiez, ils partaient."
+   "reminder": "partir à l'imparfait : je partais, tu partais, il partait, nous partions, vous partiez, ils partaient."
   },
   {
    "id": "partir-passe-compose-1s",
@@ -2734,7 +2734,7 @@
    "infinitive": "partir",
    "tense": "passé composé",
    "table": "partir au passé composé",
-   "reminder": "partir au passé composé : je suis parti, tu es parti, il est parti, nous sommes partis, vous êtes partis, ils sont partis. Avec « être », le participe s'accorde avec le sujet : elle est partie, elles sont parties."
+   "reminder": "partir au passé composé : je suis parti, tu es parti, il est parti, nous sommes partis, vous êtes partis, ils sont partis. Avec « être », le participe s'accorde avec le sujet : elle est partie, elles sont parties."
   },
   {
    "id": "partir-passe-compose-2s",
@@ -2744,7 +2744,7 @@
    "infinitive": "partir",
    "tense": "passé composé",
    "table": "partir au passé composé",
-   "reminder": "partir au passé composé : je suis parti, tu es parti, il est parti, nous sommes partis, vous êtes partis, ils sont partis. Avec « être », le participe s'accorde avec le sujet : elle est partie, elles sont parties."
+   "reminder": "partir au passé composé : je suis parti, tu es parti, il est parti, nous sommes partis, vous êtes partis, ils sont partis. Avec « être », le participe s'accorde avec le sujet : elle est partie, elles sont parties."
   },
   {
    "id": "partir-passe-compose-3s",
@@ -2754,7 +2754,7 @@
    "infinitive": "partir",
    "tense": "passé composé",
    "table": "partir au passé composé",
-   "reminder": "partir au passé composé : je suis parti, tu es parti, il est parti, nous sommes partis, vous êtes partis, ils sont partis. Avec « être », le participe s'accorde avec le sujet : elle est partie, elles sont parties."
+   "reminder": "partir au passé composé : je suis parti, tu es parti, il est parti, nous sommes partis, vous êtes partis, ils sont partis. Avec « être », le participe s'accorde avec le sujet : elle est partie, elles sont parties."
   },
   {
    "id": "partir-passe-compose-1p",
@@ -2764,7 +2764,7 @@
    "infinitive": "partir",
    "tense": "passé composé",
    "table": "partir au passé composé",
-   "reminder": "partir au passé composé : je suis parti, tu es parti, il est parti, nous sommes partis, vous êtes partis, ils sont partis. Avec « être », le participe s'accorde avec le sujet : elle est partie, elles sont parties."
+   "reminder": "partir au passé composé : je suis parti, tu es parti, il est parti, nous sommes partis, vous êtes partis, ils sont partis. Avec « être », le participe s'accorde avec le sujet : elle est partie, elles sont parties."
   },
   {
    "id": "partir-passe-compose-2p",
@@ -2774,7 +2774,7 @@
    "infinitive": "partir",
    "tense": "passé composé",
    "table": "partir au passé composé",
-   "reminder": "partir au passé composé : je suis parti, tu es parti, il est parti, nous sommes partis, vous êtes partis, ils sont partis. Avec « être », le participe s'accorde avec le sujet : elle est partie, elles sont parties."
+   "reminder": "partir au passé composé : je suis parti, tu es parti, il est parti, nous sommes partis, vous êtes partis, ils sont partis. Avec « être », le participe s'accorde avec le sujet : elle est partie, elles sont parties."
   },
   {
    "id": "partir-passe-compose-3p",
@@ -2784,7 +2784,7 @@
    "infinitive": "partir",
    "tense": "passé composé",
    "table": "partir au passé composé",
-   "reminder": "partir au passé composé : je suis parti, tu es parti, il est parti, nous sommes partis, vous êtes partis, ils sont partis. Avec « être », le participe s'accorde avec le sujet : elle est partie, elles sont parties."
+   "reminder": "partir au passé composé : je suis parti, tu es parti, il est parti, nous sommes partis, vous êtes partis, ils sont partis. Avec « être », le participe s'accorde avec le sujet : elle est partie, elles sont parties."
   },
   {
    "id": "prendre-present-1s",
@@ -2794,7 +2794,7 @@
    "infinitive": "prendre",
    "tense": "présent",
    "table": "prendre au présent",
-   "reminder": "prendre au présent : je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent."
+   "reminder": "prendre au présent : je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent."
   },
   {
    "id": "prendre-present-2s",
@@ -2804,7 +2804,7 @@
    "infinitive": "prendre",
    "tense": "présent",
    "table": "prendre au présent",
-   "reminder": "prendre au présent : je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent."
+   "reminder": "prendre au présent : je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent."
   },
   {
    "id": "prendre-present-3s",
@@ -2814,7 +2814,7 @@
    "infinitive": "prendre",
    "tense": "présent",
    "table": "prendre au présent",
-   "reminder": "prendre au présent : je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent."
+   "reminder": "prendre au présent : je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent."
   },
   {
    "id": "prendre-present-1p",
@@ -2824,7 +2824,7 @@
    "infinitive": "prendre",
    "tense": "présent",
    "table": "prendre au présent",
-   "reminder": "prendre au présent : je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent."
+   "reminder": "prendre au présent : je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent."
   },
   {
    "id": "prendre-present-2p",
@@ -2834,7 +2834,7 @@
    "infinitive": "prendre",
    "tense": "présent",
    "table": "prendre au présent",
-   "reminder": "prendre au présent : je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent."
+   "reminder": "prendre au présent : je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent."
   },
   {
    "id": "prendre-present-3p",
@@ -2844,7 +2844,7 @@
    "infinitive": "prendre",
    "tense": "présent",
    "table": "prendre au présent",
-   "reminder": "prendre au présent : je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent."
+   "reminder": "prendre au présent : je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent."
   },
   {
    "id": "prendre-futur-1s",
@@ -2854,7 +2854,7 @@
    "infinitive": "prendre",
    "tense": "futur",
    "table": "prendre au futur",
-   "reminder": "prendre au futur : je prendrai, tu prendras, il prendra, nous prendrons, vous prendrez, ils prendront."
+   "reminder": "prendre au futur : je prendrai, tu prendras, il prendra, nous prendrons, vous prendrez, ils prendront."
   },
   {
    "id": "prendre-futur-2s",
@@ -2864,7 +2864,7 @@
    "infinitive": "prendre",
    "tense": "futur",
    "table": "prendre au futur",
-   "reminder": "prendre au futur : je prendrai, tu prendras, il prendra, nous prendrons, vous prendrez, ils prendront."
+   "reminder": "prendre au futur : je prendrai, tu prendras, il prendra, nous prendrons, vous prendrez, ils prendront."
   },
   {
    "id": "prendre-futur-3s",
@@ -2874,7 +2874,7 @@
    "infinitive": "prendre",
    "tense": "futur",
    "table": "prendre au futur",
-   "reminder": "prendre au futur : je prendrai, tu prendras, il prendra, nous prendrons, vous prendrez, ils prendront."
+   "reminder": "prendre au futur : je prendrai, tu prendras, il prendra, nous prendrons, vous prendrez, ils prendront."
   },
   {
    "id": "prendre-futur-1p",
@@ -2884,7 +2884,7 @@
    "infinitive": "prendre",
    "tense": "futur",
    "table": "prendre au futur",
-   "reminder": "prendre au futur : je prendrai, tu prendras, il prendra, nous prendrons, vous prendrez, ils prendront."
+   "reminder": "prendre au futur : je prendrai, tu prendras, il prendra, nous prendrons, vous prendrez, ils prendront."
   },
   {
    "id": "prendre-futur-2p",
@@ -2894,7 +2894,7 @@
    "infinitive": "prendre",
    "tense": "futur",
    "table": "prendre au futur",
-   "reminder": "prendre au futur : je prendrai, tu prendras, il prendra, nous prendrons, vous prendrez, ils prendront."
+   "reminder": "prendre au futur : je prendrai, tu prendras, il prendra, nous prendrons, vous prendrez, ils prendront."
   },
   {
    "id": "prendre-futur-3p",
@@ -2904,7 +2904,7 @@
    "infinitive": "prendre",
    "tense": "futur",
    "table": "prendre au futur",
-   "reminder": "prendre au futur : je prendrai, tu prendras, il prendra, nous prendrons, vous prendrez, ils prendront."
+   "reminder": "prendre au futur : je prendrai, tu prendras, il prendra, nous prendrons, vous prendrez, ils prendront."
   },
   {
    "id": "prendre-imparfait-1s",
@@ -2914,7 +2914,7 @@
    "infinitive": "prendre",
    "tense": "imparfait",
    "table": "prendre à l'imparfait",
-   "reminder": "prendre à l'imparfait : je prenais, tu prenais, il prenait, nous prenions, vous preniez, ils prenaient."
+   "reminder": "prendre à l'imparfait : je prenais, tu prenais, il prenait, nous prenions, vous preniez, ils prenaient."
   },
   {
    "id": "prendre-imparfait-2s",
@@ -2924,7 +2924,7 @@
    "infinitive": "prendre",
    "tense": "imparfait",
    "table": "prendre à l'imparfait",
-   "reminder": "prendre à l'imparfait : je prenais, tu prenais, il prenait, nous prenions, vous preniez, ils prenaient."
+   "reminder": "prendre à l'imparfait : je prenais, tu prenais, il prenait, nous prenions, vous preniez, ils prenaient."
   },
   {
    "id": "prendre-imparfait-3s",
@@ -2934,7 +2934,7 @@
    "infinitive": "prendre",
    "tense": "imparfait",
    "table": "prendre à l'imparfait",
-   "reminder": "prendre à l'imparfait : je prenais, tu prenais, il prenait, nous prenions, vous preniez, ils prenaient."
+   "reminder": "prendre à l'imparfait : je prenais, tu prenais, il prenait, nous prenions, vous preniez, ils prenaient."
   },
   {
    "id": "prendre-imparfait-1p",
@@ -2944,7 +2944,7 @@
    "infinitive": "prendre",
    "tense": "imparfait",
    "table": "prendre à l'imparfait",
-   "reminder": "prendre à l'imparfait : je prenais, tu prenais, il prenait, nous prenions, vous preniez, ils prenaient."
+   "reminder": "prendre à l'imparfait : je prenais, tu prenais, il prenait, nous prenions, vous preniez, ils prenaient."
   },
   {
    "id": "prendre-imparfait-2p",
@@ -2954,7 +2954,7 @@
    "infinitive": "prendre",
    "tense": "imparfait",
    "table": "prendre à l'imparfait",
-   "reminder": "prendre à l'imparfait : je prenais, tu prenais, il prenait, nous prenions, vous preniez, ils prenaient."
+   "reminder": "prendre à l'imparfait : je prenais, tu prenais, il prenait, nous prenions, vous preniez, ils prenaient."
   },
   {
    "id": "prendre-imparfait-3p",
@@ -2964,7 +2964,7 @@
    "infinitive": "prendre",
    "tense": "imparfait",
    "table": "prendre à l'imparfait",
-   "reminder": "prendre à l'imparfait : je prenais, tu prenais, il prenait, nous prenions, vous preniez, ils prenaient."
+   "reminder": "prendre à l'imparfait : je prenais, tu prenais, il prenait, nous prenions, vous preniez, ils prenaient."
   },
   {
    "id": "prendre-passe-compose-1s",
@@ -2974,7 +2974,7 @@
    "infinitive": "prendre",
    "tense": "passé composé",
    "table": "prendre au passé composé",
-   "reminder": "prendre au passé composé : j'ai pris, tu as pris, il a pris, nous avons pris, vous avez pris, ils ont pris."
+   "reminder": "prendre au passé composé : j'ai pris, tu as pris, il a pris, nous avons pris, vous avez pris, ils ont pris."
   },
   {
    "id": "prendre-passe-compose-2s",
@@ -2984,7 +2984,7 @@
    "infinitive": "prendre",
    "tense": "passé composé",
    "table": "prendre au passé composé",
-   "reminder": "prendre au passé composé : j'ai pris, tu as pris, il a pris, nous avons pris, vous avez pris, ils ont pris."
+   "reminder": "prendre au passé composé : j'ai pris, tu as pris, il a pris, nous avons pris, vous avez pris, ils ont pris."
   },
   {
    "id": "prendre-passe-compose-3s",
@@ -2994,7 +2994,7 @@
    "infinitive": "prendre",
    "tense": "passé composé",
    "table": "prendre au passé composé",
-   "reminder": "prendre au passé composé : j'ai pris, tu as pris, il a pris, nous avons pris, vous avez pris, ils ont pris."
+   "reminder": "prendre au passé composé : j'ai pris, tu as pris, il a pris, nous avons pris, vous avez pris, ils ont pris."
   },
   {
    "id": "prendre-passe-compose-1p",
@@ -3004,7 +3004,7 @@
    "infinitive": "prendre",
    "tense": "passé composé",
    "table": "prendre au passé composé",
-   "reminder": "prendre au passé composé : j'ai pris, tu as pris, il a pris, nous avons pris, vous avez pris, ils ont pris."
+   "reminder": "prendre au passé composé : j'ai pris, tu as pris, il a pris, nous avons pris, vous avez pris, ils ont pris."
   },
   {
    "id": "prendre-passe-compose-2p",
@@ -3014,7 +3014,7 @@
    "infinitive": "prendre",
    "tense": "passé composé",
    "table": "prendre au passé composé",
-   "reminder": "prendre au passé composé : j'ai pris, tu as pris, il a pris, nous avons pris, vous avez pris, ils ont pris."
+   "reminder": "prendre au passé composé : j'ai pris, tu as pris, il a pris, nous avons pris, vous avez pris, ils ont pris."
   },
   {
    "id": "prendre-passe-compose-3p",
@@ -3024,7 +3024,7 @@
    "infinitive": "prendre",
    "tense": "passé composé",
    "table": "prendre au passé composé",
-   "reminder": "prendre au passé composé : j'ai pris, tu as pris, il a pris, nous avons pris, vous avez pris, ils ont pris."
+   "reminder": "prendre au passé composé : j'ai pris, tu as pris, il a pris, nous avons pris, vous avez pris, ils ont pris."
   },
   {
    "id": "venir-present-1s",
@@ -3034,7 +3034,7 @@
    "infinitive": "venir",
    "tense": "présent",
    "table": "venir au présent",
-   "reminder": "venir au présent : je viens, tu viens, il vient, nous venons, vous venez, ils viennent."
+   "reminder": "venir au présent : je viens, tu viens, il vient, nous venons, vous venez, ils viennent."
   },
   {
    "id": "venir-present-2s",
@@ -3044,7 +3044,7 @@
    "infinitive": "venir",
    "tense": "présent",
    "table": "venir au présent",
-   "reminder": "venir au présent : je viens, tu viens, il vient, nous venons, vous venez, ils viennent."
+   "reminder": "venir au présent : je viens, tu viens, il vient, nous venons, vous venez, ils viennent."
   },
   {
    "id": "venir-present-3s",
@@ -3054,7 +3054,7 @@
    "infinitive": "venir",
    "tense": "présent",
    "table": "venir au présent",
-   "reminder": "venir au présent : je viens, tu viens, il vient, nous venons, vous venez, ils viennent."
+   "reminder": "venir au présent : je viens, tu viens, il vient, nous venons, vous venez, ils viennent."
   },
   {
    "id": "venir-present-1p",
@@ -3064,7 +3064,7 @@
    "infinitive": "venir",
    "tense": "présent",
    "table": "venir au présent",
-   "reminder": "venir au présent : je viens, tu viens, il vient, nous venons, vous venez, ils viennent."
+   "reminder": "venir au présent : je viens, tu viens, il vient, nous venons, vous venez, ils viennent."
   },
   {
    "id": "venir-present-2p",
@@ -3074,7 +3074,7 @@
    "infinitive": "venir",
    "tense": "présent",
    "table": "venir au présent",
-   "reminder": "venir au présent : je viens, tu viens, il vient, nous venons, vous venez, ils viennent."
+   "reminder": "venir au présent : je viens, tu viens, il vient, nous venons, vous venez, ils viennent."
   },
   {
    "id": "venir-present-3p",
@@ -3084,7 +3084,7 @@
    "infinitive": "venir",
    "tense": "présent",
    "table": "venir au présent",
-   "reminder": "venir au présent : je viens, tu viens, il vient, nous venons, vous venez, ils viennent."
+   "reminder": "venir au présent : je viens, tu viens, il vient, nous venons, vous venez, ils viennent."
   },
   {
    "id": "venir-futur-1s",
@@ -3094,7 +3094,7 @@
    "infinitive": "venir",
    "tense": "futur",
    "table": "venir au futur",
-   "reminder": "venir au futur : je viendrai, tu viendras, il viendra, nous viendrons, vous viendrez, ils viendront."
+   "reminder": "venir au futur : je viendrai, tu viendras, il viendra, nous viendrons, vous viendrez, ils viendront."
   },
   {
    "id": "venir-futur-2s",
@@ -3104,7 +3104,7 @@
    "infinitive": "venir",
    "tense": "futur",
    "table": "venir au futur",
-   "reminder": "venir au futur : je viendrai, tu viendras, il viendra, nous viendrons, vous viendrez, ils viendront."
+   "reminder": "venir au futur : je viendrai, tu viendras, il viendra, nous viendrons, vous viendrez, ils viendront."
   },
   {
    "id": "venir-futur-3s",
@@ -3114,7 +3114,7 @@
    "infinitive": "venir",
    "tense": "futur",
    "table": "venir au futur",
-   "reminder": "venir au futur : je viendrai, tu viendras, il viendra, nous viendrons, vous viendrez, ils viendront."
+   "reminder": "venir au futur : je viendrai, tu viendras, il viendra, nous viendrons, vous viendrez, ils viendront."
   },
   {
    "id": "venir-futur-1p",
@@ -3124,7 +3124,7 @@
    "infinitive": "venir",
    "tense": "futur",
    "table": "venir au futur",
-   "reminder": "venir au futur : je viendrai, tu viendras, il viendra, nous viendrons, vous viendrez, ils viendront."
+   "reminder": "venir au futur : je viendrai, tu viendras, il viendra, nous viendrons, vous viendrez, ils viendront."
   },
   {
    "id": "venir-futur-2p",
@@ -3134,7 +3134,7 @@
    "infinitive": "venir",
    "tense": "futur",
    "table": "venir au futur",
-   "reminder": "venir au futur : je viendrai, tu viendras, il viendra, nous viendrons, vous viendrez, ils viendront."
+   "reminder": "venir au futur : je viendrai, tu viendras, il viendra, nous viendrons, vous viendrez, ils viendront."
   },
   {
    "id": "venir-futur-3p",
@@ -3144,7 +3144,7 @@
    "infinitive": "venir",
    "tense": "futur",
    "table": "venir au futur",
-   "reminder": "venir au futur : je viendrai, tu viendras, il viendra, nous viendrons, vous viendrez, ils viendront."
+   "reminder": "venir au futur : je viendrai, tu viendras, il viendra, nous viendrons, vous viendrez, ils viendront."
   },
   {
    "id": "venir-imparfait-1s",
@@ -3154,7 +3154,7 @@
    "infinitive": "venir",
    "tense": "imparfait",
    "table": "venir à l'imparfait",
-   "reminder": "venir à l'imparfait : je venais, tu venais, il venait, nous venions, vous veniez, ils venaient."
+   "reminder": "venir à l'imparfait : je venais, tu venais, il venait, nous venions, vous veniez, ils venaient."
   },
   {
    "id": "venir-imparfait-2s",
@@ -3164,7 +3164,7 @@
    "infinitive": "venir",
    "tense": "imparfait",
    "table": "venir à l'imparfait",
-   "reminder": "venir à l'imparfait : je venais, tu venais, il venait, nous venions, vous veniez, ils venaient."
+   "reminder": "venir à l'imparfait : je venais, tu venais, il venait, nous venions, vous veniez, ils venaient."
   },
   {
    "id": "venir-imparfait-3s",
@@ -3174,7 +3174,7 @@
    "infinitive": "venir",
    "tense": "imparfait",
    "table": "venir à l'imparfait",
-   "reminder": "venir à l'imparfait : je venais, tu venais, il venait, nous venions, vous veniez, ils venaient."
+   "reminder": "venir à l'imparfait : je venais, tu venais, il venait, nous venions, vous veniez, ils venaient."
   },
   {
    "id": "venir-imparfait-1p",
@@ -3184,7 +3184,7 @@
    "infinitive": "venir",
    "tense": "imparfait",
    "table": "venir à l'imparfait",
-   "reminder": "venir à l'imparfait : je venais, tu venais, il venait, nous venions, vous veniez, ils venaient."
+   "reminder": "venir à l'imparfait : je venais, tu venais, il venait, nous venions, vous veniez, ils venaient."
   },
   {
    "id": "venir-imparfait-2p",
@@ -3194,7 +3194,7 @@
    "infinitive": "venir",
    "tense": "imparfait",
    "table": "venir à l'imparfait",
-   "reminder": "venir à l'imparfait : je venais, tu venais, il venait, nous venions, vous veniez, ils venaient."
+   "reminder": "venir à l'imparfait : je venais, tu venais, il venait, nous venions, vous veniez, ils venaient."
   },
   {
    "id": "venir-imparfait-3p",
@@ -3204,7 +3204,7 @@
    "infinitive": "venir",
    "tense": "imparfait",
    "table": "venir à l'imparfait",
-   "reminder": "venir à l'imparfait : je venais, tu venais, il venait, nous venions, vous veniez, ils venaient."
+   "reminder": "venir à l'imparfait : je venais, tu venais, il venait, nous venions, vous veniez, ils venaient."
   },
   {
    "id": "venir-passe-compose-1s",
@@ -3214,7 +3214,7 @@
    "infinitive": "venir",
    "tense": "passé composé",
    "table": "venir au passé composé",
-   "reminder": "venir au passé composé : je suis venu, tu es venu, il est venu, nous sommes venus, vous êtes venus, ils sont venus. Avec « être », le participe s'accorde avec le sujet : elle est venue, elles sont venues."
+   "reminder": "venir au passé composé : je suis venu, tu es venu, il est venu, nous sommes venus, vous êtes venus, ils sont venus. Avec « être », le participe s'accorde avec le sujet : elle est venue, elles sont venues."
   },
   {
    "id": "venir-passe-compose-2s",
@@ -3224,7 +3224,7 @@
    "infinitive": "venir",
    "tense": "passé composé",
    "table": "venir au passé composé",
-   "reminder": "venir au passé composé : je suis venu, tu es venu, il est venu, nous sommes venus, vous êtes venus, ils sont venus. Avec « être », le participe s'accorde avec le sujet : elle est venue, elles sont venues."
+   "reminder": "venir au passé composé : je suis venu, tu es venu, il est venu, nous sommes venus, vous êtes venus, ils sont venus. Avec « être », le participe s'accorde avec le sujet : elle est venue, elles sont venues."
   },
   {
    "id": "venir-passe-compose-3s",
@@ -3234,7 +3234,7 @@
    "infinitive": "venir",
    "tense": "passé composé",
    "table": "venir au passé composé",
-   "reminder": "venir au passé composé : je suis venu, tu es venu, il est venu, nous sommes venus, vous êtes venus, ils sont venus. Avec « être », le participe s'accorde avec le sujet : elle est venue, elles sont venues."
+   "reminder": "venir au passé composé : je suis venu, tu es venu, il est venu, nous sommes venus, vous êtes venus, ils sont venus. Avec « être », le participe s'accorde avec le sujet : elle est venue, elles sont venues."
   },
   {
    "id": "venir-passe-compose-1p",
@@ -3244,7 +3244,7 @@
    "infinitive": "venir",
    "tense": "passé composé",
    "table": "venir au passé composé",
-   "reminder": "venir au passé composé : je suis venu, tu es venu, il est venu, nous sommes venus, vous êtes venus, ils sont venus. Avec « être », le participe s'accorde avec le sujet : elle est venue, elles sont venues."
+   "reminder": "venir au passé composé : je suis venu, tu es venu, il est venu, nous sommes venus, vous êtes venus, ils sont venus. Avec « être », le participe s'accorde avec le sujet : elle est venue, elles sont venues."
   },
   {
    "id": "venir-passe-compose-2p",
@@ -3254,7 +3254,7 @@
    "infinitive": "venir",
    "tense": "passé composé",
    "table": "venir au passé composé",
-   "reminder": "venir au passé composé : je suis venu, tu es venu, il est venu, nous sommes venus, vous êtes venus, ils sont venus. Avec « être », le participe s'accorde avec le sujet : elle est venue, elles sont venues."
+   "reminder": "venir au passé composé : je suis venu, tu es venu, il est venu, nous sommes venus, vous êtes venus, ils sont venus. Avec « être », le participe s'accorde avec le sujet : elle est venue, elles sont venues."
   },
   {
    "id": "venir-passe-compose-3p",
@@ -3264,7 +3264,7 @@
    "infinitive": "venir",
    "tense": "passé composé",
    "table": "venir au passé composé",
-   "reminder": "venir au passé composé : je suis venu, tu es venu, il est venu, nous sommes venus, vous êtes venus, ils sont venus. Avec « être », le participe s'accorde avec le sujet : elle est venue, elles sont venues."
+   "reminder": "venir au passé composé : je suis venu, tu es venu, il est venu, nous sommes venus, vous êtes venus, ils sont venus. Avec « être », le participe s'accorde avec le sujet : elle est venue, elles sont venues."
   },
   {
    "id": "voir-present-1s",
@@ -3274,7 +3274,7 @@
    "infinitive": "voir",
    "tense": "présent",
    "table": "voir au présent",
-   "reminder": "voir au présent : je vois, tu vois, il voit, nous voyons, vous voyez, ils voient."
+   "reminder": "voir au présent : je vois, tu vois, il voit, nous voyons, vous voyez, ils voient."
   },
   {
    "id": "voir-present-2s",
@@ -3284,7 +3284,7 @@
    "infinitive": "voir",
    "tense": "présent",
    "table": "voir au présent",
-   "reminder": "voir au présent : je vois, tu vois, il voit, nous voyons, vous voyez, ils voient."
+   "reminder": "voir au présent : je vois, tu vois, il voit, nous voyons, vous voyez, ils voient."
   },
   {
    "id": "voir-present-3s",
@@ -3294,7 +3294,7 @@
    "infinitive": "voir",
    "tense": "présent",
    "table": "voir au présent",
-   "reminder": "voir au présent : je vois, tu vois, il voit, nous voyons, vous voyez, ils voient."
+   "reminder": "voir au présent : je vois, tu vois, il voit, nous voyons, vous voyez, ils voient."
   },
   {
    "id": "voir-present-1p",
@@ -3304,7 +3304,7 @@
    "infinitive": "voir",
    "tense": "présent",
    "table": "voir au présent",
-   "reminder": "voir au présent : je vois, tu vois, il voit, nous voyons, vous voyez, ils voient."
+   "reminder": "voir au présent : je vois, tu vois, il voit, nous voyons, vous voyez, ils voient."
   },
   {
    "id": "voir-present-2p",
@@ -3314,7 +3314,7 @@
    "infinitive": "voir",
    "tense": "présent",
    "table": "voir au présent",
-   "reminder": "voir au présent : je vois, tu vois, il voit, nous voyons, vous voyez, ils voient."
+   "reminder": "voir au présent : je vois, tu vois, il voit, nous voyons, vous voyez, ils voient."
   },
   {
    "id": "voir-present-3p",
@@ -3324,7 +3324,7 @@
    "infinitive": "voir",
    "tense": "présent",
    "table": "voir au présent",
-   "reminder": "voir au présent : je vois, tu vois, il voit, nous voyons, vous voyez, ils voient."
+   "reminder": "voir au présent : je vois, tu vois, il voit, nous voyons, vous voyez, ils voient."
   },
   {
    "id": "voir-futur-1s",
@@ -3334,7 +3334,7 @@
    "infinitive": "voir",
    "tense": "futur",
    "table": "voir au futur",
-   "reminder": "voir au futur : je verrai, tu verras, il verra, nous verrons, vous verrez, ils verront."
+   "reminder": "voir au futur : je verrai, tu verras, il verra, nous verrons, vous verrez, ils verront."
   },
   {
    "id": "voir-futur-2s",
@@ -3344,7 +3344,7 @@
    "infinitive": "voir",
    "tense": "futur",
    "table": "voir au futur",
-   "reminder": "voir au futur : je verrai, tu verras, il verra, nous verrons, vous verrez, ils verront."
+   "reminder": "voir au futur : je verrai, tu verras, il verra, nous verrons, vous verrez, ils verront."
   },
   {
    "id": "voir-futur-3s",
@@ -3354,7 +3354,7 @@
    "infinitive": "voir",
    "tense": "futur",
    "table": "voir au futur",
-   "reminder": "voir au futur : je verrai, tu verras, il verra, nous verrons, vous verrez, ils verront."
+   "reminder": "voir au futur : je verrai, tu verras, il verra, nous verrons, vous verrez, ils verront."
   },
   {
    "id": "voir-futur-1p",
@@ -3364,7 +3364,7 @@
    "infinitive": "voir",
    "tense": "futur",
    "table": "voir au futur",
-   "reminder": "voir au futur : je verrai, tu verras, il verra, nous verrons, vous verrez, ils verront."
+   "reminder": "voir au futur : je verrai, tu verras, il verra, nous verrons, vous verrez, ils verront."
   },
   {
    "id": "voir-futur-2p",
@@ -3374,7 +3374,7 @@
    "infinitive": "voir",
    "tense": "futur",
    "table": "voir au futur",
-   "reminder": "voir au futur : je verrai, tu verras, il verra, nous verrons, vous verrez, ils verront."
+   "reminder": "voir au futur : je verrai, tu verras, il verra, nous verrons, vous verrez, ils verront."
   },
   {
    "id": "voir-futur-3p",
@@ -3384,7 +3384,7 @@
    "infinitive": "voir",
    "tense": "futur",
    "table": "voir au futur",
-   "reminder": "voir au futur : je verrai, tu verras, il verra, nous verrons, vous verrez, ils verront."
+   "reminder": "voir au futur : je verrai, tu verras, il verra, nous verrons, vous verrez, ils verront."
   },
   {
    "id": "voir-imparfait-1s",
@@ -3394,7 +3394,7 @@
    "infinitive": "voir",
    "tense": "imparfait",
    "table": "voir à l'imparfait",
-   "reminder": "voir à l'imparfait : je voyais, tu voyais, il voyait, nous voyions, vous voyiez, ils voyaient."
+   "reminder": "voir à l'imparfait : je voyais, tu voyais, il voyait, nous voyions, vous voyiez, ils voyaient."
   },
   {
    "id": "voir-imparfait-2s",
@@ -3404,7 +3404,7 @@
    "infinitive": "voir",
    "tense": "imparfait",
    "table": "voir à l'imparfait",
-   "reminder": "voir à l'imparfait : je voyais, tu voyais, il voyait, nous voyions, vous voyiez, ils voyaient."
+   "reminder": "voir à l'imparfait : je voyais, tu voyais, il voyait, nous voyions, vous voyiez, ils voyaient."
   },
   {
    "id": "voir-imparfait-3s",
@@ -3414,7 +3414,7 @@
    "infinitive": "voir",
    "tense": "imparfait",
    "table": "voir à l'imparfait",
-   "reminder": "voir à l'imparfait : je voyais, tu voyais, il voyait, nous voyions, vous voyiez, ils voyaient."
+   "reminder": "voir à l'imparfait : je voyais, tu voyais, il voyait, nous voyions, vous voyiez, ils voyaient."
   },
   {
    "id": "voir-imparfait-1p",
@@ -3424,7 +3424,7 @@
    "infinitive": "voir",
    "tense": "imparfait",
    "table": "voir à l'imparfait",
-   "reminder": "voir à l'imparfait : je voyais, tu voyais, il voyait, nous voyions, vous voyiez, ils voyaient."
+   "reminder": "voir à l'imparfait : je voyais, tu voyais, il voyait, nous voyions, vous voyiez, ils voyaient."
   },
   {
    "id": "voir-imparfait-2p",
@@ -3434,7 +3434,7 @@
    "infinitive": "voir",
    "tense": "imparfait",
    "table": "voir à l'imparfait",
-   "reminder": "voir à l'imparfait : je voyais, tu voyais, il voyait, nous voyions, vous voyiez, ils voyaient."
+   "reminder": "voir à l'imparfait : je voyais, tu voyais, il voyait, nous voyions, vous voyiez, ils voyaient."
   },
   {
    "id": "voir-imparfait-3p",
@@ -3444,7 +3444,7 @@
    "infinitive": "voir",
    "tense": "imparfait",
    "table": "voir à l'imparfait",
-   "reminder": "voir à l'imparfait : je voyais, tu voyais, il voyait, nous voyions, vous voyiez, ils voyaient."
+   "reminder": "voir à l'imparfait : je voyais, tu voyais, il voyait, nous voyions, vous voyiez, ils voyaient."
   },
   {
    "id": "voir-passe-compose-1s",
@@ -3454,7 +3454,7 @@
    "infinitive": "voir",
    "tense": "passé composé",
    "table": "voir au passé composé",
-   "reminder": "voir au passé composé : j'ai vu, tu as vu, il a vu, nous avons vu, vous avez vu, ils ont vu."
+   "reminder": "voir au passé composé : j'ai vu, tu as vu, il a vu, nous avons vu, vous avez vu, ils ont vu."
   },
   {
    "id": "voir-passe-compose-2s",
@@ -3464,7 +3464,7 @@
    "infinitive": "voir",
    "tense": "passé composé",
    "table": "voir au passé composé",
-   "reminder": "voir au passé composé : j'ai vu, tu as vu, il a vu, nous avons vu, vous avez vu, ils ont vu."
+   "reminder": "voir au passé composé : j'ai vu, tu as vu, il a vu, nous avons vu, vous avez vu, ils ont vu."
   },
   {
    "id": "voir-passe-compose-3s",
@@ -3474,7 +3474,7 @@
    "infinitive": "voir",
    "tense": "passé composé",
    "table": "voir au passé composé",
-   "reminder": "voir au passé composé : j'ai vu, tu as vu, il a vu, nous avons vu, vous avez vu, ils ont vu."
+   "reminder": "voir au passé composé : j'ai vu, tu as vu, il a vu, nous avons vu, vous avez vu, ils ont vu."
   },
   {
    "id": "voir-passe-compose-1p",
@@ -3484,7 +3484,7 @@
    "infinitive": "voir",
    "tense": "passé composé",
    "table": "voir au passé composé",
-   "reminder": "voir au passé composé : j'ai vu, tu as vu, il a vu, nous avons vu, vous avez vu, ils ont vu."
+   "reminder": "voir au passé composé : j'ai vu, tu as vu, il a vu, nous avons vu, vous avez vu, ils ont vu."
   },
   {
    "id": "voir-passe-compose-2p",
@@ -3494,7 +3494,7 @@
    "infinitive": "voir",
    "tense": "passé composé",
    "table": "voir au passé composé",
-   "reminder": "voir au passé composé : j'ai vu, tu as vu, il a vu, nous avons vu, vous avez vu, ils ont vu."
+   "reminder": "voir au passé composé : j'ai vu, tu as vu, il a vu, nous avons vu, vous avez vu, ils ont vu."
   },
   {
    "id": "voir-passe-compose-3p",
@@ -3504,7 +3504,7 @@
    "infinitive": "voir",
    "tense": "passé composé",
    "table": "voir au passé composé",
-   "reminder": "voir au passé composé : j'ai vu, tu as vu, il a vu, nous avons vu, vous avez vu, ils ont vu."
+   "reminder": "voir au passé composé : j'ai vu, tu as vu, il a vu, nous avons vu, vous avez vu, ils ont vu."
   },
   {
    "id": "vouloir-present-1s",
@@ -3514,7 +3514,7 @@
    "infinitive": "vouloir",
    "tense": "présent",
    "table": "vouloir au présent",
-   "reminder": "vouloir au présent : je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent."
+   "reminder": "vouloir au présent : je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent."
   },
   {
    "id": "vouloir-present-2s",
@@ -3524,7 +3524,7 @@
    "infinitive": "vouloir",
    "tense": "présent",
    "table": "vouloir au présent",
-   "reminder": "vouloir au présent : je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent."
+   "reminder": "vouloir au présent : je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent."
   },
   {
    "id": "vouloir-present-3s",
@@ -3534,7 +3534,7 @@
    "infinitive": "vouloir",
    "tense": "présent",
    "table": "vouloir au présent",
-   "reminder": "vouloir au présent : je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent."
+   "reminder": "vouloir au présent : je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent."
   },
   {
    "id": "vouloir-present-1p",
@@ -3544,7 +3544,7 @@
    "infinitive": "vouloir",
    "tense": "présent",
    "table": "vouloir au présent",
-   "reminder": "vouloir au présent : je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent."
+   "reminder": "vouloir au présent : je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent."
   },
   {
    "id": "vouloir-present-2p",
@@ -3554,7 +3554,7 @@
    "infinitive": "vouloir",
    "tense": "présent",
    "table": "vouloir au présent",
-   "reminder": "vouloir au présent : je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent."
+   "reminder": "vouloir au présent : je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent."
   },
   {
    "id": "vouloir-present-3p",
@@ -3564,7 +3564,7 @@
    "infinitive": "vouloir",
    "tense": "présent",
    "table": "vouloir au présent",
-   "reminder": "vouloir au présent : je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent."
+   "reminder": "vouloir au présent : je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent."
   },
   {
    "id": "vouloir-futur-1s",
@@ -3574,7 +3574,7 @@
    "infinitive": "vouloir",
    "tense": "futur",
    "table": "vouloir au futur",
-   "reminder": "vouloir au futur : je voudrai, tu voudras, il voudra, nous voudrons, vous voudrez, ils voudront."
+   "reminder": "vouloir au futur : je voudrai, tu voudras, il voudra, nous voudrons, vous voudrez, ils voudront."
   },
   {
    "id": "vouloir-futur-2s",
@@ -3584,7 +3584,7 @@
    "infinitive": "vouloir",
    "tense": "futur",
    "table": "vouloir au futur",
-   "reminder": "vouloir au futur : je voudrai, tu voudras, il voudra, nous voudrons, vous voudrez, ils voudront."
+   "reminder": "vouloir au futur : je voudrai, tu voudras, il voudra, nous voudrons, vous voudrez, ils voudront."
   },
   {
    "id": "vouloir-futur-3s",
@@ -3594,7 +3594,7 @@
    "infinitive": "vouloir",
    "tense": "futur",
    "table": "vouloir au futur",
-   "reminder": "vouloir au futur : je voudrai, tu voudras, il voudra, nous voudrons, vous voudrez, ils voudront."
+   "reminder": "vouloir au futur : je voudrai, tu voudras, il voudra, nous voudrons, vous voudrez, ils voudront."
   },
   {
    "id": "vouloir-futur-1p",
@@ -3604,7 +3604,7 @@
    "infinitive": "vouloir",
    "tense": "futur",
    "table": "vouloir au futur",
-   "reminder": "vouloir au futur : je voudrai, tu voudras, il voudra, nous voudrons, vous voudrez, ils voudront."
+   "reminder": "vouloir au futur : je voudrai, tu voudras, il voudra, nous voudrons, vous voudrez, ils voudront."
   },
   {
    "id": "vouloir-futur-2p",
@@ -3614,7 +3614,7 @@
    "infinitive": "vouloir",
    "tense": "futur",
    "table": "vouloir au futur",
-   "reminder": "vouloir au futur : je voudrai, tu voudras, il voudra, nous voudrons, vous voudrez, ils voudront."
+   "reminder": "vouloir au futur : je voudrai, tu voudras, il voudra, nous voudrons, vous voudrez, ils voudront."
   },
   {
    "id": "vouloir-futur-3p",
@@ -3624,7 +3624,7 @@
    "infinitive": "vouloir",
    "tense": "futur",
    "table": "vouloir au futur",
-   "reminder": "vouloir au futur : je voudrai, tu voudras, il voudra, nous voudrons, vous voudrez, ils voudront."
+   "reminder": "vouloir au futur : je voudrai, tu voudras, il voudra, nous voudrons, vous voudrez, ils voudront."
   },
   {
    "id": "vouloir-imparfait-1s",
@@ -3634,7 +3634,7 @@
    "infinitive": "vouloir",
    "tense": "imparfait",
    "table": "vouloir à l'imparfait",
-   "reminder": "vouloir à l'imparfait : je voulais, tu voulais, il voulait, nous voulions, vous vouliez, ils voulaient."
+   "reminder": "vouloir à l'imparfait : je voulais, tu voulais, il voulait, nous voulions, vous vouliez, ils voulaient."
   },
   {
    "id": "vouloir-imparfait-2s",
@@ -3644,7 +3644,7 @@
    "infinitive": "vouloir",
    "tense": "imparfait",
    "table": "vouloir à l'imparfait",
-   "reminder": "vouloir à l'imparfait : je voulais, tu voulais, il voulait, nous voulions, vous vouliez, ils voulaient."
+   "reminder": "vouloir à l'imparfait : je voulais, tu voulais, il voulait, nous voulions, vous vouliez, ils voulaient."
   },
   {
    "id": "vouloir-imparfait-3s",
@@ -3654,7 +3654,7 @@
    "infinitive": "vouloir",
    "tense": "imparfait",
    "table": "vouloir à l'imparfait",
-   "reminder": "vouloir à l'imparfait : je voulais, tu voulais, il voulait, nous voulions, vous vouliez, ils voulaient."
+   "reminder": "vouloir à l'imparfait : je voulais, tu voulais, il voulait, nous voulions, vous vouliez, ils voulaient."
   },
   {
    "id": "vouloir-imparfait-1p",
@@ -3664,7 +3664,7 @@
    "infinitive": "vouloir",
    "tense": "imparfait",
    "table": "vouloir à l'imparfait",
-   "reminder": "vouloir à l'imparfait : je voulais, tu voulais, il voulait, nous voulions, vous vouliez, ils voulaient."
+   "reminder": "vouloir à l'imparfait : je voulais, tu voulais, il voulait, nous voulions, vous vouliez, ils voulaient."
   },
   {
    "id": "vouloir-imparfait-2p",
@@ -3674,7 +3674,7 @@
    "infinitive": "vouloir",
    "tense": "imparfait",
    "table": "vouloir à l'imparfait",
-   "reminder": "vouloir à l'imparfait : je voulais, tu voulais, il voulait, nous voulions, vous vouliez, ils voulaient."
+   "reminder": "vouloir à l'imparfait : je voulais, tu voulais, il voulait, nous voulions, vous vouliez, ils voulaient."
   },
   {
    "id": "vouloir-imparfait-3p",
@@ -3684,7 +3684,7 @@
    "infinitive": "vouloir",
    "tense": "imparfait",
    "table": "vouloir à l'imparfait",
-   "reminder": "vouloir à l'imparfait : je voulais, tu voulais, il voulait, nous voulions, vous vouliez, ils voulaient."
+   "reminder": "vouloir à l'imparfait : je voulais, tu voulais, il voulait, nous voulions, vous vouliez, ils voulaient."
   },
   {
    "id": "vouloir-passe-compose-1s",
@@ -3694,7 +3694,7 @@
    "infinitive": "vouloir",
    "tense": "passé composé",
    "table": "vouloir au passé composé",
-   "reminder": "vouloir au passé composé : j'ai voulu, tu as voulu, il a voulu, nous avons voulu, vous avez voulu, ils ont voulu."
+   "reminder": "vouloir au passé composé : j'ai voulu, tu as voulu, il a voulu, nous avons voulu, vous avez voulu, ils ont voulu."
   },
   {
    "id": "vouloir-passe-compose-2s",
@@ -3704,7 +3704,7 @@
    "infinitive": "vouloir",
    "tense": "passé composé",
    "table": "vouloir au passé composé",
-   "reminder": "vouloir au passé composé : j'ai voulu, tu as voulu, il a voulu, nous avons voulu, vous avez voulu, ils ont voulu."
+   "reminder": "vouloir au passé composé : j'ai voulu, tu as voulu, il a voulu, nous avons voulu, vous avez voulu, ils ont voulu."
   },
   {
    "id": "vouloir-passe-compose-3s",
@@ -3714,7 +3714,7 @@
    "infinitive": "vouloir",
    "tense": "passé composé",
    "table": "vouloir au passé composé",
-   "reminder": "vouloir au passé composé : j'ai voulu, tu as voulu, il a voulu, nous avons voulu, vous avez voulu, ils ont voulu."
+   "reminder": "vouloir au passé composé : j'ai voulu, tu as voulu, il a voulu, nous avons voulu, vous avez voulu, ils ont voulu."
   },
   {
    "id": "vouloir-passe-compose-1p",
@@ -3724,7 +3724,7 @@
    "infinitive": "vouloir",
    "tense": "passé composé",
    "table": "vouloir au passé composé",
-   "reminder": "vouloir au passé composé : j'ai voulu, tu as voulu, il a voulu, nous avons voulu, vous avez voulu, ils ont voulu."
+   "reminder": "vouloir au passé composé : j'ai voulu, tu as voulu, il a voulu, nous avons voulu, vous avez voulu, ils ont voulu."
   },
   {
    "id": "vouloir-passe-compose-2p",
@@ -3734,7 +3734,7 @@
    "infinitive": "vouloir",
    "tense": "passé composé",
    "table": "vouloir au passé composé",
-   "reminder": "vouloir au passé composé : j'ai voulu, tu as voulu, il a voulu, nous avons voulu, vous avez voulu, ils ont voulu."
+   "reminder": "vouloir au passé composé : j'ai voulu, tu as voulu, il a voulu, nous avons voulu, vous avez voulu, ils ont voulu."
   },
   {
    "id": "vouloir-passe-compose-3p",
@@ -3744,7 +3744,7 @@
    "infinitive": "vouloir",
    "tense": "passé composé",
    "table": "vouloir au passé composé",
-   "reminder": "vouloir au passé composé : j'ai voulu, tu as voulu, il a voulu, nous avons voulu, vous avez voulu, ils ont voulu."
+   "reminder": "vouloir au passé composé : j'ai voulu, tu as voulu, il a voulu, nous avons voulu, vous avez voulu, ils ont voulu."
   }
  ]
 }

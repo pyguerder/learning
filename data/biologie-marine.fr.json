@@ -1,7 +1,7 @@
 {
  "id": "biologie-marine",
  "title": "Biologie marine",
- "description": "Plongée : groupes, critères, signes, sous-groupes et espèces.",
+ "description": "Plongée : groupes, critères, signes, sous-groupes et espèces.",
  "language": "fr",
  "itemLabel": "fiches",
  "balanceGroups": true,
@@ -39,12 +39,12 @@
    "type": "text"
   },
   "summary": {
-   "label": "En bref :",
+   "label": "En bref :",
    "type": "text",
    "role": "info"
   },
   "scientific": {
-   "label": "Nom scientifique :",
+   "label": "Nom scientifique :",
    "type": "text",
    "role": "info"
   },
@@ -54,12 +54,12 @@
    "square": true
   },
   "signHow": {
-   "label": "Le signe :",
+   "label": "Le signe :",
    "type": "text",
    "role": "info"
   },
   "trivia": {
-   "label": "Le saviez-vous ?",
+   "label": "Le saviez-vous ?",
    "type": "text",
    "role": "info"
   }
@@ -75,7 +75,7 @@
      "Groupe"
     ]
    },
-   "prompt": "Quel groupe a ce critère ?"
+   "prompt": "Quel groupe a ce critère ?"
   },
   {
    "id": "g:name>criterion",
@@ -87,7 +87,7 @@
      "Groupe"
     ]
    },
-   "prompt": "Quel est le critère de ce groupe ?"
+   "prompt": "Quel est le critère de ce groupe ?"
   },
   {
    "id": "g:sign>name",
@@ -99,7 +99,7 @@
      "Groupe"
     ]
    },
-   "prompt": "Quel groupe désigne ce signe ?"
+   "prompt": "Quel groupe désigne ce signe ?"
   },
   {
    "id": "g:name>sign",
@@ -111,7 +111,7 @@
      "Groupe"
     ]
    },
-   "prompt": "Quel est le signe de ce groupe ?"
+   "prompt": "Quel est le signe de ce groupe ?"
   },
   {
    "id": "g:criterion<>name",
@@ -161,7 +161,7 @@
      "Sous-groupe"
     ]
    },
-   "prompt": "À quel groupe appartient ce sous-groupe ?"
+   "prompt": "À quel groupe appartient ce sous-groupe ?"
   },
   {
    "id": "sg:group>name",
@@ -173,7 +173,7 @@
      "Sous-groupe"
     ]
    },
-   "prompt": "Quels sous-groupes font partie de ce groupe ?",
+   "prompt": "Quels sous-groupes font partie de ce groupe ?",
    "unlock": {
     "after": [
      "sg:name>group"
@@ -209,7 +209,7 @@
      "Espèce"
     ]
    },
-   "prompt": "Qui est-ce ?"
+   "prompt": "Qui est-ce ?"
   },
   {
    "id": "e:name>image",
@@ -221,7 +221,7 @@
      "Espèce"
     ]
    },
-   "prompt": "Quelle est la bonne photo ?"
+   "prompt": "Quelle est la bonne photo ?"
   },
   {
    "id": "e:image>group",
@@ -233,7 +233,7 @@
      "Espèce"
     ]
    },
-   "prompt": "À quel groupe appartient-il ?"
+   "prompt": "À quel groupe appartient-il ?"
   },
   {
    "id": "e:image>subgroup",
@@ -245,7 +245,7 @@
      "Espèce"
     ]
    },
-   "prompt": "À quel sous-groupe appartient-il ?",
+   "prompt": "À quel sous-groupe appartient-il ?",
    "unlock": {
     "after": [
      "e:image>group"
@@ -263,7 +263,7 @@
      "Espèce"
     ]
    },
-   "prompt": "Quel signe fais-tu à ton binôme ?",
+   "prompt": "Quel signe fais-tu à ton binôme ?",
    "unlock": {
     "after": [
      "e:image>group",
@@ -300,7 +300,7 @@
      "Espèce"
     ]
    },
-   "prompt": "Lesquels font partie de ce groupe ?",
+   "prompt": "Lesquels font partie de ce groupe ?",
    "unlock": {
     "after": [
      "e:image>group"
@@ -315,23 +315,23 @@
    "kind": "Groupe",
    "name": "Bryozoaires",
    "group": "Bryozoaires",
-   "criterion": "Lophophore rétractile ; colonie de minuscules logettes",
+   "criterion": "Lophophore rétractile ; colonie de minuscules logettes",
    "sign": {
     "url": "data/images/signes/bryozoaires.webp",
     "file": "bryozoaires.webp",
     "credit": "Image générée par IA (Google Gemini)",
     "license": "CC0"
    },
-   "signHow": "Les doigts d'une main posés en travers de ceux de l'autre, comme un grillage. Autre signe : l'auriculaire qui se plie, car c'est fragile.",
-   "trivia": "Leur nom vient du grec bryon, « mousse », et zôon, « animal » : ce sont des « animaux-mousses ».",
-   "summary": "Colonies de minuscules individus, les zoïdes, de moins d'un millimètre, chacun abrité dans une logette souvent calcaire. Colonies encroûtantes ou dressées, souvent très fragiles, fixées sur les roches, les feuilles de posidonie ou les laminaires ; beaucoup préfèrent l'ombre des surplombs et des grottes. Fréquents dans les premières dizaines de mètres, ils existent pourtant jusque dans les abysses. Surtout marins, quelques espèces en eau douce. Reproduction sexuée, ou par bourgeonnement qui fait grandir la colonie. Prédateurs : nudibranches, oursins, pycnogonides, certains crabes."
+   "signHow": "Les doigts d'une main posés en travers de ceux de l'autre, comme un grillage. Autre signe : l'auriculaire qui se plie, car c'est fragile.",
+   "trivia": "Leur nom vient du grec bryon, « mousse », et zôon, « animal » : ce sont des « animaux-mousses ».",
+   "summary": "Colonies de minuscules individus, les zoïdes, de moins d'un millimètre, chacun abrité dans une logette souvent calcaire. Colonies encroûtantes ou dressées, souvent très fragiles, fixées sur les roches, les feuilles de posidonie ou les laminaires ; beaucoup préfèrent l'ombre des surplombs et des grottes. Fréquents dans les premières dizaines de mètres, ils existent pourtant jusque dans les abysses. Surtout marins, quelques espèces en eau douce. Reproduction sexuée, ou par bourgeonnement qui fait grandir la colonie. Prédateurs : nudibranches, oursins, pycnogonides, certains crabes."
   },
   {
    "id": "g:crustaces",
    "kind": "Groupe",
    "name": "Crustacés",
    "group": "Crustacés",
-   "criterion": "Carapace qui mue ; pattes articulées",
+   "criterion": "Carapace qui mue ; pattes articulées",
    "sign": {
     "url": "data/images/signes/crustaces.webp",
     "file": "crustaces.webp",
@@ -340,23 +340,23 @@
    },
    "signHow": "Une pince avec le pouce et l'index, qui s'écartent et se resserrent.",
    "trivia": "Le plus grand crustacé, le crabe-araignée géant du Japon, peut dépasser 3,5 m d'envergure, pattes écartées.",
-   "summary": "Arthropodes protégés par une carapace rigide, qu'ils doivent quitter en muant pour grandir. Crabes, homards, langoustes, crevettes, galathées, bernard-l'ermite, mais aussi balanes fixées aux rochers. La plupart sont nocturnes et se cachent le jour dans les failles ; beaucoup sont charognards ou prédateurs. Les femelles portent souvent leurs œufs sous l'abdomen. Prédateurs : poissons, poulpes, seiches."
+   "summary": "Arthropodes protégés par une carapace rigide, qu'ils doivent quitter en muant pour grandir. Crabes, homards, langoustes, crevettes, galathées, bernard-l'ermite, mais aussi balanes fixées aux rochers. La plupart sont nocturnes et se cachent le jour dans les failles ; beaucoup sont charognards ou prédateurs. Les femelles portent souvent leurs œufs sous l'abdomen. Prédateurs : poissons, poulpes, seiches."
   },
   {
    "id": "g:echinodermes",
    "kind": "Groupe",
    "name": "Échinodermes",
    "group": "Échinodermes",
-   "criterion": "Symétrie d'ordre 5 ; système aquifère",
+   "criterion": "Symétrie d'ordre 5 ; système aquifère",
    "sign": {
     "url": "data/images/signes/echinodermes.webp",
     "file": "echinodermes.webp",
     "credit": "Image générée par IA (Google Gemini)",
     "license": "CC0"
    },
-   "signHow": "Une étoile : la main tendue vers le bas, les cinq doigts bien écartés.",
-   "trivia": "Leur nom vient du grec echinos, « hérisson », et derma, « peau » : des animaux à la peau épineuse.",
-   "summary": "Exclusivement marins : étoiles de mer, oursins, ophiures, holothuries et crinoïdes. Leur squelette est fait de plaques calcaires sous la peau, souvent garnies d'épines. Ils se déplacent grâce à des centaines de petits pieds, les podia, actionnés par leur système aquifère, et régénèrent facilement un bras perdu. Reproduction sexuée, les gamètes étant libérés dans l'eau. Prédateurs : poissons comme les sars, étoiles de mer, gros gastéropodes comme le triton."
+   "signHow": "Une étoile : la main tendue vers le bas, les cinq doigts bien écartés.",
+   "trivia": "Leur nom vient du grec echinos, « hérisson », et derma, « peau » : des animaux à la peau épineuse.",
+   "summary": "Exclusivement marins, libres ou fixés, à la peau épineuse et à la symétrie d'ordre 5. Six sous-groupes ici : étoiles de mer, ophiures, gorgonocéphales, oursins, comatules et holothuries. Leur système aquifère, ou ambulacraire, est propre au groupe : l'eau entre par la plaque madréporique, circule dans des canaux et des anneaux qui la distribuent dans les bras, puis ressort par les bras, ce qui actionne les centaines de petits pieds, les podia. Bouche, estomac, anus, gonades ; des pseudo-yeux au bout des bras. Respiration par des branchies, sauf chez les holothuries qui respirent par la peau. Fort pouvoir de régénération : une étoile peut refaire un bras perdu. Reproduction sexuée, les gamètes étant libérés dans l'eau : une étoile de mer lâche 2 millions d'ovules en 2 heures, un oursin autant. Étoiles de mer (environ 2 000 espèces, jusqu'à 6 kg, jusque dans les abysses) ; ophiures (environ 10 000 espèces) ; gorgonocéphales, souvent agrippés aux gorgones vers 40 m, qui fuient la lumière ; comatules (environ 2 000 espèces), comme de grandes plumes, qui s'enroulent à la lumière, se déplacent avec leurs cirres et nagent parfois en pleine eau ; oursins (environ 800 espèces, 40 en Europe), brouteurs, certains plats, qui râpent avec 5 dents calcaires, la lanterne d'Aristote, et se nettoient avec de petites pinces, les pédicellaires ; holothuries (environ 2 000 espèces), qui avalent le sable pour en tirer les nutriments. Prédateurs : poissons comme les sars, étoiles de mer, gros gastéropodes comme le triton."
   },
   {
    "id": "g:tuniciers",
@@ -364,39 +364,39 @@
    "name": "Tuniciers",
    "alias": "Urochordés",
    "group": "Tuniciers",
-   "criterion": "Tunique épaisse ; 2 siphons qui se ferment au toucher",
+   "criterion": "Tunique épaisse ; 2 siphons qui se ferment au toucher",
    "sign": {
     "url": "data/images/signes/tuniciers.webp",
     "file": "tuniciers.webp",
     "credit": "Image générée par IA (Google Gemini)",
     "license": "CC0"
    },
-   "signHow": "Le poing fermé, pouce et auriculaire tendus : les deux siphons.",
-   "trivia": "Leur larve ressemble à un têtard : ce sont les invertébrés les plus proches parents des vertébrés.",
-   "summary": "Animaux filtreurs, fixés comme les ascidies ou flottant en pleine eau comme les salpes. Leur corps est enveloppé d'une tunique faite d'une forme de cellulose. L'eau entre par un siphon, traverse une corbeille qui retient les particules, puis ressort par l'autre siphon. Solitaires ou en colonies, le plus souvent hermaphrodites ; les espèces coloniales se multiplient aussi par bourgeonnement. Prédateurs : quelques poissons, gastéropodes et vers plats."
+   "signHow": "Le poing fermé, pouce et auriculaire tendus : les deux siphons.",
+   "trivia": "Leur larve ressemble à un têtard : ce sont les invertébrés les plus proches parents des vertébrés.",
+   "summary": "Les plus simples des chordés (animaux dotés d'une corde dorsale, ancêtre de la colonne vertébrale), avec environ 3 000 espèces. Animaux filtreurs, fixés ou pélagiques, en deux sous-groupes : les ascidies et les thaliacés. Le corps est enveloppé d'une tunique et porte deux siphons rétractiles, l'un inhalant et l'autre exhalant. L'eau entre par le siphon inhalant, traverse un pharynx branchial percé de fentes branchiales qui retiennent les particules, puis ressort par le siphon exhalant. Tube digestif (estomac, intestin, anus), cœur, ovaires et testicules : ils sont hermaphrodites. Des cellules photosensibles sont placées près du siphon inhalant. Reproduction sexuée ou par bourgeonnement : un stolon (tige) se forme et de nouveaux individus naissent dessus. Les deux modes peuvent se combiner (échange de gamètes avec un individu voisin le long du stolon, puis expulsion d'une larve). Les ascidies vivent dans toutes les mers, de 10 à 50 m, solitaires, sociales ou coloniales. Les sociales sont associées par deux, avec une partie mâle et une partie femelle : orifices inhalants et exhalants indépendants, mais stolon commun. Chez les coloniales, de nombreux siphons inhalants et quelques siphons exhalants sont mis en commun, parfois alignés. Prédateurs : quelques poissons, gastéropodes et vers plats."
   },
   {
    "id": "g:poissons-cartilagineux",
    "kind": "Groupe",
    "name": "Poissons cartilagineux",
    "group": "Poissons cartilagineux",
-   "criterion": "Nageoires non repliables ; fentes branchiales visibles",
+   "criterion": "Nageoires non repliables ; fentes branchiales visibles",
    "sign": {
     "url": "data/images/signes/poissons-cartilagineux.webp",
     "file": "poissons-cartilagineux.webp",
     "credit": "Image générée par IA (Google Gemini)",
     "license": "CC0"
    },
-   "signHow": "Le signe « poisson » (main verticale, pouce en haut, qui ondule), puis la main verticale sur le front : l'aileron.",
+   "signHow": "Le signe « poisson » (main verticale, pouce en haut, qui ondule), puis la main verticale sur le front : l'aileron.",
    "trivia": "Les requins sont apparus il y a plus de 400 millions d'années, avant les premiers arbres.",
-   "summary": "Requins, raies et chimères ont un squelette en cartilage et non en os. Leur peau est couverte de minuscules écailles en forme de dents, les denticules. Ils n'ont ni opercule ni vessie natatoire : beaucoup doivent nager pour ne pas couler, tandis que les raies se posent sur le fond. Fécondation interne ; certains pondent des œufs protégés par une coque, comme la roussette, d'autres donnent naissance à des petits. Croissance lente et peu de jeunes : beaucoup d'espèces sont menacées."
+   "summary": "Requins, raies et chimères ont un squelette en cartilage et non en os. Leur peau est couverte de minuscules écailles en forme de dents, les denticules. Ils n'ont ni opercule ni vessie natatoire : beaucoup doivent nager pour ne pas couler, tandis que les raies se posent sur le fond. Fécondation interne ; certains pondent des œufs protégés par une coque, comme la roussette, d'autres donnent naissance à des petits. Croissance lente et peu de jeunes : beaucoup d'espèces sont menacées."
   },
   {
    "id": "g:poissons-osseux",
    "kind": "Groupe",
    "name": "Poissons osseux",
    "group": "Poissons osseux",
-   "criterion": "Nageoires repliables en éventail ; ouïes sous un opercule",
+   "criterion": "Nageoires repliables en éventail ; ouïes sous un opercule",
    "sign": {
     "url": "data/images/signes/poissons-osseux.webp",
     "file": "poissons-osseux.webp",
@@ -405,14 +405,14 @@
    },
    "signHow": "La main verticale, pouce en haut, qui ondule vers l'avant comme un poisson.",
    "trivia": "Avec plus de 30 000 espèces, les poissons osseux comptent à eux seuls environ la moitié des espèces de vertébrés connues.",
-   "summary": "Squelette en os, écailles fines et ouïes protégées par un opercule. La plupart ont une vessie natatoire qui leur permet de flotter sans effort. Ils occupent tous les milieux : pleine eau, roches, sable, herbiers. Le plus souvent, fécondation externe et ponte de très nombreux œufs ; certains changent de sexe au cours de leur vie, comme les mérous ou les girelles. Prédateurs : autres poissons, oiseaux et mammifères marins."
+   "summary": "Squelette en os, écailles fines et ouïes protégées par un opercule. La plupart ont une vessie natatoire qui leur permet de flotter sans effort. Ils occupent tous les milieux : pleine eau, roches, sable, herbiers. Le plus souvent, fécondation externe et ponte de très nombreux œufs ; certains changent de sexe au cours de leur vie, comme les mérous ou les girelles. Prédateurs : autres poissons, oiseaux et mammifères marins."
   },
   {
    "id": "g:vegetaux",
    "kind": "Groupe",
    "name": "Végétaux",
    "group": "Végétaux",
-   "criterion": "Photosynthèse ; absents en profondeur faute de lumière",
+   "criterion": "Photosynthèse ; absents en profondeur faute de lumière",
    "sign": {
     "url": "data/images/signes/vegetaux.webp",
     "file": "vegetaux.webp",
@@ -420,15 +420,15 @@
     "license": "CC0"
    },
    "signHow": "L'index et le majeur levés en V.",
-   "trivia": "La posidonie n'est pas une algue mais une plante à fleurs : elle fleurit et donne des fruits, les « olives de mer ».",
-   "summary": "Algues vertes, brunes et rouges, et plantes à fleurs marines comme la posidonie, qui ne vit qu'en Méditerranée. Ils fabriquent leur matière par photosynthèse et produisent de l'oxygène : on les trouve donc là où la lumière pénètre, surtout près de la surface. Les herbiers de posidonie abritent et nourrissent de nombreuses espèces et protègent les plages de l'érosion. Reproduction sexuée ou végétative. Consommés par les oursins, les saupes et certains mollusques."
+   "trivia": "La posidonie n'est pas une algue mais une plante à fleurs : elle fleurit et donne des fruits, les « olives de mer ».",
+   "summary": "Algues vertes, brunes et rouges, et plantes à fleurs marines comme la posidonie, qui ne vit qu'en Méditerranée. Ils fabriquent leur matière par photosynthèse et produisent de l'oxygène : on les trouve donc là où la lumière pénètre, surtout près de la surface. Les herbiers de posidonie abritent et nourrissent de nombreuses espèces et protègent les plages de l'érosion. Reproduction sexuée ou végétative. Consommés par les oursins, les saupes et certains mollusques."
   },
   {
    "id": "g:mammiferes",
    "kind": "Groupe",
    "name": "Mammifères",
    "group": "Mammifères",
-   "criterion": "Respirent de l'air ; sang chaud ; allaitent leurs petits",
+   "criterion": "Respirent de l'air ; sang chaud ; allaitent leurs petits",
    "sign": {
     "url": "data/images/signes/mammiferes.webp",
     "file": "mammiferes.webp",
@@ -436,8 +436,8 @@
     "license": "CC0"
    },
    "signHow": "La main à plat, paume vers le bas, qui ondule de haut en bas comme la queue d'un dauphin.",
-   "trivia": "Leurs ancêtres vivaient sur la terre ferme : cétacés, phoques ou lamantins sont des mammifères terrestres retournés à la mer.",
-   "summary": "Quatre sous-groupes : les cétacés mysticètes, ou baleines à fanons, qui filtrent l'eau ; les cétacés odontocètes, ou cétacés à dents, comme les dauphins, l'orque ou le cachalot ; les pinnipèdes comme les phoques et les otaries ; les siréniens comme le dugong et les lamantins. Ils se sont diversifiés après la disparition des dinosaures, il y a 66 millions d'années. Ils respirent de l'air avec des poumons et doivent remonter à la surface ; les femelles mettent au monde un petit qu'elles allaitent. Sang chaud, protégé du froid par une épaisse couche de graisse. Épiderme très sensible. Audition très développée chez les cétacés : les odontocètes chassent par écholocation, et les groupes de cétacés ont leurs propres dialectes. En apnée, le cœur ralentit ; un réseau admirable, maillage de vaisseaux autour des veines et des artères, aide à garder la chaleur et réserve le sang au cœur et au cerveau ; les muscles produisent leur énergie sans oxygène. Le cachalot tient jusqu'à 2 heures en apnée. Régime selon l'espèce : plancton et krill, poissons, poulpes, calmars, crustacés, bébés tortues ; l'orque chasse aussi d'autres cétacés et des pinnipèdes, le phoque léopard des oiseaux. En Méditerranée : grand dauphin, dauphin bleu et blanc, rorqual commun, cachalot, globicéphale et, très rare, phoque moine. Prédateurs : orques, requins, et surtout l'homme."
+   "trivia": "Leurs ancêtres vivaient sur la terre ferme : cétacés, phoques ou lamantins sont des mammifères terrestres retournés à la mer.",
+   "summary": "Quatre sous-groupes : les cétacés mysticètes, ou baleines à fanons, qui filtrent l'eau ; les cétacés odontocètes, ou cétacés à dents, comme les dauphins, l'orque ou le cachalot ; les pinnipèdes comme les phoques et les otaries ; les siréniens comme le dugong et les lamantins. Ils se sont diversifiés après la disparition des dinosaures, il y a 66 millions d'années. Ils respirent de l'air avec des poumons et doivent remonter à la surface ; les femelles mettent au monde un petit qu'elles allaitent. Sang chaud, protégé du froid par une épaisse couche de graisse. Épiderme très sensible. Audition très développée chez les cétacés : les odontocètes chassent par écholocation, et les groupes de cétacés ont leurs propres dialectes. En apnée, le cœur ralentit ; un réseau admirable, maillage de vaisseaux autour des veines et des artères, aide à garder la chaleur et réserve le sang au cœur et au cerveau ; les muscles produisent leur énergie sans oxygène. Le cachalot tient jusqu'à 2 heures en apnée. Régime selon l'espèce : plancton et krill, poissons, poulpes, calmars, crustacés, bébés tortues ; l'orque chasse aussi d'autres cétacés et des pinnipèdes, le phoque léopard des oiseaux. En Méditerranée : grand dauphin, dauphin bleu et blanc, rorqual commun, cachalot, globicéphale et, très rare, phoque moine. Prédateurs : orques, requins, et surtout l'homme."
   },
   {
    "id": "g:cheloniens",
@@ -445,7 +445,7 @@
    "name": "Chéloniens",
    "alias": "Tortues",
    "group": "Chéloniens",
-   "criterion": "Carapace soudée au squelette ; bec corné sans dents",
+   "criterion": "Carapace soudée au squelette ; bec corné sans dents",
    "sign": {
     "url": "data/images/signes/cheloniens.webp",
     "file": "cheloniens.webp",
@@ -453,8 +453,8 @@
     "license": "CC0"
    },
    "signHow": "Une main à plat sur le dos de l'autre (la carapace), les deux pouces qui tournent (les pattes).",
-   "trivia": "Il existe 7 espèces de tortues marines dans le monde ; 3 fréquentent la Méditerranée : caouanne, tortue verte et tortue luth.",
-   "summary": "Reptiles marins qui respirent de l'air : plastron sous le ventre, carapace dorsale couverte d'écailles de kératine, sauf chez la tortue luth dont la carapace est un cuir épais. Forme hydrodynamique, pointes à 35 km/h. Présentes dans les mers chaudes et tempérées. Bonne vue sous l'eau, odorat utile pour repérer la nourriture, trois paupières, pas d'oreille externe mais une plaque de peau qui capte les sons graves. Le mâle a une queue plus longue et des griffes aux nageoires pour s'accrocher à la femelle ; celle-ci pond 50 à 200 œufs par ponte sur la plage où elle est née, et la température du sable fixe le sexe des petits. Environ 2 mois d'incubation ; à peine 1 petit sur 1 000 atteint l'âge adulte. Régime selon l'espèce : méduses pour la luth, algues pour la tortue verte, crabes et mollusques pour la caouanne. Apnées de quelques minutes en chasse, de plusieurs heures au repos. Prédateurs : requins, orques, oiseaux, crabes et poissons pour les petits, et surtout l'homme."
+   "trivia": "Il existe 7 espèces de tortues marines dans le monde ; 3 fréquentent la Méditerranée : caouanne, tortue verte et tortue luth.",
+   "summary": "Reptiles marins qui respirent de l'air : plastron sous le ventre, carapace dorsale couverte d'écailles de kératine, sauf chez la tortue luth dont la carapace est un cuir épais. Forme hydrodynamique, pointes à 35 km/h. Présentes dans les mers chaudes et tempérées. Bonne vue sous l'eau, odorat utile pour repérer la nourriture, trois paupières, pas d'oreille externe mais une plaque de peau qui capte les sons graves. Le mâle a une queue plus longue et des griffes aux nageoires pour s'accrocher à la femelle ; celle-ci pond 50 à 200 œufs par ponte sur la plage où elle est née, et la température du sable fixe le sexe des petits. Environ 2 mois d'incubation ; à peine 1 petit sur 1 000 atteint l'âge adulte. Régime selon l'espèce : méduses pour la luth, algues pour la tortue verte, crabes et mollusques pour la caouanne. Apnées de quelques minutes en chasse, de plusieurs heures au repos. Prédateurs : requins, orques, oiseaux, crabes et poissons pour les petits, et surtout l'homme."
   },
   {
    "id": "g:spongiaires",
@@ -469,16 +469,16 @@
     "credit": "Image générée par IA (Google Gemini)",
     "license": "CC0"
    },
-   "signHow": "Une main à plat ; le poing de l'autre main frotte le dessus, comme quand on se lave avec une éponge.",
+   "signHow": "Une main à plat ; le poing de l'autre main frotte le dessus, comme quand on se lave avec une éponge.",
    "trivia": "L'éponge de bain naturelle est le squelette souple d'une éponge du genre Spongia, pêchée en Méditerranée depuis l'Antiquité.",
-   "summary": "Animaux très simples, sans système digestif, nerveux ni sanguin. L'eau entre par de nombreux petits pores inhalants, traverse des chambres tapissées de choanocytes, cellules à flagelle qui créent le courant et capturent les particules organiques, puis rejoint l'atrium et ressort par un grand orifice exhalant, l'oscule. Squelette de spicules calcaires ou siliceux et de fibres de spongine. Formes encroûtantes, sphériques, tubulaires ou ramifiées. Presque tous marins, rares espèces d'eau douce. Reproduction sexuée ou par bourgeonnement. Prédateurs : étoiles de mer, nudibranches, tortues."
+   "summary": "Animaux très simples, sans système digestif, nerveux ni sanguin. L'eau entre par de nombreux petits pores inhalants, traverse des chambres tapissées de choanocytes, cellules à flagelle qui créent le courant et capturent les particules organiques, puis rejoint l'atrium et ressort par un grand orifice exhalant, l'oscule. Squelette de spicules calcaires ou siliceux et de fibres de spongine. Formes tubulaires, à branches dressées, à tiges, sphériques, lobées, encroûtantes ou plus curieuses, sans axe de symétrie. Presque tous marins, rares espèces d'eau douce, jusque dans les abysses ; apparus il y a 540 Ma. Reproduction sexuée ou par bourgeonnement ; une éponge peut aussi se régénérer depuis son « pied ». Elle absorbe les particules organiques de moins de 50 µm : une éponge de 10 cm³ filtre 22 L par jour. Prédateurs : poissons, étoiles de mer, nudibranches, tortues."
   },
   {
    "id": "g:cnidaires",
    "kind": "Groupe",
    "name": "Cnidaires",
    "group": "Cnidaires",
-   "criterion": "Cellules urticantes ; bouche unique entourée de tentacules",
+   "criterion": "Cellules urticantes ; bouche unique entourée de tentacules",
    "sign": {
     "url": "data/images/signes/cnidaires.webp",
     "file": "cnidaires.webp",
@@ -486,8 +486,8 @@
     "license": "CC0"
    },
    "signHow": "L'index pointé vers le bas qui pique la paume de l'autre main, tenue à plat.",
-   "trivia": "Leur nom vient du grec knidê, « ortie » : comme elle, ils piquent.",
-   "summary": "Méduses, anémones, gorgones, coraux et hydraires. Fixés ou libres, souvent en colonies, ils capturent leurs proies avec des tentacules garnis de cellules urticantes, les cnidocytes, qui injectent un venin paralysant. Certains, comme le corail rouge ou les gorgones, construisent un squelette calcaire ou corné. Reproduction sexuée ou par bourgeonnement. Prédateurs : nudibranches, qui récupèrent parfois les cellules urticantes pour se défendre, tortues, poissons-lunes."
+   "trivia": "Leur nom vient du grec knidê, « ortie » : comme elle, ils piquent.",
+   "summary": "Méduses, anémones, gorgones, coraux et hydraires. Fixés ou libres, souvent en colonies, ils capturent leurs proies avec des tentacules garnis de cellules urticantes, les cnidocytes, qui injectent un venin paralysant. Certains, comme le corail rouge ou les gorgones, construisent un squelette calcaire ou corné. Reproduction sexuée ou par bourgeonnement. Prédateurs : nudibranches, qui récupèrent parfois les cellules urticantes pour se défendre, tortues, poissons-lunes."
   },
   {
    "id": "g:ctenaires",
@@ -495,16 +495,16 @@
    "name": "Cténaires",
    "alias": "Cténophores",
    "group": "Cténaires",
-   "criterion": "Cellules collantes ; corps transparent et fragile",
+   "criterion": "Cellules collantes ; corps transparent et fragile",
    "sign": {
     "url": "data/images/signes/ctenaires.webp",
     "file": "ctenaires.webp",
     "credit": "Image générée par IA (Google Gemini)",
     "license": "CC0"
    },
-   "signHow": "Une main à plat ; le pouce de l'autre main vient se coller dessus : ça colle.",
-   "trivia": "Leur nom signifie « porteurs de peignes » : leurs rangées de cils décomposent la lumière en reflets arc-en-ciel.",
-   "summary": "Animaux gélatineux et transparents, un peu visqueux et collants, présents dans toutes les mers et océans. Presque tous pélagiques, de la surface aux abysses, où vivent de nombreuses espèces. Deux types : les cténophores tentaculés, comme la groseille de mer, et les cténophores nus, sans tentacules, comme le béroé. De quelques centimètres à 1,5 m pour la ceinture de Vénus. Corps fait d'une gelée riche en collagène et de tissus conjonctifs. Ni cerveau, ni cœur, ni organes excréteurs ou respiratoires : quelques neurones, une bouche, un pharynx, un estomac et un anus. Ils nagent grâce à huit rangées de cils en peigne qui décomposent la lumière en reflets irisés ; beaucoup sont aussi bioluminescents. Un organe d'équilibre, le statocyste, commande les peignes pour régler l'orientation et la vitesse. Les tentacules, garnis de filaments, les tentilles, et de cellules collantes, les colloblastes, se rétractent dans des gaines. Ils ne piquent pas, à de rares exceptions près. Fort pouvoir de régénération. Hermaphrodites. Ils mangent du plancton, d'autres cténophores et des méduses ; le cténophore américain Mnemiopsis, introduit par les navires, a bouleversé la mer Noire. Prédateurs : autres cténophores comme le béroé, méduses, poissons, tortues."
+   "signHow": "Une main à plat ; le pouce de l'autre main vient se coller dessus : ça colle.",
+   "trivia": "Leur nom signifie « porteurs de peignes » : leurs rangées de cils décomposent la lumière en reflets arc-en-ciel.",
+   "summary": "Animaux gélatineux et transparents, un peu visqueux et collants, présents dans toutes les mers et océans. Presque tous pélagiques, de la surface aux abysses, où vivent de nombreuses espèces. Deux types : les cténophores tentaculés, comme la groseille de mer, et les cténophores nus, sans tentacules, comme le béroé. De quelques centimètres à 1,5 m pour la ceinture de Vénus. Corps fait d'une gelée riche en collagène et de tissus conjonctifs. Ni cerveau, ni cœur, ni organes excréteurs ou respiratoires : quelques neurones, une bouche, un pharynx, un estomac et un anus. Ils nagent grâce à huit rangées de cils en peigne qui décomposent la lumière en reflets irisés ; beaucoup sont aussi bioluminescents. Un organe d'équilibre, le statocyste, commande les peignes pour régler l'orientation et la vitesse. Les tentacules, garnis de filaments, les tentilles, et de cellules collantes, les colloblastes, se rétractent dans des gaines. Ils ne piquent pas, à de rares exceptions près. Fort pouvoir de régénération. Hermaphrodites. Ils mangent du plancton, d'autres cténophores et des méduses ; le cténophore américain Mnemiopsis, introduit par les navires, a bouleversé la mer Noire. Prédateurs : autres cténophores comme le béroé, méduses, poissons, tortues."
   },
   {
    "id": "g:plathelminthes",
@@ -512,7 +512,7 @@
    "name": "Plathelminthes",
    "alias": "Vers plats, planaires",
    "group": "Plathelminthes",
-   "criterion": "Ver plat ; corps fin sans anneaux, souvent coloré",
+   "criterion": "Ver plat ; corps fin sans anneaux, souvent coloré",
    "sign": {
     "url": "data/images/signes/plathelminthes.webp",
     "file": "plathelminthes.webp",
@@ -520,15 +520,15 @@
     "license": "CC0"
    },
    "signHow": "La main à plat, horizontale, doigts serrés et tendus.",
-   "trivia": "Ils n'ont pas de branchies : grâce à leur corps très plat, ils respirent par toute la surface de leur peau.",
-   "summary": "Vers plats sans anneaux, au corps mince et mou qui glisse sur le fond ou ondule en pleine eau. Les espèces marines sont souvent très colorées, pour avertir les prédateurs de leur mauvais goût ou de leur toxicité. Une seule ouverture, la bouche, sous le ventre. Carnivores, ils mangent ascidies, éponges, bryozoaires et petits invertébrés. Hermaphrodites. Faciles à confondre avec les nudibranches, qui portent des rhinophores et des branchies."
+   "trivia": "Ils n'ont pas de branchies : grâce à leur corps très plat, ils respirent par toute la surface de leur peau.",
+   "summary": "Vers plats sans anneaux, au corps mince et mou qui glisse sur le fond ou ondule en pleine eau, d'un grain de sable à quelques centimètres. Environ 20 000 espèces. Ils n'aiment pas la lumière et vivent souvent à plus de 15 ou 20 m. Les espèces marines sont souvent très colorées, pour avertir les prédateurs de leur mauvais goût ou de leur toxicité. Ils sont sensibles aux vibrations, donc difficiles à observer. Bouche sous le ventre, grand tube digestif, pharynx, système nerveux simple avec des sortes d'yeux, quelques muscles ; respiration par la peau. Carnivores, ils mangent ascidies, éponges, bryozoaires et petits invertébrés ; certaines espèces sont parasites. Hermaphrodites (ovaire et pénis), ils pondent des œufs microscopiques en tas gélatineux ; en l'absence de partenaire, reproduction possible par bourgeonnement ou étranglement. Maillon important de la chaîne alimentaire. Faciles à confondre avec les nudibranches, qui portent des rhinophores et des branchies."
   },
   {
    "id": "g:annelides",
    "kind": "Groupe",
    "name": "Annélides",
    "group": "Annélides",
-   "criterion": "Corps formé d'anneaux ; vit souvent dans un tube",
+   "criterion": "Corps formé d'anneaux ; vit souvent dans un tube",
    "sign": {
     "url": "data/images/signes/annelides.webp",
     "file": "annelides.webp",
@@ -536,24 +536,48 @@
     "license": "CC0"
    },
    "signHow": "La main ouverte, doigts écartés (le panache), qui descend et se ferme d'un coup.",
-   "trivia": "Leur nom vient du latin anellus, « petit anneau » ; le panache du spirographe se rétracte au moindre passage d'une ombre.",
-   "summary": "Vers au corps formé d'anneaux, les métamères. En mer, ce sont surtout des polychètes : des errants, comme les néréis ou le ver de feu, urticant, et des sédentaires qui vivent dans un tube, comme le spirographe ou la serpule. Les sédentaires filtrent l'eau avec leur panache, qui sert aussi à respirer et se rétracte au moindre danger. Reproduction sexuée ; certains se multiplient aussi par division. Prédateurs : poissons, crustacés."
+   "trivia": "Leur nom vient du latin anellus, « petit anneau » ; le panache du spirographe se rétracte au moindre passage d'une ombre.",
+   "summary": "Vers au corps formé d'anneaux, les métamères, d'un grain de sable à 3 m, vieux d'environ 600 Ma. Environ 23 000 espèces en comptant les terrestres, mais majoritairement marines. Elles sortent davantage la nuit et sont sensibles aux vibrations, donc difficiles à observer. Tête avec yeux, bouche, mandibules et un ganglion qui fait office de cerveau, chaîne nerveuse, tronc avec tube digestif, parapodes et soies. Le sang est vert (cuivre). Deux systèmes respiratoires, dont les branchies ; un canal excréteur sert aussi à la reproduction. En mer, ce sont surtout des polychètes : les errants, comme les néréis ou le ver de feu, urticant, ont une mâchoire et mangent entre autres de petits poissons ; les sédentaires vivent dans un tube calcaire ou siliceux, comme le spirographe ou la serpule, et filtrent l'eau avec un panache qui sert aussi à respirer et se rétracte au moindre danger. Reproduction sexuée ; certains se multiplient aussi par division. Maillon important de la chaîne alimentaire. Prédateurs : poissons, crustacés."
   },
   {
    "id": "g:mollusques",
    "kind": "Groupe",
    "name": "Mollusques",
    "group": "Mollusques",
-   "criterion": "Manteau qui fabrique la coquille ; langue râpeuse",
+   "criterion": "Manteau qui fabrique la coquille ; langue râpeuse",
    "sign": {
     "url": "data/images/signes/mollusques.webp",
     "file": "mollusques.webp",
     "credit": "Image générée par IA (Google Gemini)",
     "license": "CC0"
    },
-   "signHow": "Se pincer la joue entre le pouce et le côté de l'index : c'est mou.",
-   "trivia": "Leur nom vient du latin mollis, « mou » ; avec environ 85 000 espèces, c'est le deuxième groupe d'animaux après les arthropodes.",
-   "summary": "Corps mou, protégé par une coquille fabriquée par le manteau, parfois réduite ou absente. Trois grands groupes : gastéropodes comme les escargots de mer et les nudibranches, bivalves comme les moules et la grande nacre, céphalopodes comme la pieuvre, la seiche et le calmar. La plupart râpent leur nourriture avec leur radula ; les bivalves, eux, filtrent l'eau. Prédateurs : poissons, étoiles de mer, poulpes, oiseaux."
+   "signHow": "Se pincer la joue entre le pouce et le côté de l'index : c'est mou.",
+   "trivia": "Leur nom vient du latin mollis, « mou » ; avec environ 85 000 espèces, c'est le deuxième groupe d'animaux après les arthropodes.",
+   "summary": "Corps mou, protégé par une coquille sécrétée par le manteau, parfois réduite ou absente. Coquille en 8 plaques chez les chitons, en 2 valves chez les bivalves, en une seule pièce chez le cône ou la porcelaine ; celle du nautile est divisée en loges. Cinq sous-groupes ici : polyplacophores (chitons), gastéropodes à coquille, nudibranches, bivalves et céphalopodes. Ils vivent à toutes les profondeurs, en eau douce comme en eau salée : rampants, fixés ou pélagiques. Yeux, système nerveux, tentacules ; la plupart râpent leur nourriture avec leur radula, une langue en râpe, tandis que les bivalves filtrent l'eau. Reproduction sexuée ; beaucoup sont hermaphrodites. Les céphalopodes changent de couleur grâce à leurs chromatophores et lâchent un jet d'encre pour fuir ; la pieuvre a 8 bras, la seiche et le calmar 8 bras et 2 tentacules, le nautile plusieurs dizaines de tentacules et 2 paires de branchies. On distingue la seiche du calmar notamment à son œil, dont la pupille dessine un W. Prédateurs : poissons, mammifères, crabes, étoiles de mer, poulpes, oiseaux."
+  },
+  {
+   "id": "sg:annelides-errants",
+   "kind": "Sous-groupe",
+   "name": "Annélides errants",
+   "group": "Annélides"
+  },
+  {
+   "id": "sg:annelides-sedentaires",
+   "kind": "Sous-groupe",
+   "name": "Annélides sédentaires",
+   "group": "Annélides"
+  },
+  {
+   "id": "sg:ascidies",
+   "kind": "Sous-groupe",
+   "name": "Ascidies",
+   "group": "Tuniciers"
+  },
+  {
+   "id": "sg:thaliaces",
+   "kind": "Sous-groupe",
+   "name": "Thaliacés",
+   "group": "Tuniciers"
   },
   {
    "id": "sg:hydraires",
@@ -607,6 +631,77 @@
    "group": "Cténaires"
   },
   {
+   "id": "sg:etoiles-de-mer",
+   "kind": "Sous-groupe",
+   "name": "Étoiles de mer",
+   "alias": "Astéries",
+   "group": "Échinodermes"
+  },
+  {
+   "id": "sg:ophiures",
+   "kind": "Sous-groupe",
+   "name": "Ophiures",
+   "group": "Échinodermes"
+  },
+  {
+   "id": "sg:gorgonocephales",
+   "kind": "Sous-groupe",
+   "name": "Gorgonocéphales",
+   "group": "Échinodermes"
+  },
+  {
+   "id": "sg:oursins",
+   "kind": "Sous-groupe",
+   "name": "Oursins",
+   "group": "Échinodermes"
+  },
+  {
+   "id": "sg:comatules",
+   "kind": "Sous-groupe",
+   "name": "Comatules",
+   "alias": "Crinoïdes",
+   "group": "Échinodermes"
+  },
+  {
+   "id": "sg:holothuries",
+   "kind": "Sous-groupe",
+   "name": "Holothuries",
+   "alias": "Concombres de mer",
+   "group": "Échinodermes"
+  },
+  {
+   "id": "sg:algues-vertes",
+   "kind": "Sous-groupe",
+   "name": "Algues vertes",
+   "group": "Végétaux"
+  },
+  {
+   "id": "sg:algues-brunes",
+   "kind": "Sous-groupe",
+   "name": "Algues brunes",
+   "group": "Végétaux"
+  },
+  {
+   "id": "sg:algues-rouges",
+   "kind": "Sous-groupe",
+   "name": "Algues rouges",
+   "group": "Végétaux"
+  },
+  {
+   "id": "sg:plantes-a-fleurs",
+   "kind": "Sous-groupe",
+   "name": "Plantes à fleurs",
+   "alias": "Phanérogames",
+   "group": "Végétaux"
+  },
+  {
+   "id": "sg:polyplacophores",
+   "kind": "Sous-groupe",
+   "name": "Polyplacophores",
+   "alias": "Chitons",
+   "group": "Mollusques"
+  },
+  {
    "id": "sg:bivalves",
    "kind": "Sous-groupe",
    "name": "Bivalves",
@@ -628,6 +723,12 @@
    "id": "sg:limaces-de-mer-a-parapodes",
    "kind": "Sous-groupe",
    "name": "Limaces de mer à parapodes",
+   "group": "Mollusques"
+  },
+  {
+   "id": "sg:cephalopodes",
+   "kind": "Sous-groupe",
+   "name": "Céphalopodes",
    "group": "Mollusques"
   },
   {
@@ -1008,6 +1109,38 @@
    "commons": "https://commons.wikimedia.org/wiki/Category:Crambe_crambe"
   },
   {
+   "id": "e:rognon",
+   "kind": "Espèce",
+   "name": "Rognon",
+   "group": "Spongiaires",
+   "sign": {
+    "url": "data/images/signes/spongiaires.webp",
+    "file": "spongiaires.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Chondrosia_reniformis01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chondrosia_reniformis01.jpg",
+    "credit": "Guido Picchetti - http://www.guidopicchetti.it — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Chondrosia reniformis01.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Chondrosia reniformis"
+    ],
+    "P18": [
+     "Chondrosia reniformis01.jpg"
+    ],
+    "P373": [
+     "Chondrosia reniformis"
+    ]
+   },
+   "scientific": "Chondrosia reniformis",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Chondrosia_reniformis"
+  },
+  {
    "id": "e:cornee-noire",
    "kind": "Espèce",
    "name": "Cornée noire",
@@ -1018,14 +1151,26 @@
     "credit": "Image générée par IA (Google Gemini)",
     "license": "CC0"
    },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Esponja_%28Scalarispongia_scalaris%29%2C_Cabo_de_Palos%2C_Espa%C3%B1a%2C_2022-07-14%2C_DD_79.jpg/500px-Esponja_%28Scalarispongia_scalaris%29%2C_Cabo_de_Palos%2C_Espa%C3%B1a%2C_2022-07-14%2C_DD_79.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Esponja_(Scalarispongia_scalaris),_Cabo_de_Palos,_Espa%C3%B1a,_2022-07-14,_DD_79.jpg",
+    "credit": "Diego Delso — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Esponja (Scalarispongia scalaris), Cabo de Palos, España, 2022-07-14, DD 79.jpg"
+   },
    "wikidata": {
     "P225": [
-     "Sarcotragus spinosulus"
+     "Scalarispongia scalaris"
     ],
-    "P18": [],
-    "P373": []
+    "P18": [
+     "Esponja (Scalarispongia scalaris), Amphitheater, Pafos, Chipre, 2021-12-13, DD 06.jpg"
+    ],
+    "P373": [
+     "Scalarispongia scalaris"
+    ]
    },
-   "scientific": "Sarcotragus spinosulus"
+   "scientific": "Scalarispongia scalaris",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Scalarispongia_scalaris"
   },
   {
    "id": "e:plumulaire",
@@ -1128,9 +1273,140 @@
    "commons": "https://commons.wikimedia.org/wiki/Category:Paramuricea_clavata"
   },
   {
+   "id": "e:ascidie-rouge",
+   "kind": "Espèce",
+   "name": "Ascidie rouge",
+   "subgroup": "Ascidies",
+   "group": "Tuniciers",
+   "sign": {
+    "url": "data/images/signes/tuniciers.webp",
+    "file": "tuniciers.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Ascidia_roja_%28Halocynthia_papillosa%29%2C_Cabo_de_Palos%2C_Espa%C3%B1a%2C_2022-07-17%2C_DD_15.jpg/500px-Ascidia_roja_%28Halocynthia_papillosa%29%2C_Cabo_de_Palos%2C_Espa%C3%B1a%2C_2022-07-17%2C_DD_15.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ascidia_roja_(Halocynthia_papillosa),_Cabo_de_Palos,_Espa%C3%B1a,_2022-07-17,_DD_15.jpg",
+    "credit": "Diego Delso — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Ascidia roja (Halocynthia papillosa), Cabo de Palos, España, 2022-07-17, DD 15.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Halocynthia papillosa"
+    ],
+    "P18": [
+     "Ascidia roja (Halocynthia papillosa), Cabo de Palos, España, 2022-07-17, DD 15.jpg"
+    ],
+    "P373": [
+     "Halocynthia papillosa"
+    ]
+   },
+   "scientific": "Halocynthia papillosa",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Halocynthia_papillosa"
+  },
+  {
+   "id": "e:diazone",
+   "kind": "Espèce",
+   "name": "Diazone",
+   "subgroup": "Ascidies",
+   "group": "Tuniciers",
+   "sign": {
+    "url": "data/images/signes/tuniciers.webp",
+    "file": "tuniciers.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Diazone_violette_%28Diazona_violacea%29_%28Ifremer_00662-77445%29.jpg/500px-Diazone_violette_%28Diazona_violacea%29_%28Ifremer_00662-77445%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Diazone_violette_(Diazona_violacea)_(Ifremer_00662-77445).jpg",
+    "credit": "Xavier Caisey — CC BY 4.0, via Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "file": "Diazone violette (Diazona violacea) (Ifremer 00662-77445).jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Diazona violacea"
+    ],
+    "P18": [
+     "Diazone violette (Diazona violacea) (Ifremer 00662-77445).jpg"
+    ],
+    "P373": [
+     "Diazona violacea"
+    ]
+   },
+   "scientific": "Diazona violacea",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Diazona_violacea"
+  },
+  {
+   "id": "e:didemnide-verte",
+   "kind": "Espèce",
+   "name": "Didemnide verte",
+   "alias": "Didemnide molle",
+   "subgroup": "Ascidies",
+   "group": "Tuniciers",
+   "sign": {
+    "url": "data/images/signes/tuniciers.webp",
+    "file": "tuniciers.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Sea_Squirts_Didemnum_molle.jpg/500px-Sea_Squirts_Didemnum_molle.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sea_Squirts_Didemnum_molle.jpg",
+    "credit": "Silke Baron — CC BY 2.0, via Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "file": "Sea Squirts Didemnum molle.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Didemnum molle"
+    ],
+    "P18": [
+     "Sea Squirts Didemnum molle.jpg"
+    ],
+    "P373": [
+     "Didemnum molle"
+    ]
+   },
+   "scientific": "Didemnum molle",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Didemnum_molle"
+  },
+  {
+   "id": "e:salpe-geante",
+   "kind": "Espèce",
+   "name": "Salpe géante",
+   "subgroup": "Thaliacés",
+   "group": "Tuniciers",
+   "sign": {
+    "url": "data/images/signes/tuniciers.webp",
+    "file": "tuniciers.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Salp.jpg/500px-Salp.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Salp.jpg",
+    "credit": "Lars Plougmann from London, United Kingdom — CC BY-SA 2.0, via Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "file": "Salp.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Salpa maxima"
+    ],
+    "P18": [
+     "Salpa maxima - - Print - Iconographia Zoologica - Special Collections University of Amsterdam - UBAINV0274 092 08 0003.tif"
+    ],
+    "P373": []
+   },
+   "scientific": "Salpa maxima"
+  },
+  {
    "id": "e:gorgonocephale",
    "kind": "Espèce",
    "name": "Gorgonocéphale",
+   "subgroup": "Gorgonocéphales",
    "group": "Échinodermes",
    "sign": {
     "url": "data/images/signes/echinodermes.webp",
@@ -1164,6 +1440,7 @@
    "kind": "Espèce",
    "name": "Ophiure",
    "alias": "Ophiure fragile",
+   "subgroup": "Ophiures",
    "group": "Échinodermes",
    "sign": {
     "url": "data/images/signes/echinodermes.webp",
@@ -1196,6 +1473,7 @@
    "id": "e:comatule",
    "kind": "Espèce",
    "name": "Comatule",
+   "subgroup": "Comatules",
    "group": "Échinodermes",
    "sign": {
     "url": "data/images/signes/echinodermes.webp",
@@ -1204,11 +1482,11 @@
     "license": "CC0"
    },
    "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Antedon_mediterranea.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Antedon_mediterranea.jpg",
-    "credit": "Massimiliano De Martino Original uploader was Yoruno at it.wikipedia — CC BY-SA 3.0, via Wikimedia Commons",
-    "license": "CC BY-SA 3.0",
-    "file": "Antedon mediterranea.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Antedon_mediterranea_328501571.jpg/500px-Antedon_mediterranea_328501571.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Antedon_mediterranea_328501571.jpg",
+    "credit": "Sarah Faulwetter — CC BY 4.0, via Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "file": "Antedon mediterranea 328501571.jpg"
    },
    "wikidata": {
     "P225": [
@@ -1223,6 +1501,242 @@
    },
    "scientific": "Antedon mediterranea",
    "commons": "https://commons.wikimedia.org/wiki/Category:Antedon_mediterranea"
+  },
+  {
+   "id": "e:asterie",
+   "kind": "Espèce",
+   "name": "Astérie",
+   "alias": "Astérie glaciaire",
+   "subgroup": "Étoiles de mer",
+   "group": "Échinodermes",
+   "sign": {
+    "url": "data/images/signes/echinodermes.webp",
+    "file": "echinodermes.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Marthasterias_glacialis_Linosa_066.jpg/500px-Marthasterias_glacialis_Linosa_066.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Marthasterias_glacialis_Linosa_066.jpg",
+    "credit": "tato grasso — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Marthasterias glacialis Linosa 066.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Marthasterias glacialis"
+    ],
+    "P18": [
+     "Marthasterias glacialis Linosa 066.jpg"
+    ],
+    "P373": [
+     "Marthasterias glacialis"
+    ]
+   },
+   "scientific": "Marthasterias glacialis",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Marthasterias_glacialis"
+  },
+  {
+   "id": "e:acanthaster",
+   "kind": "Espèce",
+   "name": "Acanthaster",
+   "alias": "Couronne d'épines",
+   "subgroup": "Étoiles de mer",
+   "group": "Échinodermes",
+   "sign": {
+    "url": "data/images/signes/echinodermes.webp",
+    "file": "echinodermes.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/CrownofThornsStarfish_Fiji_2005-10-12.jpg/500px-CrownofThornsStarfish_Fiji_2005-10-12.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:CrownofThornsStarfish_Fiji_2005-10-12.jpg",
+    "credit": "Matt Wright — CC BY 2.5, via Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "file": "CrownofThornsStarfish Fiji 2005-10-12.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Acanthaster planci"
+    ],
+    "P18": [
+     "CrownofThornsStarfish Fiji 2005-10-12.jpg"
+    ],
+    "P373": [
+     "Acanthaster planci"
+    ]
+   },
+   "scientific": "Acanthaster planci",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Acanthaster_planci"
+  },
+  {
+   "id": "e:oursin-diademe",
+   "kind": "Espèce",
+   "name": "Oursin diadème",
+   "alias": "Oursin diamant",
+   "subgroup": "Oursins",
+   "group": "Échinodermes",
+   "sign": {
+    "url": "data/images/signes/echinodermes.webp",
+    "file": "echinodermes.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Diadema_setosum_%28Kenya%29.JPG/500px-Diadema_setosum_%28Kenya%29.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Diadema_setosum_(Kenya).JPG",
+    "credit": "FredD — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Diadema setosum (Kenya).JPG"
+   },
+   "wikidata": {
+    "P225": [
+     "Diadema setosum"
+    ],
+    "P18": [
+     "Diadema setosum (Kenya).JPG"
+    ],
+    "P373": [
+     "Diadema setosum"
+    ]
+   },
+   "scientific": "Diadema setosum",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Diadema_setosum"
+  },
+  {
+   "id": "e:oursin-mitre",
+   "kind": "Espèce",
+   "name": "Oursin mitre",
+   "subgroup": "Oursins",
+   "group": "Échinodermes",
+   "sign": {
+    "url": "data/images/signes/echinodermes.webp",
+    "file": "echinodermes.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/T._gratilla_collector_%282%29.jpg/500px-T._gratilla_collector_%282%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:T._gratilla_collector_(2).jpg",
+    "credit": "Philippe Bourjon — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "T. gratilla collector (2).jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Tripneustes gratilla"
+    ],
+    "P18": [
+     "T. gratilla collector (2).jpg"
+    ],
+    "P373": [
+     "Tripneustes gratilla"
+    ]
+   },
+   "scientific": "Tripneustes gratilla",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Tripneustes_gratilla"
+  },
+  {
+   "id": "e:oursin-smoking",
+   "kind": "Espèce",
+   "name": "Oursin smoking",
+   "subgroup": "Oursins",
+   "group": "Échinodermes",
+   "sign": {
+    "url": "data/images/signes/echinodermes.webp",
+    "file": "echinodermes.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Erizo_de_mar_%28Mespilia_globulus%29%2C_Anilao%2C_Filipinas%2C_2023-08-22%2C_DD_283.jpg/500px-Erizo_de_mar_%28Mespilia_globulus%29%2C_Anilao%2C_Filipinas%2C_2023-08-22%2C_DD_283.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Erizo_de_mar_(Mespilia_globulus),_Anilao,_Filipinas,_2023-08-22,_DD_283.jpg",
+    "credit": "Diego Delso — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Erizo de mar (Mespilia globulus), Anilao, Filipinas, 2023-08-22, DD 283.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Mespilia globulus"
+    ],
+    "P18": [
+     "Erizo de mar (Mespilia globulus), Anilao, Filipinas, 2023-08-22, DD 283.jpg"
+    ],
+    "P373": [
+     "Mespilia globulus"
+    ]
+   },
+   "scientific": "Mespilia globulus",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Mespilia_globulus"
+  },
+  {
+   "id": "e:oursin-rouge",
+   "kind": "Espèce",
+   "name": "Oursin rouge",
+   "subgroup": "Oursins",
+   "group": "Échinodermes",
+   "sign": {
+    "url": "data/images/signes/echinodermes.webp",
+    "file": "echinodermes.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Astropyga_radiata_42456494.jpg/500px-Astropyga_radiata_42456494.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Astropyga_radiata_42456494.jpg",
+    "credit": "Dan Schofield — CC BY 4.0, via Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "file": "Astropyga radiata 42456494.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Astropyga radiata"
+    ],
+    "P18": [
+     "Astropyga radiata 42456494.jpg",
+     "Astropyga radiata Lembeh.JPG"
+    ],
+    "P373": [
+     "Astropyga radiata"
+    ]
+   },
+   "scientific": "Astropyga radiata",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Astropyga_radiata"
+  },
+  {
+   "id": "e:holothurie-tubuleuse",
+   "kind": "Espèce",
+   "name": "Holothurie tubuleuse",
+   "alias": "Lèche-doigts",
+   "subgroup": "Holothuries",
+   "group": "Échinodermes",
+   "sign": {
+    "url": "data/images/signes/echinodermes.webp",
+    "file": "echinodermes.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Holothuria_tubulosa.jpg/500px-Holothuria_tubulosa.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Holothuria_tubulosa.jpg",
+    "credit": "Frédéric Ducarme — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Holothuria tubulosa.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Holothuria tubulosa"
+    ],
+    "P18": [
+     "Holothuria tubulosa Gmelin, 1790 1.jpg"
+    ],
+    "P373": [
+     "Holothuria tubulosa"
+    ]
+   },
+   "scientific": "Holothuria tubulosa",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Holothuria_tubulosa"
   },
   {
    "id": "e:groseille-de-mer",
@@ -1325,6 +1839,238 @@
    "commons": "https://commons.wikimedia.org/wiki/Category:Cestum_veneris"
   },
   {
+   "id": "e:monnaie-de-poseidon",
+   "kind": "Espèce",
+   "name": "Monnaie de Poséidon",
+   "subgroup": "Algues vertes",
+   "group": "Végétaux",
+   "sign": {
+    "url": "data/images/signes/vegetaux.webp",
+    "file": "vegetaux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Alga_verde_%28Halimeda_tuna%29%2C_Cabo_de_Palos%2C_Espa%C3%B1a%2C_2022-07-15%2C_DD_105.jpg/500px-Alga_verde_%28Halimeda_tuna%29%2C_Cabo_de_Palos%2C_Espa%C3%B1a%2C_2022-07-15%2C_DD_105.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Alga_verde_(Halimeda_tuna),_Cabo_de_Palos,_Espa%C3%B1a,_2022-07-15,_DD_105.jpg",
+    "credit": "Diego Delso — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Alga verde (Halimeda tuna), Cabo de Palos, España, 2022-07-15, DD 105.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Halimeda tuna"
+    ],
+    "P18": [
+     "Alga verde (Halimeda tuna), Cabo de Palos, España, 2022-07-15, DD 105.jpg"
+    ],
+    "P373": [
+     "Halimeda tuna"
+    ]
+   },
+   "scientific": "Halimeda tuna",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Halimeda_tuna"
+  },
+  {
+   "id": "e:acetabulaire",
+   "kind": "Espèce",
+   "name": "Acétabulaire",
+   "subgroup": "Algues vertes",
+   "group": "Végétaux",
+   "sign": {
+    "url": "data/images/signes/vegetaux.webp",
+    "file": "vegetaux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Acetabularia_acetabulum_112232286.jpg/500px-Acetabularia_acetabulum_112232286.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Acetabularia_acetabulum_112232286.jpg",
+    "credit": "Yves Bas — CC BY 4.0, via Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "file": "Acetabularia acetabulum 112232286.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Acetabularia acetabulum"
+    ],
+    "P18": [
+     "Acetabularia meditarranea.jpg"
+    ],
+    "P373": [
+     "Acetabularia acetabulum"
+    ]
+   },
+   "scientific": "Acetabularia acetabulum",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Acetabularia_acetabulum"
+  },
+  {
+   "id": "e:posidonie",
+   "kind": "Espèce",
+   "name": "Posidonie",
+   "subgroup": "Plantes à fleurs",
+   "group": "Végétaux",
+   "sign": {
+    "url": "data/images/signes/vegetaux.webp",
+    "file": "vegetaux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Posidonia_oceanica_%28L%29.jpg/500px-Posidonia_oceanica_%28L%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Posidonia_oceanica_(L).jpg",
+    "credit": "Frédéric Ducarme — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Posidonia oceanica (L).jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Posidonia oceanica"
+    ],
+    "P18": [
+     "Posidonia oceanica (L).jpg"
+    ],
+    "P373": [
+     "Posidonia oceanica"
+    ]
+   },
+   "scientific": "Posidonia oceanica",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Posidonia_oceanica"
+  },
+  {
+   "id": "e:padine",
+   "kind": "Espèce",
+   "name": "Padine",
+   "alias": "Queue de paon",
+   "subgroup": "Algues brunes",
+   "group": "Végétaux",
+   "sign": {
+    "url": "data/images/signes/vegetaux.webp",
+    "file": "vegetaux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Cola_de_pavo_%28Padina_pavonica%29%2C_Madeira%2C_Portugal%2C_2019-05-30%2C_DD_02.jpg/500px-Cola_de_pavo_%28Padina_pavonica%29%2C_Madeira%2C_Portugal%2C_2019-05-30%2C_DD_02.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cola_de_pavo_(Padina_pavonica),_Madeira,_Portugal,_2019-05-30,_DD_02.jpg",
+    "credit": "Diego Delso — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Cola de pavo (Padina pavonica), Madeira, Portugal, 2019-05-30, DD 02.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Padina proovenica"
+    ],
+    "P18": [
+     "Cola de pavo (Padina pavonica), Madeira, Portugal, 2019-05-30, DD 02.jpg"
+    ],
+    "P373": [
+     "Padina pavonica"
+    ]
+   },
+   "scientific": "Padina pavonica",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Padina_pavonica"
+  },
+  {
+   "id": "e:sargasse",
+   "kind": "Espèce",
+   "name": "Sargasse",
+   "subgroup": "Algues brunes",
+   "group": "Végétaux",
+   "sign": {
+    "url": "data/images/signes/vegetaux.webp",
+    "file": "vegetaux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Underwater_Sargassum_%28oceanos2024loiacono-2059%29.jpg/500px-Underwater_Sargassum_%28oceanos2024loiacono-2059%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Underwater_Sargassum_(oceanos2024loiacono-2059).jpg",
+    "credit": "NASA/Milan Loiacono — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Underwater Sargassum (oceanos2024loiacono-2059).jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Sargassum"
+    ],
+    "P18": [
+     "Sargassum weeds closeup.jpg"
+    ],
+    "P373": [
+     "Sargassum"
+    ]
+   },
+   "scientific": "Sargassum",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Sargassum"
+  },
+  {
+   "id": "e:laminaire",
+   "kind": "Espèce",
+   "name": "Laminaire",
+   "subgroup": "Algues brunes",
+   "group": "Végétaux",
+   "sign": {
+    "url": "data/images/signes/vegetaux.webp",
+    "file": "vegetaux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Paysage_de_laminaires_%C3%A0_Ouessant_%28Ifremer_00565-67735_-_24709%29.jpg/500px-Paysage_de_laminaires_%C3%A0_Ouessant_%28Ifremer_00565-67735_-_24709%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Paysage_de_laminaires_%C3%A0_Ouessant_(Ifremer_00565-67735_-_24709).jpg",
+    "credit": "Olivier Dugornay (Ifremer) — CC BY 4.0, via Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "file": "Paysage de laminaires à Ouessant (Ifremer 00565-67735 - 24709).jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Laminaria"
+    ],
+    "P18": [
+     "Laminaria hyperborea - Köhler–s Medizinal-Pflanzen-214.jpg"
+    ],
+    "P373": [
+     "Laminaria"
+    ]
+   },
+   "scientific": "Laminaria",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Laminaria"
+  },
+  {
+   "id": "e:coralline",
+   "kind": "Espèce",
+   "name": "Coralline",
+   "subgroup": "Algues rouges",
+   "group": "Végétaux",
+   "sign": {
+    "url": "data/images/signes/vegetaux.webp",
+    "file": "vegetaux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Corallina_elongata%2C_Estoril._04-18.jpg/500px-Corallina_elongata%2C_Estoril._04-18.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Corallina_elongata,_Estoril._04-18.jpg",
+    "credit": "Rúdisicyon — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Corallina elongata, Estoril. 04-18.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Ellisolandia elongata"
+    ],
+    "P18": [
+     "Ellisolandia elongata (10.3897-BDJ.8.e57461) Figure 4.jpg"
+    ],
+    "P373": [
+     "Ellisolandia elongata"
+    ]
+   },
+   "scientific": "Ellisolandia elongata",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Ellisolandia_elongata"
+  },
+  {
    "id": "e:merou",
    "kind": "Espèce",
    "name": "Mérou",
@@ -1337,11 +2083,11 @@
     "license": "CC0"
    },
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Mero_%28Epinephelus_marginatus%29%2C_Madeira%2C_Portugal%2C_2019-05-31%2C_DD_24.jpg/500px-Mero_%28Epinephelus_marginatus%29%2C_Madeira%2C_Portugal%2C_2019-05-31%2C_DD_24.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Mero_(Epinephelus_marginatus),_Madeira,_Portugal,_2019-05-31,_DD_24.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Mero_%28Epinephelus_marginatus%29%2C_Cabo_de_Palos%2C_Espa%C3%B1a%2C_2022-07-15%2C_DD_35.jpg/500px-Mero_%28Epinephelus_marginatus%29%2C_Cabo_de_Palos%2C_Espa%C3%B1a%2C_2022-07-15%2C_DD_35.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mero_(Epinephelus_marginatus),_Cabo_de_Palos,_Espa%C3%B1a,_2022-07-15,_DD_35.jpg",
     "credit": "Diego Delso — CC BY-SA 4.0, via Wikimedia Commons",
     "license": "CC BY-SA 4.0",
-    "file": "Mero (Epinephelus marginatus), Madeira, Portugal, 2019-05-31, DD 24.jpg"
+    "file": "Mero (Epinephelus marginatus), Cabo de Palos, España, 2022-07-15, DD 35.jpg"
    },
    "wikidata": {
     "P225": [
@@ -1745,11 +2491,11 @@
     "license": "CC0"
    },
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Gray_whale.jpg/500px-Gray_whale.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Gray_whale.jpg",
-    "credit": "Auteur inconnu — Public domain, via Wikimedia Commons",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Graywhale_MMC.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Graywhale_MMC.jpg",
+    "credit": "Marine Mammal Commission — Public domain, via Wikimedia Commons",
     "license": "Public domain",
-    "file": "Gray whale.jpg"
+    "file": "Graywhale MMC.jpg"
    },
    "wikidata": {
     "P225": [
@@ -2086,11 +2832,11 @@
     "license": "CC0"
    },
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Loggerhead_sea_turtle.jpg/500px-Loggerhead_sea_turtle.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Loggerhead_sea_turtle.jpg",
-    "credit": "ukanda — CC BY 2.0, via Wikimedia Commons",
-    "license": "CC BY 2.0",
-    "file": "Loggerhead sea turtle.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Loggerhead_Sea_turtle.jpg/500px-Loggerhead_Sea_turtle.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Loggerhead_Sea_turtle.jpg",
+    "credit": "NOAA — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Loggerhead Sea turtle.jpg"
    },
    "wikidata": {
     "P225": [
@@ -2139,9 +2885,109 @@
    "commons": "https://commons.wikimedia.org/wiki/Category:Dermochelys_coriacea"
   },
   {
+   "id": "e:ver-de-feu",
+   "kind": "Espèce",
+   "name": "Ver de feu",
+   "subgroup": "Annélides errants",
+   "group": "Annélides",
+   "sign": {
+    "url": "data/images/signes/annelides.webp",
+    "file": "annelides.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Gusano_de_fuego_%28Hermodice_carunculata%29%2C_Madeira%2C_Portugal%2C_2019-05-31%2C_DD_45.jpg/500px-Gusano_de_fuego_%28Hermodice_carunculata%29%2C_Madeira%2C_Portugal%2C_2019-05-31%2C_DD_45.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gusano_de_fuego_(Hermodice_carunculata),_Madeira,_Portugal,_2019-05-31,_DD_45.jpg",
+    "credit": "Diego Delso — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Gusano de fuego (Hermodice carunculata), Madeira, Portugal, 2019-05-31, DD 45.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Hermodice carunculata"
+    ],
+    "P18": [
+     "Gusano de fuego (Hermodice carunculata), Madeira, Portugal, 2019-05-31, DD 45.jpg"
+    ],
+    "P373": [
+     "Hermodice carunculata"
+    ]
+   },
+   "scientific": "Hermodice carunculata",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Hermodice_carunculata"
+  },
+  {
+   "id": "e:arenicole",
+   "kind": "Espèce",
+   "name": "Arénicole",
+   "subgroup": "Annélides sédentaires",
+   "group": "Annélides",
+   "sign": {
+    "url": "data/images/signes/annelides.webp",
+    "file": "annelides.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Arenicola_marina.JPG/500px-Arenicola_marina.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Arenicola_marina.JPG",
+    "credit": "Auguste Le Roux — CC BY 3.0, via Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "file": "Arenicola marina.JPG"
+   },
+   "wikidata": {
+    "P225": [
+     "Arenicola marina"
+    ],
+    "P18": [
+     "Arenicola marina.JPG"
+    ],
+    "P373": [
+     "Arenicola marina"
+    ]
+   },
+   "scientific": "Arenicola marina",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Arenicola_marina"
+  },
+  {
+   "id": "e:protule",
+   "kind": "Espèce",
+   "name": "Protule",
+   "subgroup": "Annélides sédentaires",
+   "group": "Annélides",
+   "sign": {
+    "url": "data/images/signes/annelides.webp",
+    "file": "annelides.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Protula_tubularia_01.JPG/500px-Protula_tubularia_01.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Protula_tubularia_01.JPG",
+    "credit": "H. Zell — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Protula tubularia 01.JPG"
+   },
+   "wikidata": {
+    "P225": [
+     "Protula tubularia"
+    ],
+    "P18": [
+     "Protula tubularia 01.JPG"
+    ],
+    "P373": [
+     "Protula tubularia"
+    ]
+   },
+   "scientific": "Protula tubularia",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Protula_tubularia"
+  },
+  {
    "id": "e:sabelle",
    "kind": "Espèce",
    "name": "Sabelle",
+   "subgroup": "Annélides sédentaires",
    "group": "Annélides",
    "sign": {
     "url": "data/images/signes/annelides.webp",
@@ -2174,6 +3020,7 @@
    "id": "e:spirographe",
    "kind": "Espèce",
    "name": "Spirographe",
+   "subgroup": "Annélides sédentaires",
    "group": "Annélides",
    "sign": {
     "url": "data/images/signes/annelides.webp",
@@ -2201,6 +3048,195 @@
    },
    "scientific": "Sabella spallanzanii",
    "commons": "https://commons.wikimedia.org/wiki/Category:Sabella_spallanzanii"
+  },
+  {
+   "id": "e:bispire",
+   "kind": "Espèce",
+   "name": "Bispire",
+   "subgroup": "Annélides sédentaires",
+   "group": "Annélides",
+   "sign": {
+    "url": "data/images/signes/annelides.webp",
+    "file": "annelides.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Espir%C3%B3grafo_%28Bispira_volutacornis%29%2C_Parque_natural_de_la_Arr%C3%A1bida%2C_Portugal%2C_2020-07-23%2C_DD_43.jpg/500px-Espir%C3%B3grafo_%28Bispira_volutacornis%29%2C_Parque_natural_de_la_Arr%C3%A1bida%2C_Portugal%2C_2020-07-23%2C_DD_43.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Espir%C3%B3grafo_(Bispira_volutacornis),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2020-07-23,_DD_43.jpg",
+    "credit": "Diego Delso — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Espirógrafo (Bispira volutacornis), Parque natural de la Arrábida, Portugal, 2020-07-23, DD 43.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Bispira volutacornis"
+    ],
+    "P18": [
+     "Espirógrafo (Bispira volutacornis), Parque natural de la Arrábida, Portugal, 2020-07-23, DD 43.jpg"
+    ],
+    "P373": [
+     "Bispira volutacornis"
+    ]
+   },
+   "scientific": "Bispira volutacornis",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Bispira_volutacornis"
+  },
+  {
+   "id": "e:polymnie",
+   "kind": "Espèce",
+   "name": "Polymnie",
+   "subgroup": "Annélides sédentaires",
+   "group": "Annélides",
+   "sign": {
+    "url": "data/images/signes/annelides.webp",
+    "file": "annelides.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Ver_spaghetti_%28Eupolymnia_nebulosa%29_%28Ifremer_00664-77629_-_31181%29.jpg/500px-Ver_spaghetti_%28Eupolymnia_nebulosa%29_%28Ifremer_00664-77629_-_31181%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ver_spaghetti_(Eupolymnia_nebulosa)_(Ifremer_00664-77629_-_31181).jpg",
+    "credit": "Olivier Dugornay — CC BY 4.0, via Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "file": "Ver spaghetti (Eupolymnia nebulosa) (Ifremer 00664-77629 - 31181).jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Polymnia nebulosa"
+    ],
+    "P18": [],
+    "P373": []
+   },
+   "scientific": "Polymnia nebulosa"
+  },
+  {
+   "id": "e:serpule",
+   "kind": "Espèce",
+   "name": "Serpule",
+   "subgroup": "Annélides sédentaires",
+   "group": "Annélides",
+   "sign": {
+    "url": "data/images/signes/annelides.webp",
+    "file": "annelides.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Serpula_vermicularis_2.jpg/500px-Serpula_vermicularis_2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Serpula_vermicularis_2.jpg",
+    "credit": "The original uploader was Elapied at French Wikipedia . — CC BY-SA 2.0 fr, via Wikimedia Commons",
+    "license": "CC BY-SA 2.0 fr",
+    "file": "Serpula vermicularis 2.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Serpula vermicularis"
+    ],
+    "P18": [
+     "Serpula vermicularis 2.jpg"
+    ],
+    "P373": [
+     "Serpula vermicularis"
+    ]
+   },
+   "scientific": "Serpula vermicularis",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Serpula_vermicularis"
+  },
+  {
+   "id": "e:salmacine",
+   "kind": "Espèce",
+   "name": "Salmacine",
+   "subgroup": "Annélides sédentaires",
+   "group": "Annélides",
+   "sign": {
+    "url": "data/images/signes/annelides.webp",
+    "file": "annelides.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Salmacina_dysteri.jpg/500px-Salmacina_dysteri.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Salmacina_dysteri.jpg",
+    "credit": "Libby Keatley — CC BY 4.0, via Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "file": "Salmacina dysteri.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Salmacina dysteri"
+    ],
+    "P18": [
+     "Salmacina dysteri.jpg"
+    ],
+    "P373": []
+   },
+   "scientific": "Salmacina dysteri"
+  },
+  {
+   "id": "e:spirobranche",
+   "kind": "Espèce",
+   "name": "Spirobranche",
+   "subgroup": "Annélides sédentaires",
+   "group": "Annélides",
+   "sign": {
+    "url": "data/images/signes/annelides.webp",
+    "file": "annelides.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Pomatoceros_triqueter.jpg/500px-Pomatoceros_triqueter.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pomatoceros_triqueter.jpg",
+    "credit": "Cwmhiraeth — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Pomatoceros triqueter.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Spirobranchus triqueter"
+    ],
+    "P18": [
+     "Pomatoceros triqueter.jpg"
+    ],
+    "P373": [
+     "Spirobranchus triqueter"
+    ]
+   },
+   "scientific": "Spirobranchus triqueter",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Spirobranchus_triqueter"
+  },
+  {
+   "id": "e:bonnelie",
+   "kind": "Espèce",
+   "name": "Bonnelie",
+   "group": "Annélides",
+   "sign": {
+    "url": "data/images/signes/annelides.webp",
+    "file": "annelides.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Gusano_marino_%28Bonellia_viridis%29%2C_Parque_natural_de_la_Arr%C3%A1bida%2C_Portugal%2C_2021-09-10%2C_DD_41.jpg/500px-Gusano_marino_%28Bonellia_viridis%29%2C_Parque_natural_de_la_Arr%C3%A1bida%2C_Portugal%2C_2021-09-10%2C_DD_41.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gusano_marino_(Bonellia_viridis),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2021-09-10,_DD_41.jpg",
+    "credit": "Diego Delso — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Gusano marino (Bonellia viridis), Parque natural de la Arrábida, Portugal, 2021-09-10, DD 41.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Bonellia viridis"
+    ],
+    "P18": [
+     "Bonélie (Bonellia viridis) PC301461.JPG"
+    ],
+    "P373": [
+     "Bonellia viridis"
+    ]
+   },
+   "scientific": "Bonellia viridis",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Bonellia_viridis"
   },
   {
    "id": "e:arche-de-noe",
@@ -2571,6 +3607,409 @@
    },
    "scientific": "Elysia timida",
    "commons": "https://commons.wikimedia.org/wiki/Category:Elysia_timida"
+  },
+  {
+   "id": "e:antiopelle",
+   "kind": "Espèce",
+   "name": "Antiopelle",
+   "subgroup": "Nudibranches",
+   "group": "Mollusques",
+   "sign": {
+    "url": "data/images/signes/mollusques.webp",
+    "file": "mollusques.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Antiopella_Cristata.jpg/500px-Antiopella_Cristata.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Antiopella_Cristata.jpg",
+    "credit": "Roberto Strafella — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Antiopella Cristata.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Janolus cristatus"
+    ],
+    "P18": [
+     "Antiopella Cristata.jpg"
+    ],
+    "P373": [
+     "Antiopella cristata"
+    ]
+   },
+   "scientific": "Janolus cristatus",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Antiopella_cristata"
+  },
+  {
+   "id": "e:danseuse-espagnole",
+   "kind": "Espèce",
+   "name": "Danseuse espagnole",
+   "subgroup": "Nudibranches",
+   "group": "Mollusques",
+   "sign": {
+    "url": "data/images/signes/mollusques.webp",
+    "file": "mollusques.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Hexabranchus_sanguineus.jpg/500px-Hexabranchus_sanguineus.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hexabranchus_sanguineus.jpg",
+    "credit": "Dr. James P. McVey, (Photo Collection of Dr. James P. McVey) NOAA Sea Grant Program — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Hexabranchus sanguineus.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Hexabranchus sanguineus"
+    ],
+    "P18": [
+     "Hexabranchus sanguineus.jpg"
+    ],
+    "P373": [
+     "Hexabranchus sanguineus"
+    ]
+   },
+   "scientific": "Hexabranchus sanguineus",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Hexabranchus_sanguineus"
+  },
+  {
+   "id": "e:chiton",
+   "kind": "Espèce",
+   "name": "Chiton",
+   "subgroup": "Polyplacophores",
+   "group": "Mollusques",
+   "sign": {
+    "url": "data/images/signes/mollusques.webp",
+    "file": "mollusques.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Chiton_olivaceus_20110720.jpg/500px-Chiton_olivaceus_20110720.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chiton_olivaceus_20110720.jpg",
+    "credit": "Tigerente — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Chiton olivaceus 20110720.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Chiton olivaceus"
+    ],
+    "P18": [
+     "Chiton olivaceus 20110720.jpg"
+    ],
+    "P373": [
+     "Chiton olivaceus"
+    ]
+   },
+   "scientific": "Chiton olivaceus",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Chiton_olivaceus"
+  },
+  {
+   "id": "e:porcelaine",
+   "kind": "Espèce",
+   "name": "Porcelaine",
+   "alias": "Porcelaine livide",
+   "subgroup": "Gastéropodes à coquille",
+   "group": "Mollusques",
+   "sign": {
+    "url": "data/images/signes/mollusques.webp",
+    "file": "mollusques.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Cypraeidae_-_Luria_lurida_-_Sicily-1.JPG/500px-Cypraeidae_-_Luria_lurida_-_Sicily-1.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Cypraeidae_-_Luria_lurida_-_Sicily-1.JPG",
+    "credit": "Hectonichus — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Cypraeidae - Luria lurida - Sicily-1.JPG"
+   },
+   "wikidata": {
+    "P225": [
+     "Luria lurida"
+    ],
+    "P18": [
+     "Cypraeidae - Luria lurida - Sicily-1.JPG"
+    ],
+    "P373": [
+     "Luria lurida"
+    ]
+   },
+   "scientific": "Luria lurida",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Luria_lurida"
+  },
+  {
+   "id": "e:crepidule",
+   "kind": "Espèce",
+   "name": "Crépidule",
+   "subgroup": "Gastéropodes à coquille",
+   "group": "Mollusques",
+   "sign": {
+    "url": "data/images/signes/mollusques.webp",
+    "file": "mollusques.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Crepidula_fornicata_01.JPG/500px-Crepidula_fornicata_01.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Crepidula_fornicata_01.JPG",
+    "credit": "H. Zell — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Crepidula fornicata 01.JPG"
+   },
+   "wikidata": {
+    "P225": [
+     "Crepidula fornicata"
+    ],
+    "P18": [
+     "Crepidula fornicata 01.JPG"
+    ],
+    "P373": [
+     "Crepidula fornicata"
+    ]
+   },
+   "scientific": "Crepidula fornicata",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Crepidula_fornicata"
+  },
+  {
+   "id": "e:ormeau",
+   "kind": "Espèce",
+   "name": "Ormeau",
+   "subgroup": "Gastéropodes à coquille",
+   "group": "Mollusques",
+   "sign": {
+    "url": "data/images/signes/mollusques.webp",
+    "file": "mollusques.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Haliotis_tuberculata_tuberculata.jpg/500px-Haliotis_tuberculata_tuberculata.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Haliotis_tuberculata_tuberculata.jpg",
+    "credit": "Hans Hillewaert — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Haliotis tuberculata tuberculata.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Haliotis tuberculata"
+    ],
+    "P18": [
+     "Haliotis tuberculata tuberculata.jpg"
+    ],
+    "P373": [
+     "Haliotis tuberculata"
+    ]
+   },
+   "scientific": "Haliotis tuberculata",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Haliotis_tuberculata"
+  },
+  {
+   "id": "e:benitier",
+   "kind": "Espèce",
+   "name": "Bénitier",
+   "alias": "Huître géante",
+   "subgroup": "Bivalves",
+   "group": "Mollusques",
+   "sign": {
+    "url": "data/images/signes/mollusques.webp",
+    "file": "mollusques.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/MaximaClam.jpg/500px-MaximaClam.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:MaximaClam.jpg",
+    "credit": "RevolverOcelot — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "MaximaClam.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Tridacna maxima"
+    ],
+    "P18": [
+     "MaximaClam.jpg"
+    ],
+    "P373": [
+     "Tridacna maxima"
+    ]
+   },
+   "scientific": "Tridacna maxima",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Tridacna_maxima"
+  },
+  {
+   "id": "e:lime",
+   "kind": "Espèce",
+   "name": "Lime",
+   "subgroup": "Bivalves",
+   "group": "Mollusques",
+   "sign": {
+    "url": "data/images/signes/mollusques.webp",
+    "file": "mollusques.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Lima_lima_387911267.jpg/500px-Lima_lima_387911267.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lima_lima_387911267.jpg",
+    "credit": "Julien Renoult — CC BY 4.0, via Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "file": "Lima lima 387911267.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Lima lima"
+    ],
+    "P18": [
+     "Lima lima.jpg"
+    ],
+    "P373": [
+     "Lima lima"
+    ]
+   },
+   "scientific": "Lima lima",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Lima_lima"
+  },
+  {
+   "id": "e:nautile",
+   "kind": "Espèce",
+   "name": "Nautile",
+   "subgroup": "Céphalopodes",
+   "group": "Mollusques",
+   "sign": {
+    "url": "data/images/signes/mollusques.webp",
+    "file": "mollusques.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Nautilus_pompilius.jpg/500px-Nautilus_pompilius.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nautilus_pompilius.jpg",
+    "credit": "Auteur inconnu — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Nautilus pompilius.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Nautilus pompilius"
+    ],
+    "P18": [
+     "Nautilus pompilius.jpg",
+     "Nautilus-JB-01.jpg"
+    ],
+    "P373": [
+     "Nautilus pompilius"
+    ]
+   },
+   "scientific": "Nautilus pompilius",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Nautilus_pompilius"
+  },
+  {
+   "id": "e:pieuvre",
+   "kind": "Espèce",
+   "name": "Pieuvre",
+   "alias": "Poulpe",
+   "subgroup": "Céphalopodes",
+   "group": "Mollusques",
+   "sign": {
+    "url": "data/images/signes/mollusques.webp",
+    "file": "mollusques.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Octo2.jpg/500px-Octo2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Octo2.jpg",
+    "credit": "Albert Kok at Dutch Wikipedia ( Original text: albert kok ) — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Octo2.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Octopus vulgaris"
+    ],
+    "P18": [
+     "Octopus vulgaris Merculiano.jpg",
+     "Octopus vulgaris2.jpg"
+    ],
+    "P373": [
+     "Octopus vulgaris"
+    ]
+   },
+   "scientific": "Octopus vulgaris",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Octopus_vulgaris"
+  },
+  {
+   "id": "e:seiche",
+   "kind": "Espèce",
+   "name": "Seiche",
+   "alias": "Seiche commune",
+   "subgroup": "Céphalopodes",
+   "group": "Mollusques",
+   "sign": {
+    "url": "data/images/signes/mollusques.webp",
+    "file": "mollusques.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Sepia_com%C3%BAn_%28Sepia_officinalis%29%2C_Parque_natural_de_la_Arr%C3%A1bida%2C_Portugal%2C_2020-07-21%2C_DD_62.jpg/500px-Sepia_com%C3%BAn_%28Sepia_officinalis%29%2C_Parque_natural_de_la_Arr%C3%A1bida%2C_Portugal%2C_2020-07-21%2C_DD_62.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sepia_com%C3%BAn_(Sepia_officinalis),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2020-07-21,_DD_62.jpg",
+    "credit": "Diego Delso — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Sepia común (Sepia officinalis), Parque natural de la Arrábida, Portugal, 2020-07-21, DD 62.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Sepia officinalis"
+    ],
+    "P18": [
+     "Sepia común (Sepia officinalis), Parque natural de la Arrábida, Portugal, 2020-07-21, DD 62.jpg"
+    ],
+    "P373": [
+     "Sepia officinalis"
+    ]
+   },
+   "scientific": "Sepia officinalis",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Sepia_officinalis"
+  },
+  {
+   "id": "e:calmar",
+   "kind": "Espèce",
+   "name": "Calmar",
+   "alias": "Encornet",
+   "subgroup": "Céphalopodes",
+   "group": "Mollusques",
+   "sign": {
+    "url": "data/images/signes/mollusques.webp",
+    "file": "mollusques.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Loligo_vulgaris._Sala_Maremagnum._Aquarium_Finisterrae._MC2.jpg/500px-Loligo_vulgaris._Sala_Maremagnum._Aquarium_Finisterrae._MC2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Loligo_vulgaris._Sala_Maremagnum._Aquarium_Finisterrae._MC2.jpg",
+    "credit": "Museos Científicos Coruñeses — CC BY-SA 2.0, via Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "file": "Loligo vulgaris. Sala Maremagnum. Aquarium Finisterrae. MC2.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Loligo vulgaris"
+    ],
+    "P18": [
+     "Loligo vulgaris.jpg"
+    ],
+    "P373": [
+     "Loligo vulgaris"
+    ]
+   },
+   "scientific": "Loligo vulgaris",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Loligo_vulgaris"
   }
  ]
 }

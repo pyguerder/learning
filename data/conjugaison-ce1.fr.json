@@ -1,0 +1,1913 @@
+{
+ "id": "conjugaison-ce1",
+ "title": "Conjugaison CE1",
+ "description": "Présent et futur (CE1).",
+ "language": "fr",
+ "itemLabel": "forme",
+ "attributes": {
+  "conjugated": {
+   "label": "Verbe conjugué",
+   "type": "text",
+   "role": "title"
+  },
+  "sentence": {
+   "label": "Phrase",
+   "type": "text"
+  },
+  "form": {
+   "label": "Forme",
+   "type": "text"
+  },
+  "infinitive": {
+   "label": "Infinitif",
+   "type": "text"
+  },
+  "tense": {
+   "label": "Temps",
+   "type": "text"
+  },
+  "table": {
+   "label": "Conjugaison",
+   "type": "text",
+   "role": "group"
+  },
+  "reminder": {
+   "label": "À retenir",
+   "type": "text",
+   "role": "info"
+  }
+ },
+ "questionTypes": [
+  {
+   "id": "sentence>form:present",
+   "given": "sentence",
+   "find": "form",
+   "mode": "single",
+   "where": {
+    "tense": [
+     "présent"
+    ]
+   },
+   "prompt": "Complète avec le verbe conjugué au présent."
+  },
+  {
+   "id": "conjugated>infinitive",
+   "given": "conjugated",
+   "find": "infinitive",
+   "mode": "single",
+   "prompt": "Quel est l'infinitif de ce verbe ?"
+  },
+  {
+   "id": "sentence>form:futur",
+   "given": "sentence",
+   "find": "form",
+   "mode": "single",
+   "where": {
+    "tense": [
+     "futur"
+    ]
+   },
+   "prompt": "Complète avec le verbe conjugué au futur.",
+   "unlock": {
+    "after": [
+     "sentence>form:present"
+    ],
+    "mastery": 35
+   }
+  },
+  {
+   "id": "sentence<>form:present",
+   "given": "sentence",
+   "find": "form",
+   "mode": "match",
+   "where": {
+    "tense": [
+     "présent"
+    ]
+   },
+   "prompt": "Associe chaque phrase au bon verbe (présent).",
+   "unlock": {
+    "after": [
+     "sentence>form:present"
+    ],
+    "mastery": 35
+   }
+  },
+  {
+   "id": "conjugated>tense",
+   "given": "conjugated",
+   "find": "tense",
+   "mode": "single",
+   "prompt": "À quel temps est ce verbe ?",
+   "unlock": {
+    "after": [
+     "sentence>form:present",
+     "sentence>form:futur"
+    ],
+    "mastery": 35
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "etre-present-1s",
+   "conjugated": "je suis",
+   "sentence": "Aujourd'hui, je ___ à la maison. (être)",
+   "form": "suis",
+   "infinitive": "être",
+   "tense": "présent",
+   "table": "être au présent",
+   "reminder": "être au présent : je suis, tu es, il est, nous sommes, vous êtes, ils sont."
+  },
+  {
+   "id": "etre-present-2s",
+   "conjugated": "tu es",
+   "sentence": "Aujourd'hui, tu ___ à la maison. (être)",
+   "form": "es",
+   "infinitive": "être",
+   "tense": "présent",
+   "table": "être au présent",
+   "reminder": "être au présent : je suis, tu es, il est, nous sommes, vous êtes, ils sont."
+  },
+  {
+   "id": "etre-present-3s",
+   "conjugated": "elle est",
+   "sentence": "Aujourd'hui, Léa ___ à la maison. (être)",
+   "form": "est",
+   "infinitive": "être",
+   "tense": "présent",
+   "table": "être au présent",
+   "reminder": "être au présent : je suis, tu es, il est, nous sommes, vous êtes, ils sont."
+  },
+  {
+   "id": "etre-present-1p",
+   "conjugated": "nous sommes",
+   "sentence": "Aujourd'hui, nous ___ à la maison. (être)",
+   "form": "sommes",
+   "infinitive": "être",
+   "tense": "présent",
+   "table": "être au présent",
+   "reminder": "être au présent : je suis, tu es, il est, nous sommes, vous êtes, ils sont."
+  },
+  {
+   "id": "etre-present-2p",
+   "conjugated": "vous êtes",
+   "sentence": "Aujourd'hui, vous ___ à la maison. (être)",
+   "form": "êtes",
+   "infinitive": "être",
+   "tense": "présent",
+   "table": "être au présent",
+   "reminder": "être au présent : je suis, tu es, il est, nous sommes, vous êtes, ils sont."
+  },
+  {
+   "id": "etre-present-3p",
+   "conjugated": "ils sont",
+   "sentence": "Aujourd'hui, les enfants ___ à la maison. (être)",
+   "form": "sont",
+   "infinitive": "être",
+   "tense": "présent",
+   "table": "être au présent",
+   "reminder": "être au présent : je suis, tu es, il est, nous sommes, vous êtes, ils sont."
+  },
+  {
+   "id": "etre-futur-1s",
+   "conjugated": "je serai",
+   "sentence": "Demain, je ___ à la maison. (être)",
+   "form": "serai",
+   "infinitive": "être",
+   "tense": "futur",
+   "table": "être au futur",
+   "reminder": "être au futur : je serai, tu seras, il sera, nous serons, vous serez, ils seront."
+  },
+  {
+   "id": "etre-futur-2s",
+   "conjugated": "tu seras",
+   "sentence": "Demain, tu ___ à la maison. (être)",
+   "form": "seras",
+   "infinitive": "être",
+   "tense": "futur",
+   "table": "être au futur",
+   "reminder": "être au futur : je serai, tu seras, il sera, nous serons, vous serez, ils seront."
+  },
+  {
+   "id": "etre-futur-3s",
+   "conjugated": "elle sera",
+   "sentence": "Demain, Léa ___ à la maison. (être)",
+   "form": "sera",
+   "infinitive": "être",
+   "tense": "futur",
+   "table": "être au futur",
+   "reminder": "être au futur : je serai, tu seras, il sera, nous serons, vous serez, ils seront."
+  },
+  {
+   "id": "etre-futur-1p",
+   "conjugated": "nous serons",
+   "sentence": "Demain, nous ___ à la maison. (être)",
+   "form": "serons",
+   "infinitive": "être",
+   "tense": "futur",
+   "table": "être au futur",
+   "reminder": "être au futur : je serai, tu seras, il sera, nous serons, vous serez, ils seront."
+  },
+  {
+   "id": "etre-futur-2p",
+   "conjugated": "vous serez",
+   "sentence": "Demain, vous ___ à la maison. (être)",
+   "form": "serez",
+   "infinitive": "être",
+   "tense": "futur",
+   "table": "être au futur",
+   "reminder": "être au futur : je serai, tu seras, il sera, nous serons, vous serez, ils seront."
+  },
+  {
+   "id": "etre-futur-3p",
+   "conjugated": "ils seront",
+   "sentence": "Demain, les enfants ___ à la maison. (être)",
+   "form": "seront",
+   "infinitive": "être",
+   "tense": "futur",
+   "table": "être au futur",
+   "reminder": "être au futur : je serai, tu seras, il sera, nous serons, vous serez, ils seront."
+  },
+  {
+   "id": "avoir-present-1s",
+   "conjugated": "j'ai",
+   "sentence": "Aujourd'hui, j'___ un vélo rouge. (avoir)",
+   "form": "ai",
+   "infinitive": "avoir",
+   "tense": "présent",
+   "table": "avoir au présent",
+   "reminder": "avoir au présent : j'ai, tu as, il a, nous avons, vous avez, ils ont."
+  },
+  {
+   "id": "avoir-present-2s",
+   "conjugated": "tu as",
+   "sentence": "Aujourd'hui, tu ___ un vélo rouge. (avoir)",
+   "form": "as",
+   "infinitive": "avoir",
+   "tense": "présent",
+   "table": "avoir au présent",
+   "reminder": "avoir au présent : j'ai, tu as, il a, nous avons, vous avez, ils ont."
+  },
+  {
+   "id": "avoir-present-3s",
+   "conjugated": "elle a",
+   "sentence": "Aujourd'hui, Léa ___ un vélo rouge. (avoir)",
+   "form": "a",
+   "infinitive": "avoir",
+   "tense": "présent",
+   "table": "avoir au présent",
+   "reminder": "avoir au présent : j'ai, tu as, il a, nous avons, vous avez, ils ont."
+  },
+  {
+   "id": "avoir-present-1p",
+   "conjugated": "nous avons",
+   "sentence": "Aujourd'hui, nous ___ un vélo rouge. (avoir)",
+   "form": "avons",
+   "infinitive": "avoir",
+   "tense": "présent",
+   "table": "avoir au présent",
+   "reminder": "avoir au présent : j'ai, tu as, il a, nous avons, vous avez, ils ont."
+  },
+  {
+   "id": "avoir-present-2p",
+   "conjugated": "vous avez",
+   "sentence": "Aujourd'hui, vous ___ un vélo rouge. (avoir)",
+   "form": "avez",
+   "infinitive": "avoir",
+   "tense": "présent",
+   "table": "avoir au présent",
+   "reminder": "avoir au présent : j'ai, tu as, il a, nous avons, vous avez, ils ont."
+  },
+  {
+   "id": "avoir-present-3p",
+   "conjugated": "ils ont",
+   "sentence": "Aujourd'hui, les enfants ___ un vélo rouge. (avoir)",
+   "form": "ont",
+   "infinitive": "avoir",
+   "tense": "présent",
+   "table": "avoir au présent",
+   "reminder": "avoir au présent : j'ai, tu as, il a, nous avons, vous avez, ils ont."
+  },
+  {
+   "id": "avoir-futur-1s",
+   "conjugated": "j'aurai",
+   "sentence": "Demain, j'___ un vélo rouge. (avoir)",
+   "form": "aurai",
+   "infinitive": "avoir",
+   "tense": "futur",
+   "table": "avoir au futur",
+   "reminder": "avoir au futur : j'aurai, tu auras, il aura, nous aurons, vous aurez, ils auront."
+  },
+  {
+   "id": "avoir-futur-2s",
+   "conjugated": "tu auras",
+   "sentence": "Demain, tu ___ un vélo rouge. (avoir)",
+   "form": "auras",
+   "infinitive": "avoir",
+   "tense": "futur",
+   "table": "avoir au futur",
+   "reminder": "avoir au futur : j'aurai, tu auras, il aura, nous aurons, vous aurez, ils auront."
+  },
+  {
+   "id": "avoir-futur-3s",
+   "conjugated": "elle aura",
+   "sentence": "Demain, Léa ___ un vélo rouge. (avoir)",
+   "form": "aura",
+   "infinitive": "avoir",
+   "tense": "futur",
+   "table": "avoir au futur",
+   "reminder": "avoir au futur : j'aurai, tu auras, il aura, nous aurons, vous aurez, ils auront."
+  },
+  {
+   "id": "avoir-futur-1p",
+   "conjugated": "nous aurons",
+   "sentence": "Demain, nous ___ un vélo rouge. (avoir)",
+   "form": "aurons",
+   "infinitive": "avoir",
+   "tense": "futur",
+   "table": "avoir au futur",
+   "reminder": "avoir au futur : j'aurai, tu auras, il aura, nous aurons, vous aurez, ils auront."
+  },
+  {
+   "id": "avoir-futur-2p",
+   "conjugated": "vous aurez",
+   "sentence": "Demain, vous ___ un vélo rouge. (avoir)",
+   "form": "aurez",
+   "infinitive": "avoir",
+   "tense": "futur",
+   "table": "avoir au futur",
+   "reminder": "avoir au futur : j'aurai, tu auras, il aura, nous aurons, vous aurez, ils auront."
+  },
+  {
+   "id": "avoir-futur-3p",
+   "conjugated": "ils auront",
+   "sentence": "Demain, les enfants ___ un vélo rouge. (avoir)",
+   "form": "auront",
+   "infinitive": "avoir",
+   "tense": "futur",
+   "table": "avoir au futur",
+   "reminder": "avoir au futur : j'aurai, tu auras, il aura, nous aurons, vous aurez, ils auront."
+  },
+  {
+   "id": "chanter-present-1s",
+   "conjugated": "je chante",
+   "sentence": "Aujourd'hui, je ___ une chanson. (chanter)",
+   "form": "chante",
+   "infinitive": "chanter",
+   "tense": "présent",
+   "table": "chanter au présent",
+   "reminder": "chanter au présent : je chante, tu chantes, il chante, nous chantons, vous chantez, ils chantent."
+  },
+  {
+   "id": "chanter-present-2s",
+   "conjugated": "tu chantes",
+   "sentence": "Aujourd'hui, tu ___ une chanson. (chanter)",
+   "form": "chantes",
+   "infinitive": "chanter",
+   "tense": "présent",
+   "table": "chanter au présent",
+   "reminder": "chanter au présent : je chante, tu chantes, il chante, nous chantons, vous chantez, ils chantent."
+  },
+  {
+   "id": "chanter-present-3s",
+   "conjugated": "elle chante",
+   "sentence": "Aujourd'hui, Léa ___ une chanson. (chanter)",
+   "form": "chante",
+   "infinitive": "chanter",
+   "tense": "présent",
+   "table": "chanter au présent",
+   "reminder": "chanter au présent : je chante, tu chantes, il chante, nous chantons, vous chantez, ils chantent."
+  },
+  {
+   "id": "chanter-present-1p",
+   "conjugated": "nous chantons",
+   "sentence": "Aujourd'hui, nous ___ une chanson. (chanter)",
+   "form": "chantons",
+   "infinitive": "chanter",
+   "tense": "présent",
+   "table": "chanter au présent",
+   "reminder": "chanter au présent : je chante, tu chantes, il chante, nous chantons, vous chantez, ils chantent."
+  },
+  {
+   "id": "chanter-present-2p",
+   "conjugated": "vous chantez",
+   "sentence": "Aujourd'hui, vous ___ une chanson. (chanter)",
+   "form": "chantez",
+   "infinitive": "chanter",
+   "tense": "présent",
+   "table": "chanter au présent",
+   "reminder": "chanter au présent : je chante, tu chantes, il chante, nous chantons, vous chantez, ils chantent."
+  },
+  {
+   "id": "chanter-present-3p",
+   "conjugated": "ils chantent",
+   "sentence": "Aujourd'hui, les enfants ___ une chanson. (chanter)",
+   "form": "chantent",
+   "infinitive": "chanter",
+   "tense": "présent",
+   "table": "chanter au présent",
+   "reminder": "chanter au présent : je chante, tu chantes, il chante, nous chantons, vous chantez, ils chantent."
+  },
+  {
+   "id": "chanter-futur-1s",
+   "conjugated": "je chanterai",
+   "sentence": "Demain, je ___ une chanson. (chanter)",
+   "form": "chanterai",
+   "infinitive": "chanter",
+   "tense": "futur",
+   "table": "chanter au futur",
+   "reminder": "chanter au futur : je chanterai, tu chanteras, il chantera, nous chanterons, vous chanterez, ils chanteront."
+  },
+  {
+   "id": "chanter-futur-2s",
+   "conjugated": "tu chanteras",
+   "sentence": "Demain, tu ___ une chanson. (chanter)",
+   "form": "chanteras",
+   "infinitive": "chanter",
+   "tense": "futur",
+   "table": "chanter au futur",
+   "reminder": "chanter au futur : je chanterai, tu chanteras, il chantera, nous chanterons, vous chanterez, ils chanteront."
+  },
+  {
+   "id": "chanter-futur-3s",
+   "conjugated": "elle chantera",
+   "sentence": "Demain, Léa ___ une chanson. (chanter)",
+   "form": "chantera",
+   "infinitive": "chanter",
+   "tense": "futur",
+   "table": "chanter au futur",
+   "reminder": "chanter au futur : je chanterai, tu chanteras, il chantera, nous chanterons, vous chanterez, ils chanteront."
+  },
+  {
+   "id": "chanter-futur-1p",
+   "conjugated": "nous chanterons",
+   "sentence": "Demain, nous ___ une chanson. (chanter)",
+   "form": "chanterons",
+   "infinitive": "chanter",
+   "tense": "futur",
+   "table": "chanter au futur",
+   "reminder": "chanter au futur : je chanterai, tu chanteras, il chantera, nous chanterons, vous chanterez, ils chanteront."
+  },
+  {
+   "id": "chanter-futur-2p",
+   "conjugated": "vous chanterez",
+   "sentence": "Demain, vous ___ une chanson. (chanter)",
+   "form": "chanterez",
+   "infinitive": "chanter",
+   "tense": "futur",
+   "table": "chanter au futur",
+   "reminder": "chanter au futur : je chanterai, tu chanteras, il chantera, nous chanterons, vous chanterez, ils chanteront."
+  },
+  {
+   "id": "chanter-futur-3p",
+   "conjugated": "ils chanteront",
+   "sentence": "Demain, les enfants ___ une chanson. (chanter)",
+   "form": "chanteront",
+   "infinitive": "chanter",
+   "tense": "futur",
+   "table": "chanter au futur",
+   "reminder": "chanter au futur : je chanterai, tu chanteras, il chantera, nous chanterons, vous chanterez, ils chanteront."
+  },
+  {
+   "id": "jouer-present-1s",
+   "conjugated": "je joue",
+   "sentence": "Aujourd'hui, je ___ au ballon. (jouer)",
+   "form": "joue",
+   "infinitive": "jouer",
+   "tense": "présent",
+   "table": "jouer au présent",
+   "reminder": "jouer au présent : je joue, tu joues, il joue, nous jouons, vous jouez, ils jouent."
+  },
+  {
+   "id": "jouer-present-2s",
+   "conjugated": "tu joues",
+   "sentence": "Aujourd'hui, tu ___ au ballon. (jouer)",
+   "form": "joues",
+   "infinitive": "jouer",
+   "tense": "présent",
+   "table": "jouer au présent",
+   "reminder": "jouer au présent : je joue, tu joues, il joue, nous jouons, vous jouez, ils jouent."
+  },
+  {
+   "id": "jouer-present-3s",
+   "conjugated": "elle joue",
+   "sentence": "Aujourd'hui, Léa ___ au ballon. (jouer)",
+   "form": "joue",
+   "infinitive": "jouer",
+   "tense": "présent",
+   "table": "jouer au présent",
+   "reminder": "jouer au présent : je joue, tu joues, il joue, nous jouons, vous jouez, ils jouent."
+  },
+  {
+   "id": "jouer-present-1p",
+   "conjugated": "nous jouons",
+   "sentence": "Aujourd'hui, nous ___ au ballon. (jouer)",
+   "form": "jouons",
+   "infinitive": "jouer",
+   "tense": "présent",
+   "table": "jouer au présent",
+   "reminder": "jouer au présent : je joue, tu joues, il joue, nous jouons, vous jouez, ils jouent."
+  },
+  {
+   "id": "jouer-present-2p",
+   "conjugated": "vous jouez",
+   "sentence": "Aujourd'hui, vous ___ au ballon. (jouer)",
+   "form": "jouez",
+   "infinitive": "jouer",
+   "tense": "présent",
+   "table": "jouer au présent",
+   "reminder": "jouer au présent : je joue, tu joues, il joue, nous jouons, vous jouez, ils jouent."
+  },
+  {
+   "id": "jouer-present-3p",
+   "conjugated": "ils jouent",
+   "sentence": "Aujourd'hui, les enfants ___ au ballon. (jouer)",
+   "form": "jouent",
+   "infinitive": "jouer",
+   "tense": "présent",
+   "table": "jouer au présent",
+   "reminder": "jouer au présent : je joue, tu joues, il joue, nous jouons, vous jouez, ils jouent."
+  },
+  {
+   "id": "jouer-futur-1s",
+   "conjugated": "je jouerai",
+   "sentence": "Demain, je ___ au ballon. (jouer)",
+   "form": "jouerai",
+   "infinitive": "jouer",
+   "tense": "futur",
+   "table": "jouer au futur",
+   "reminder": "jouer au futur : je jouerai, tu joueras, il jouera, nous jouerons, vous jouerez, ils joueront."
+  },
+  {
+   "id": "jouer-futur-2s",
+   "conjugated": "tu joueras",
+   "sentence": "Demain, tu ___ au ballon. (jouer)",
+   "form": "joueras",
+   "infinitive": "jouer",
+   "tense": "futur",
+   "table": "jouer au futur",
+   "reminder": "jouer au futur : je jouerai, tu joueras, il jouera, nous jouerons, vous jouerez, ils joueront."
+  },
+  {
+   "id": "jouer-futur-3s",
+   "conjugated": "elle jouera",
+   "sentence": "Demain, Léa ___ au ballon. (jouer)",
+   "form": "jouera",
+   "infinitive": "jouer",
+   "tense": "futur",
+   "table": "jouer au futur",
+   "reminder": "jouer au futur : je jouerai, tu joueras, il jouera, nous jouerons, vous jouerez, ils joueront."
+  },
+  {
+   "id": "jouer-futur-1p",
+   "conjugated": "nous jouerons",
+   "sentence": "Demain, nous ___ au ballon. (jouer)",
+   "form": "jouerons",
+   "infinitive": "jouer",
+   "tense": "futur",
+   "table": "jouer au futur",
+   "reminder": "jouer au futur : je jouerai, tu joueras, il jouera, nous jouerons, vous jouerez, ils joueront."
+  },
+  {
+   "id": "jouer-futur-2p",
+   "conjugated": "vous jouerez",
+   "sentence": "Demain, vous ___ au ballon. (jouer)",
+   "form": "jouerez",
+   "infinitive": "jouer",
+   "tense": "futur",
+   "table": "jouer au futur",
+   "reminder": "jouer au futur : je jouerai, tu joueras, il jouera, nous jouerons, vous jouerez, ils joueront."
+  },
+  {
+   "id": "jouer-futur-3p",
+   "conjugated": "ils joueront",
+   "sentence": "Demain, les enfants ___ au ballon. (jouer)",
+   "form": "joueront",
+   "infinitive": "jouer",
+   "tense": "futur",
+   "table": "jouer au futur",
+   "reminder": "jouer au futur : je jouerai, tu joueras, il jouera, nous jouerons, vous jouerez, ils joueront."
+  },
+  {
+   "id": "aimer-present-1s",
+   "conjugated": "j'aime",
+   "sentence": "Aujourd'hui, j'___ les gâteaux. (aimer)",
+   "form": "aime",
+   "infinitive": "aimer",
+   "tense": "présent",
+   "table": "aimer au présent",
+   "reminder": "aimer au présent : j'aime, tu aimes, il aime, nous aimons, vous aimez, ils aiment."
+  },
+  {
+   "id": "aimer-present-2s",
+   "conjugated": "tu aimes",
+   "sentence": "Aujourd'hui, tu ___ les gâteaux. (aimer)",
+   "form": "aimes",
+   "infinitive": "aimer",
+   "tense": "présent",
+   "table": "aimer au présent",
+   "reminder": "aimer au présent : j'aime, tu aimes, il aime, nous aimons, vous aimez, ils aiment."
+  },
+  {
+   "id": "aimer-present-3s",
+   "conjugated": "elle aime",
+   "sentence": "Aujourd'hui, Léa ___ les gâteaux. (aimer)",
+   "form": "aime",
+   "infinitive": "aimer",
+   "tense": "présent",
+   "table": "aimer au présent",
+   "reminder": "aimer au présent : j'aime, tu aimes, il aime, nous aimons, vous aimez, ils aiment."
+  },
+  {
+   "id": "aimer-present-1p",
+   "conjugated": "nous aimons",
+   "sentence": "Aujourd'hui, nous ___ les gâteaux. (aimer)",
+   "form": "aimons",
+   "infinitive": "aimer",
+   "tense": "présent",
+   "table": "aimer au présent",
+   "reminder": "aimer au présent : j'aime, tu aimes, il aime, nous aimons, vous aimez, ils aiment."
+  },
+  {
+   "id": "aimer-present-2p",
+   "conjugated": "vous aimez",
+   "sentence": "Aujourd'hui, vous ___ les gâteaux. (aimer)",
+   "form": "aimez",
+   "infinitive": "aimer",
+   "tense": "présent",
+   "table": "aimer au présent",
+   "reminder": "aimer au présent : j'aime, tu aimes, il aime, nous aimons, vous aimez, ils aiment."
+  },
+  {
+   "id": "aimer-present-3p",
+   "conjugated": "ils aiment",
+   "sentence": "Aujourd'hui, les enfants ___ les gâteaux. (aimer)",
+   "form": "aiment",
+   "infinitive": "aimer",
+   "tense": "présent",
+   "table": "aimer au présent",
+   "reminder": "aimer au présent : j'aime, tu aimes, il aime, nous aimons, vous aimez, ils aiment."
+  },
+  {
+   "id": "aimer-futur-1s",
+   "conjugated": "j'aimerai",
+   "sentence": "Demain, j'___ les gâteaux. (aimer)",
+   "form": "aimerai",
+   "infinitive": "aimer",
+   "tense": "futur",
+   "table": "aimer au futur",
+   "reminder": "aimer au futur : j'aimerai, tu aimeras, il aimera, nous aimerons, vous aimerez, ils aimeront."
+  },
+  {
+   "id": "aimer-futur-2s",
+   "conjugated": "tu aimeras",
+   "sentence": "Demain, tu ___ les gâteaux. (aimer)",
+   "form": "aimeras",
+   "infinitive": "aimer",
+   "tense": "futur",
+   "table": "aimer au futur",
+   "reminder": "aimer au futur : j'aimerai, tu aimeras, il aimera, nous aimerons, vous aimerez, ils aimeront."
+  },
+  {
+   "id": "aimer-futur-3s",
+   "conjugated": "elle aimera",
+   "sentence": "Demain, Léa ___ les gâteaux. (aimer)",
+   "form": "aimera",
+   "infinitive": "aimer",
+   "tense": "futur",
+   "table": "aimer au futur",
+   "reminder": "aimer au futur : j'aimerai, tu aimeras, il aimera, nous aimerons, vous aimerez, ils aimeront."
+  },
+  {
+   "id": "aimer-futur-1p",
+   "conjugated": "nous aimerons",
+   "sentence": "Demain, nous ___ les gâteaux. (aimer)",
+   "form": "aimerons",
+   "infinitive": "aimer",
+   "tense": "futur",
+   "table": "aimer au futur",
+   "reminder": "aimer au futur : j'aimerai, tu aimeras, il aimera, nous aimerons, vous aimerez, ils aimeront."
+  },
+  {
+   "id": "aimer-futur-2p",
+   "conjugated": "vous aimerez",
+   "sentence": "Demain, vous ___ les gâteaux. (aimer)",
+   "form": "aimerez",
+   "infinitive": "aimer",
+   "tense": "futur",
+   "table": "aimer au futur",
+   "reminder": "aimer au futur : j'aimerai, tu aimeras, il aimera, nous aimerons, vous aimerez, ils aimeront."
+  },
+  {
+   "id": "aimer-futur-3p",
+   "conjugated": "ils aimeront",
+   "sentence": "Demain, les enfants ___ les gâteaux. (aimer)",
+   "form": "aimeront",
+   "infinitive": "aimer",
+   "tense": "futur",
+   "table": "aimer au futur",
+   "reminder": "aimer au futur : j'aimerai, tu aimeras, il aimera, nous aimerons, vous aimerez, ils aimeront."
+  },
+  {
+   "id": "manger-present-1s",
+   "conjugated": "je mange",
+   "sentence": "Aujourd'hui, je ___ une pomme. (manger)",
+   "form": "mange",
+   "infinitive": "manger",
+   "tense": "présent",
+   "table": "manger au présent",
+   "reminder": "manger au présent : je mange, tu manges, il mange, nous mangeons, vous mangez, ils mangent."
+  },
+  {
+   "id": "manger-present-2s",
+   "conjugated": "tu manges",
+   "sentence": "Aujourd'hui, tu ___ une pomme. (manger)",
+   "form": "manges",
+   "infinitive": "manger",
+   "tense": "présent",
+   "table": "manger au présent",
+   "reminder": "manger au présent : je mange, tu manges, il mange, nous mangeons, vous mangez, ils mangent."
+  },
+  {
+   "id": "manger-present-3s",
+   "conjugated": "elle mange",
+   "sentence": "Aujourd'hui, Léa ___ une pomme. (manger)",
+   "form": "mange",
+   "infinitive": "manger",
+   "tense": "présent",
+   "table": "manger au présent",
+   "reminder": "manger au présent : je mange, tu manges, il mange, nous mangeons, vous mangez, ils mangent."
+  },
+  {
+   "id": "manger-present-1p",
+   "conjugated": "nous mangeons",
+   "sentence": "Aujourd'hui, nous ___ une pomme. (manger)",
+   "form": "mangeons",
+   "infinitive": "manger",
+   "tense": "présent",
+   "table": "manger au présent",
+   "reminder": "manger au présent : je mange, tu manges, il mange, nous mangeons, vous mangez, ils mangent."
+  },
+  {
+   "id": "manger-present-2p",
+   "conjugated": "vous mangez",
+   "sentence": "Aujourd'hui, vous ___ une pomme. (manger)",
+   "form": "mangez",
+   "infinitive": "manger",
+   "tense": "présent",
+   "table": "manger au présent",
+   "reminder": "manger au présent : je mange, tu manges, il mange, nous mangeons, vous mangez, ils mangent."
+  },
+  {
+   "id": "manger-present-3p",
+   "conjugated": "ils mangent",
+   "sentence": "Aujourd'hui, les enfants ___ une pomme. (manger)",
+   "form": "mangent",
+   "infinitive": "manger",
+   "tense": "présent",
+   "table": "manger au présent",
+   "reminder": "manger au présent : je mange, tu manges, il mange, nous mangeons, vous mangez, ils mangent."
+  },
+  {
+   "id": "manger-futur-1s",
+   "conjugated": "je mangerai",
+   "sentence": "Demain, je ___ une pomme. (manger)",
+   "form": "mangerai",
+   "infinitive": "manger",
+   "tense": "futur",
+   "table": "manger au futur",
+   "reminder": "manger au futur : je mangerai, tu mangeras, il mangera, nous mangerons, vous mangerez, ils mangeront."
+  },
+  {
+   "id": "manger-futur-2s",
+   "conjugated": "tu mangeras",
+   "sentence": "Demain, tu ___ une pomme. (manger)",
+   "form": "mangeras",
+   "infinitive": "manger",
+   "tense": "futur",
+   "table": "manger au futur",
+   "reminder": "manger au futur : je mangerai, tu mangeras, il mangera, nous mangerons, vous mangerez, ils mangeront."
+  },
+  {
+   "id": "manger-futur-3s",
+   "conjugated": "elle mangera",
+   "sentence": "Demain, Léa ___ une pomme. (manger)",
+   "form": "mangera",
+   "infinitive": "manger",
+   "tense": "futur",
+   "table": "manger au futur",
+   "reminder": "manger au futur : je mangerai, tu mangeras, il mangera, nous mangerons, vous mangerez, ils mangeront."
+  },
+  {
+   "id": "manger-futur-1p",
+   "conjugated": "nous mangerons",
+   "sentence": "Demain, nous ___ une pomme. (manger)",
+   "form": "mangerons",
+   "infinitive": "manger",
+   "tense": "futur",
+   "table": "manger au futur",
+   "reminder": "manger au futur : je mangerai, tu mangeras, il mangera, nous mangerons, vous mangerez, ils mangeront."
+  },
+  {
+   "id": "manger-futur-2p",
+   "conjugated": "vous mangerez",
+   "sentence": "Demain, vous ___ une pomme. (manger)",
+   "form": "mangerez",
+   "infinitive": "manger",
+   "tense": "futur",
+   "table": "manger au futur",
+   "reminder": "manger au futur : je mangerai, tu mangeras, il mangera, nous mangerons, vous mangerez, ils mangeront."
+  },
+  {
+   "id": "manger-futur-3p",
+   "conjugated": "ils mangeront",
+   "sentence": "Demain, les enfants ___ une pomme. (manger)",
+   "form": "mangeront",
+   "infinitive": "manger",
+   "tense": "futur",
+   "table": "manger au futur",
+   "reminder": "manger au futur : je mangerai, tu mangeras, il mangera, nous mangerons, vous mangerez, ils mangeront."
+  },
+  {
+   "id": "aller-present-1s",
+   "conjugated": "je vais",
+   "sentence": "Aujourd'hui, je ___ à la piscine. (aller)",
+   "form": "vais",
+   "infinitive": "aller",
+   "tense": "présent",
+   "table": "aller au présent",
+   "reminder": "aller au présent : je vais, tu vas, il va, nous allons, vous allez, ils vont."
+  },
+  {
+   "id": "aller-present-2s",
+   "conjugated": "tu vas",
+   "sentence": "Aujourd'hui, tu ___ à la piscine. (aller)",
+   "form": "vas",
+   "infinitive": "aller",
+   "tense": "présent",
+   "table": "aller au présent",
+   "reminder": "aller au présent : je vais, tu vas, il va, nous allons, vous allez, ils vont."
+  },
+  {
+   "id": "aller-present-3s",
+   "conjugated": "elle va",
+   "sentence": "Aujourd'hui, Léa ___ à la piscine. (aller)",
+   "form": "va",
+   "infinitive": "aller",
+   "tense": "présent",
+   "table": "aller au présent",
+   "reminder": "aller au présent : je vais, tu vas, il va, nous allons, vous allez, ils vont."
+  },
+  {
+   "id": "aller-present-1p",
+   "conjugated": "nous allons",
+   "sentence": "Aujourd'hui, nous ___ à la piscine. (aller)",
+   "form": "allons",
+   "infinitive": "aller",
+   "tense": "présent",
+   "table": "aller au présent",
+   "reminder": "aller au présent : je vais, tu vas, il va, nous allons, vous allez, ils vont."
+  },
+  {
+   "id": "aller-present-2p",
+   "conjugated": "vous allez",
+   "sentence": "Aujourd'hui, vous ___ à la piscine. (aller)",
+   "form": "allez",
+   "infinitive": "aller",
+   "tense": "présent",
+   "table": "aller au présent",
+   "reminder": "aller au présent : je vais, tu vas, il va, nous allons, vous allez, ils vont."
+  },
+  {
+   "id": "aller-present-3p",
+   "conjugated": "ils vont",
+   "sentence": "Aujourd'hui, les enfants ___ à la piscine. (aller)",
+   "form": "vont",
+   "infinitive": "aller",
+   "tense": "présent",
+   "table": "aller au présent",
+   "reminder": "aller au présent : je vais, tu vas, il va, nous allons, vous allez, ils vont."
+  },
+  {
+   "id": "aller-futur-1s",
+   "conjugated": "j'irai",
+   "sentence": "Demain, j'___ à la piscine. (aller)",
+   "form": "irai",
+   "infinitive": "aller",
+   "tense": "futur",
+   "table": "aller au futur",
+   "reminder": "aller au futur : j'irai, tu iras, il ira, nous irons, vous irez, ils iront."
+  },
+  {
+   "id": "aller-futur-2s",
+   "conjugated": "tu iras",
+   "sentence": "Demain, tu ___ à la piscine. (aller)",
+   "form": "iras",
+   "infinitive": "aller",
+   "tense": "futur",
+   "table": "aller au futur",
+   "reminder": "aller au futur : j'irai, tu iras, il ira, nous irons, vous irez, ils iront."
+  },
+  {
+   "id": "aller-futur-3s",
+   "conjugated": "elle ira",
+   "sentence": "Demain, Léa ___ à la piscine. (aller)",
+   "form": "ira",
+   "infinitive": "aller",
+   "tense": "futur",
+   "table": "aller au futur",
+   "reminder": "aller au futur : j'irai, tu iras, il ira, nous irons, vous irez, ils iront."
+  },
+  {
+   "id": "aller-futur-1p",
+   "conjugated": "nous irons",
+   "sentence": "Demain, nous ___ à la piscine. (aller)",
+   "form": "irons",
+   "infinitive": "aller",
+   "tense": "futur",
+   "table": "aller au futur",
+   "reminder": "aller au futur : j'irai, tu iras, il ira, nous irons, vous irez, ils iront."
+  },
+  {
+   "id": "aller-futur-2p",
+   "conjugated": "vous irez",
+   "sentence": "Demain, vous ___ à la piscine. (aller)",
+   "form": "irez",
+   "infinitive": "aller",
+   "tense": "futur",
+   "table": "aller au futur",
+   "reminder": "aller au futur : j'irai, tu iras, il ira, nous irons, vous irez, ils iront."
+  },
+  {
+   "id": "aller-futur-3p",
+   "conjugated": "ils iront",
+   "sentence": "Demain, les enfants ___ à la piscine. (aller)",
+   "form": "iront",
+   "infinitive": "aller",
+   "tense": "futur",
+   "table": "aller au futur",
+   "reminder": "aller au futur : j'irai, tu iras, il ira, nous irons, vous irez, ils iront."
+  },
+  {
+   "id": "dire-present-1s",
+   "conjugated": "je dis",
+   "sentence": "Aujourd'hui, je ___ bonjour à la maîtresse. (dire)",
+   "form": "dis",
+   "infinitive": "dire",
+   "tense": "présent",
+   "table": "dire au présent",
+   "reminder": "dire au présent : je dis, tu dis, il dit, nous disons, vous dites, ils disent."
+  },
+  {
+   "id": "dire-present-2s",
+   "conjugated": "tu dis",
+   "sentence": "Aujourd'hui, tu ___ bonjour à la maîtresse. (dire)",
+   "form": "dis",
+   "infinitive": "dire",
+   "tense": "présent",
+   "table": "dire au présent",
+   "reminder": "dire au présent : je dis, tu dis, il dit, nous disons, vous dites, ils disent."
+  },
+  {
+   "id": "dire-present-3s",
+   "conjugated": "elle dit",
+   "sentence": "Aujourd'hui, Léa ___ bonjour à la maîtresse. (dire)",
+   "form": "dit",
+   "infinitive": "dire",
+   "tense": "présent",
+   "table": "dire au présent",
+   "reminder": "dire au présent : je dis, tu dis, il dit, nous disons, vous dites, ils disent."
+  },
+  {
+   "id": "dire-present-1p",
+   "conjugated": "nous disons",
+   "sentence": "Aujourd'hui, nous ___ bonjour à la maîtresse. (dire)",
+   "form": "disons",
+   "infinitive": "dire",
+   "tense": "présent",
+   "table": "dire au présent",
+   "reminder": "dire au présent : je dis, tu dis, il dit, nous disons, vous dites, ils disent."
+  },
+  {
+   "id": "dire-present-2p",
+   "conjugated": "vous dites",
+   "sentence": "Aujourd'hui, vous ___ bonjour à la maîtresse. (dire)",
+   "form": "dites",
+   "infinitive": "dire",
+   "tense": "présent",
+   "table": "dire au présent",
+   "reminder": "dire au présent : je dis, tu dis, il dit, nous disons, vous dites, ils disent."
+  },
+  {
+   "id": "dire-present-3p",
+   "conjugated": "ils disent",
+   "sentence": "Aujourd'hui, les enfants ___ bonjour à la maîtresse. (dire)",
+   "form": "disent",
+   "infinitive": "dire",
+   "tense": "présent",
+   "table": "dire au présent",
+   "reminder": "dire au présent : je dis, tu dis, il dit, nous disons, vous dites, ils disent."
+  },
+  {
+   "id": "dire-futur-1s",
+   "conjugated": "je dirai",
+   "sentence": "Demain, je ___ bonjour à la maîtresse. (dire)",
+   "form": "dirai",
+   "infinitive": "dire",
+   "tense": "futur",
+   "table": "dire au futur",
+   "reminder": "dire au futur : je dirai, tu diras, il dira, nous dirons, vous direz, ils diront."
+  },
+  {
+   "id": "dire-futur-2s",
+   "conjugated": "tu diras",
+   "sentence": "Demain, tu ___ bonjour à la maîtresse. (dire)",
+   "form": "diras",
+   "infinitive": "dire",
+   "tense": "futur",
+   "table": "dire au futur",
+   "reminder": "dire au futur : je dirai, tu diras, il dira, nous dirons, vous direz, ils diront."
+  },
+  {
+   "id": "dire-futur-3s",
+   "conjugated": "elle dira",
+   "sentence": "Demain, Léa ___ bonjour à la maîtresse. (dire)",
+   "form": "dira",
+   "infinitive": "dire",
+   "tense": "futur",
+   "table": "dire au futur",
+   "reminder": "dire au futur : je dirai, tu diras, il dira, nous dirons, vous direz, ils diront."
+  },
+  {
+   "id": "dire-futur-1p",
+   "conjugated": "nous dirons",
+   "sentence": "Demain, nous ___ bonjour à la maîtresse. (dire)",
+   "form": "dirons",
+   "infinitive": "dire",
+   "tense": "futur",
+   "table": "dire au futur",
+   "reminder": "dire au futur : je dirai, tu diras, il dira, nous dirons, vous direz, ils diront."
+  },
+  {
+   "id": "dire-futur-2p",
+   "conjugated": "vous direz",
+   "sentence": "Demain, vous ___ bonjour à la maîtresse. (dire)",
+   "form": "direz",
+   "infinitive": "dire",
+   "tense": "futur",
+   "table": "dire au futur",
+   "reminder": "dire au futur : je dirai, tu diras, il dira, nous dirons, vous direz, ils diront."
+  },
+  {
+   "id": "dire-futur-3p",
+   "conjugated": "ils diront",
+   "sentence": "Demain, les enfants ___ bonjour à la maîtresse. (dire)",
+   "form": "diront",
+   "infinitive": "dire",
+   "tense": "futur",
+   "table": "dire au futur",
+   "reminder": "dire au futur : je dirai, tu diras, il dira, nous dirons, vous direz, ils diront."
+  },
+  {
+   "id": "faire-present-1s",
+   "conjugated": "je fais",
+   "sentence": "Aujourd'hui, je ___ un gâteau. (faire)",
+   "form": "fais",
+   "infinitive": "faire",
+   "tense": "présent",
+   "table": "faire au présent",
+   "reminder": "faire au présent : je fais, tu fais, il fait, nous faisons, vous faites, ils font."
+  },
+  {
+   "id": "faire-present-2s",
+   "conjugated": "tu fais",
+   "sentence": "Aujourd'hui, tu ___ un gâteau. (faire)",
+   "form": "fais",
+   "infinitive": "faire",
+   "tense": "présent",
+   "table": "faire au présent",
+   "reminder": "faire au présent : je fais, tu fais, il fait, nous faisons, vous faites, ils font."
+  },
+  {
+   "id": "faire-present-3s",
+   "conjugated": "elle fait",
+   "sentence": "Aujourd'hui, Léa ___ un gâteau. (faire)",
+   "form": "fait",
+   "infinitive": "faire",
+   "tense": "présent",
+   "table": "faire au présent",
+   "reminder": "faire au présent : je fais, tu fais, il fait, nous faisons, vous faites, ils font."
+  },
+  {
+   "id": "faire-present-1p",
+   "conjugated": "nous faisons",
+   "sentence": "Aujourd'hui, nous ___ un gâteau. (faire)",
+   "form": "faisons",
+   "infinitive": "faire",
+   "tense": "présent",
+   "table": "faire au présent",
+   "reminder": "faire au présent : je fais, tu fais, il fait, nous faisons, vous faites, ils font."
+  },
+  {
+   "id": "faire-present-2p",
+   "conjugated": "vous faites",
+   "sentence": "Aujourd'hui, vous ___ un gâteau. (faire)",
+   "form": "faites",
+   "infinitive": "faire",
+   "tense": "présent",
+   "table": "faire au présent",
+   "reminder": "faire au présent : je fais, tu fais, il fait, nous faisons, vous faites, ils font."
+  },
+  {
+   "id": "faire-present-3p",
+   "conjugated": "ils font",
+   "sentence": "Aujourd'hui, les enfants ___ un gâteau. (faire)",
+   "form": "font",
+   "infinitive": "faire",
+   "tense": "présent",
+   "table": "faire au présent",
+   "reminder": "faire au présent : je fais, tu fais, il fait, nous faisons, vous faites, ils font."
+  },
+  {
+   "id": "faire-futur-1s",
+   "conjugated": "je ferai",
+   "sentence": "Demain, je ___ un gâteau. (faire)",
+   "form": "ferai",
+   "infinitive": "faire",
+   "tense": "futur",
+   "table": "faire au futur",
+   "reminder": "faire au futur : je ferai, tu feras, il fera, nous ferons, vous ferez, ils feront."
+  },
+  {
+   "id": "faire-futur-2s",
+   "conjugated": "tu feras",
+   "sentence": "Demain, tu ___ un gâteau. (faire)",
+   "form": "feras",
+   "infinitive": "faire",
+   "tense": "futur",
+   "table": "faire au futur",
+   "reminder": "faire au futur : je ferai, tu feras, il fera, nous ferons, vous ferez, ils feront."
+  },
+  {
+   "id": "faire-futur-3s",
+   "conjugated": "elle fera",
+   "sentence": "Demain, Léa ___ un gâteau. (faire)",
+   "form": "fera",
+   "infinitive": "faire",
+   "tense": "futur",
+   "table": "faire au futur",
+   "reminder": "faire au futur : je ferai, tu feras, il fera, nous ferons, vous ferez, ils feront."
+  },
+  {
+   "id": "faire-futur-1p",
+   "conjugated": "nous ferons",
+   "sentence": "Demain, nous ___ un gâteau. (faire)",
+   "form": "ferons",
+   "infinitive": "faire",
+   "tense": "futur",
+   "table": "faire au futur",
+   "reminder": "faire au futur : je ferai, tu feras, il fera, nous ferons, vous ferez, ils feront."
+  },
+  {
+   "id": "faire-futur-2p",
+   "conjugated": "vous ferez",
+   "sentence": "Demain, vous ___ un gâteau. (faire)",
+   "form": "ferez",
+   "infinitive": "faire",
+   "tense": "futur",
+   "table": "faire au futur",
+   "reminder": "faire au futur : je ferai, tu feras, il fera, nous ferons, vous ferez, ils feront."
+  },
+  {
+   "id": "faire-futur-3p",
+   "conjugated": "ils feront",
+   "sentence": "Demain, les enfants ___ un gâteau. (faire)",
+   "form": "feront",
+   "infinitive": "faire",
+   "tense": "futur",
+   "table": "faire au futur",
+   "reminder": "faire au futur : je ferai, tu feras, il fera, nous ferons, vous ferez, ils feront."
+  },
+  {
+   "id": "pouvoir-present-1s",
+   "conjugated": "je peux",
+   "sentence": "Aujourd'hui, je ___ jouer dehors. (pouvoir)",
+   "form": "peux",
+   "infinitive": "pouvoir",
+   "tense": "présent",
+   "table": "pouvoir au présent",
+   "reminder": "pouvoir au présent : je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent."
+  },
+  {
+   "id": "pouvoir-present-2s",
+   "conjugated": "tu peux",
+   "sentence": "Aujourd'hui, tu ___ jouer dehors. (pouvoir)",
+   "form": "peux",
+   "infinitive": "pouvoir",
+   "tense": "présent",
+   "table": "pouvoir au présent",
+   "reminder": "pouvoir au présent : je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent."
+  },
+  {
+   "id": "pouvoir-present-3s",
+   "conjugated": "elle peut",
+   "sentence": "Aujourd'hui, Léa ___ jouer dehors. (pouvoir)",
+   "form": "peut",
+   "infinitive": "pouvoir",
+   "tense": "présent",
+   "table": "pouvoir au présent",
+   "reminder": "pouvoir au présent : je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent."
+  },
+  {
+   "id": "pouvoir-present-1p",
+   "conjugated": "nous pouvons",
+   "sentence": "Aujourd'hui, nous ___ jouer dehors. (pouvoir)",
+   "form": "pouvons",
+   "infinitive": "pouvoir",
+   "tense": "présent",
+   "table": "pouvoir au présent",
+   "reminder": "pouvoir au présent : je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent."
+  },
+  {
+   "id": "pouvoir-present-2p",
+   "conjugated": "vous pouvez",
+   "sentence": "Aujourd'hui, vous ___ jouer dehors. (pouvoir)",
+   "form": "pouvez",
+   "infinitive": "pouvoir",
+   "tense": "présent",
+   "table": "pouvoir au présent",
+   "reminder": "pouvoir au présent : je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent."
+  },
+  {
+   "id": "pouvoir-present-3p",
+   "conjugated": "ils peuvent",
+   "sentence": "Aujourd'hui, les enfants ___ jouer dehors. (pouvoir)",
+   "form": "peuvent",
+   "infinitive": "pouvoir",
+   "tense": "présent",
+   "table": "pouvoir au présent",
+   "reminder": "pouvoir au présent : je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent."
+  },
+  {
+   "id": "pouvoir-futur-1s",
+   "conjugated": "je pourrai",
+   "sentence": "Demain, je ___ jouer dehors. (pouvoir)",
+   "form": "pourrai",
+   "infinitive": "pouvoir",
+   "tense": "futur",
+   "table": "pouvoir au futur",
+   "reminder": "pouvoir au futur : je pourrai, tu pourras, il pourra, nous pourrons, vous pourrez, ils pourront."
+  },
+  {
+   "id": "pouvoir-futur-2s",
+   "conjugated": "tu pourras",
+   "sentence": "Demain, tu ___ jouer dehors. (pouvoir)",
+   "form": "pourras",
+   "infinitive": "pouvoir",
+   "tense": "futur",
+   "table": "pouvoir au futur",
+   "reminder": "pouvoir au futur : je pourrai, tu pourras, il pourra, nous pourrons, vous pourrez, ils pourront."
+  },
+  {
+   "id": "pouvoir-futur-3s",
+   "conjugated": "elle pourra",
+   "sentence": "Demain, Léa ___ jouer dehors. (pouvoir)",
+   "form": "pourra",
+   "infinitive": "pouvoir",
+   "tense": "futur",
+   "table": "pouvoir au futur",
+   "reminder": "pouvoir au futur : je pourrai, tu pourras, il pourra, nous pourrons, vous pourrez, ils pourront."
+  },
+  {
+   "id": "pouvoir-futur-1p",
+   "conjugated": "nous pourrons",
+   "sentence": "Demain, nous ___ jouer dehors. (pouvoir)",
+   "form": "pourrons",
+   "infinitive": "pouvoir",
+   "tense": "futur",
+   "table": "pouvoir au futur",
+   "reminder": "pouvoir au futur : je pourrai, tu pourras, il pourra, nous pourrons, vous pourrez, ils pourront."
+  },
+  {
+   "id": "pouvoir-futur-2p",
+   "conjugated": "vous pourrez",
+   "sentence": "Demain, vous ___ jouer dehors. (pouvoir)",
+   "form": "pourrez",
+   "infinitive": "pouvoir",
+   "tense": "futur",
+   "table": "pouvoir au futur",
+   "reminder": "pouvoir au futur : je pourrai, tu pourras, il pourra, nous pourrons, vous pourrez, ils pourront."
+  },
+  {
+   "id": "pouvoir-futur-3p",
+   "conjugated": "ils pourront",
+   "sentence": "Demain, les enfants ___ jouer dehors. (pouvoir)",
+   "form": "pourront",
+   "infinitive": "pouvoir",
+   "tense": "futur",
+   "table": "pouvoir au futur",
+   "reminder": "pouvoir au futur : je pourrai, tu pourras, il pourra, nous pourrons, vous pourrez, ils pourront."
+  },
+  {
+   "id": "partir-present-1s",
+   "conjugated": "je pars",
+   "sentence": "Aujourd'hui, je ___ en vacances. (partir)",
+   "form": "pars",
+   "infinitive": "partir",
+   "tense": "présent",
+   "table": "partir au présent",
+   "reminder": "partir au présent : je pars, tu pars, il part, nous partons, vous partez, ils partent."
+  },
+  {
+   "id": "partir-present-2s",
+   "conjugated": "tu pars",
+   "sentence": "Aujourd'hui, tu ___ en vacances. (partir)",
+   "form": "pars",
+   "infinitive": "partir",
+   "tense": "présent",
+   "table": "partir au présent",
+   "reminder": "partir au présent : je pars, tu pars, il part, nous partons, vous partez, ils partent."
+  },
+  {
+   "id": "partir-present-3s",
+   "conjugated": "elle part",
+   "sentence": "Aujourd'hui, Léa ___ en vacances. (partir)",
+   "form": "part",
+   "infinitive": "partir",
+   "tense": "présent",
+   "table": "partir au présent",
+   "reminder": "partir au présent : je pars, tu pars, il part, nous partons, vous partez, ils partent."
+  },
+  {
+   "id": "partir-present-1p",
+   "conjugated": "nous partons",
+   "sentence": "Aujourd'hui, nous ___ en vacances. (partir)",
+   "form": "partons",
+   "infinitive": "partir",
+   "tense": "présent",
+   "table": "partir au présent",
+   "reminder": "partir au présent : je pars, tu pars, il part, nous partons, vous partez, ils partent."
+  },
+  {
+   "id": "partir-present-2p",
+   "conjugated": "vous partez",
+   "sentence": "Aujourd'hui, vous ___ en vacances. (partir)",
+   "form": "partez",
+   "infinitive": "partir",
+   "tense": "présent",
+   "table": "partir au présent",
+   "reminder": "partir au présent : je pars, tu pars, il part, nous partons, vous partez, ils partent."
+  },
+  {
+   "id": "partir-present-3p",
+   "conjugated": "ils partent",
+   "sentence": "Aujourd'hui, les enfants ___ en vacances. (partir)",
+   "form": "partent",
+   "infinitive": "partir",
+   "tense": "présent",
+   "table": "partir au présent",
+   "reminder": "partir au présent : je pars, tu pars, il part, nous partons, vous partez, ils partent."
+  },
+  {
+   "id": "partir-futur-1s",
+   "conjugated": "je partirai",
+   "sentence": "Demain, je ___ en vacances. (partir)",
+   "form": "partirai",
+   "infinitive": "partir",
+   "tense": "futur",
+   "table": "partir au futur",
+   "reminder": "partir au futur : je partirai, tu partiras, il partira, nous partirons, vous partirez, ils partiront."
+  },
+  {
+   "id": "partir-futur-2s",
+   "conjugated": "tu partiras",
+   "sentence": "Demain, tu ___ en vacances. (partir)",
+   "form": "partiras",
+   "infinitive": "partir",
+   "tense": "futur",
+   "table": "partir au futur",
+   "reminder": "partir au futur : je partirai, tu partiras, il partira, nous partirons, vous partirez, ils partiront."
+  },
+  {
+   "id": "partir-futur-3s",
+   "conjugated": "elle partira",
+   "sentence": "Demain, Léa ___ en vacances. (partir)",
+   "form": "partira",
+   "infinitive": "partir",
+   "tense": "futur",
+   "table": "partir au futur",
+   "reminder": "partir au futur : je partirai, tu partiras, il partira, nous partirons, vous partirez, ils partiront."
+  },
+  {
+   "id": "partir-futur-1p",
+   "conjugated": "nous partirons",
+   "sentence": "Demain, nous ___ en vacances. (partir)",
+   "form": "partirons",
+   "infinitive": "partir",
+   "tense": "futur",
+   "table": "partir au futur",
+   "reminder": "partir au futur : je partirai, tu partiras, il partira, nous partirons, vous partirez, ils partiront."
+  },
+  {
+   "id": "partir-futur-2p",
+   "conjugated": "vous partirez",
+   "sentence": "Demain, vous ___ en vacances. (partir)",
+   "form": "partirez",
+   "infinitive": "partir",
+   "tense": "futur",
+   "table": "partir au futur",
+   "reminder": "partir au futur : je partirai, tu partiras, il partira, nous partirons, vous partirez, ils partiront."
+  },
+  {
+   "id": "partir-futur-3p",
+   "conjugated": "ils partiront",
+   "sentence": "Demain, les enfants ___ en vacances. (partir)",
+   "form": "partiront",
+   "infinitive": "partir",
+   "tense": "futur",
+   "table": "partir au futur",
+   "reminder": "partir au futur : je partirai, tu partiras, il partira, nous partirons, vous partirez, ils partiront."
+  },
+  {
+   "id": "prendre-present-1s",
+   "conjugated": "je prends",
+   "sentence": "Aujourd'hui, je ___ le bus. (prendre)",
+   "form": "prends",
+   "infinitive": "prendre",
+   "tense": "présent",
+   "table": "prendre au présent",
+   "reminder": "prendre au présent : je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent."
+  },
+  {
+   "id": "prendre-present-2s",
+   "conjugated": "tu prends",
+   "sentence": "Aujourd'hui, tu ___ le bus. (prendre)",
+   "form": "prends",
+   "infinitive": "prendre",
+   "tense": "présent",
+   "table": "prendre au présent",
+   "reminder": "prendre au présent : je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent."
+  },
+  {
+   "id": "prendre-present-3s",
+   "conjugated": "elle prend",
+   "sentence": "Aujourd'hui, Léa ___ le bus. (prendre)",
+   "form": "prend",
+   "infinitive": "prendre",
+   "tense": "présent",
+   "table": "prendre au présent",
+   "reminder": "prendre au présent : je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent."
+  },
+  {
+   "id": "prendre-present-1p",
+   "conjugated": "nous prenons",
+   "sentence": "Aujourd'hui, nous ___ le bus. (prendre)",
+   "form": "prenons",
+   "infinitive": "prendre",
+   "tense": "présent",
+   "table": "prendre au présent",
+   "reminder": "prendre au présent : je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent."
+  },
+  {
+   "id": "prendre-present-2p",
+   "conjugated": "vous prenez",
+   "sentence": "Aujourd'hui, vous ___ le bus. (prendre)",
+   "form": "prenez",
+   "infinitive": "prendre",
+   "tense": "présent",
+   "table": "prendre au présent",
+   "reminder": "prendre au présent : je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent."
+  },
+  {
+   "id": "prendre-present-3p",
+   "conjugated": "ils prennent",
+   "sentence": "Aujourd'hui, les enfants ___ le bus. (prendre)",
+   "form": "prennent",
+   "infinitive": "prendre",
+   "tense": "présent",
+   "table": "prendre au présent",
+   "reminder": "prendre au présent : je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent."
+  },
+  {
+   "id": "prendre-futur-1s",
+   "conjugated": "je prendrai",
+   "sentence": "Demain, je ___ le bus. (prendre)",
+   "form": "prendrai",
+   "infinitive": "prendre",
+   "tense": "futur",
+   "table": "prendre au futur",
+   "reminder": "prendre au futur : je prendrai, tu prendras, il prendra, nous prendrons, vous prendrez, ils prendront."
+  },
+  {
+   "id": "prendre-futur-2s",
+   "conjugated": "tu prendras",
+   "sentence": "Demain, tu ___ le bus. (prendre)",
+   "form": "prendras",
+   "infinitive": "prendre",
+   "tense": "futur",
+   "table": "prendre au futur",
+   "reminder": "prendre au futur : je prendrai, tu prendras, il prendra, nous prendrons, vous prendrez, ils prendront."
+  },
+  {
+   "id": "prendre-futur-3s",
+   "conjugated": "elle prendra",
+   "sentence": "Demain, Léa ___ le bus. (prendre)",
+   "form": "prendra",
+   "infinitive": "prendre",
+   "tense": "futur",
+   "table": "prendre au futur",
+   "reminder": "prendre au futur : je prendrai, tu prendras, il prendra, nous prendrons, vous prendrez, ils prendront."
+  },
+  {
+   "id": "prendre-futur-1p",
+   "conjugated": "nous prendrons",
+   "sentence": "Demain, nous ___ le bus. (prendre)",
+   "form": "prendrons",
+   "infinitive": "prendre",
+   "tense": "futur",
+   "table": "prendre au futur",
+   "reminder": "prendre au futur : je prendrai, tu prendras, il prendra, nous prendrons, vous prendrez, ils prendront."
+  },
+  {
+   "id": "prendre-futur-2p",
+   "conjugated": "vous prendrez",
+   "sentence": "Demain, vous ___ le bus. (prendre)",
+   "form": "prendrez",
+   "infinitive": "prendre",
+   "tense": "futur",
+   "table": "prendre au futur",
+   "reminder": "prendre au futur : je prendrai, tu prendras, il prendra, nous prendrons, vous prendrez, ils prendront."
+  },
+  {
+   "id": "prendre-futur-3p",
+   "conjugated": "ils prendront",
+   "sentence": "Demain, les enfants ___ le bus. (prendre)",
+   "form": "prendront",
+   "infinitive": "prendre",
+   "tense": "futur",
+   "table": "prendre au futur",
+   "reminder": "prendre au futur : je prendrai, tu prendras, il prendra, nous prendrons, vous prendrez, ils prendront."
+  },
+  {
+   "id": "venir-present-1s",
+   "conjugated": "je viens",
+   "sentence": "Aujourd'hui, je ___ à la fête. (venir)",
+   "form": "viens",
+   "infinitive": "venir",
+   "tense": "présent",
+   "table": "venir au présent",
+   "reminder": "venir au présent : je viens, tu viens, il vient, nous venons, vous venez, ils viennent."
+  },
+  {
+   "id": "venir-present-2s",
+   "conjugated": "tu viens",
+   "sentence": "Aujourd'hui, tu ___ à la fête. (venir)",
+   "form": "viens",
+   "infinitive": "venir",
+   "tense": "présent",
+   "table": "venir au présent",
+   "reminder": "venir au présent : je viens, tu viens, il vient, nous venons, vous venez, ils viennent."
+  },
+  {
+   "id": "venir-present-3s",
+   "conjugated": "elle vient",
+   "sentence": "Aujourd'hui, Léa ___ à la fête. (venir)",
+   "form": "vient",
+   "infinitive": "venir",
+   "tense": "présent",
+   "table": "venir au présent",
+   "reminder": "venir au présent : je viens, tu viens, il vient, nous venons, vous venez, ils viennent."
+  },
+  {
+   "id": "venir-present-1p",
+   "conjugated": "nous venons",
+   "sentence": "Aujourd'hui, nous ___ à la fête. (venir)",
+   "form": "venons",
+   "infinitive": "venir",
+   "tense": "présent",
+   "table": "venir au présent",
+   "reminder": "venir au présent : je viens, tu viens, il vient, nous venons, vous venez, ils viennent."
+  },
+  {
+   "id": "venir-present-2p",
+   "conjugated": "vous venez",
+   "sentence": "Aujourd'hui, vous ___ à la fête. (venir)",
+   "form": "venez",
+   "infinitive": "venir",
+   "tense": "présent",
+   "table": "venir au présent",
+   "reminder": "venir au présent : je viens, tu viens, il vient, nous venons, vous venez, ils viennent."
+  },
+  {
+   "id": "venir-present-3p",
+   "conjugated": "ils viennent",
+   "sentence": "Aujourd'hui, les enfants ___ à la fête. (venir)",
+   "form": "viennent",
+   "infinitive": "venir",
+   "tense": "présent",
+   "table": "venir au présent",
+   "reminder": "venir au présent : je viens, tu viens, il vient, nous venons, vous venez, ils viennent."
+  },
+  {
+   "id": "venir-futur-1s",
+   "conjugated": "je viendrai",
+   "sentence": "Demain, je ___ à la fête. (venir)",
+   "form": "viendrai",
+   "infinitive": "venir",
+   "tense": "futur",
+   "table": "venir au futur",
+   "reminder": "venir au futur : je viendrai, tu viendras, il viendra, nous viendrons, vous viendrez, ils viendront."
+  },
+  {
+   "id": "venir-futur-2s",
+   "conjugated": "tu viendras",
+   "sentence": "Demain, tu ___ à la fête. (venir)",
+   "form": "viendras",
+   "infinitive": "venir",
+   "tense": "futur",
+   "table": "venir au futur",
+   "reminder": "venir au futur : je viendrai, tu viendras, il viendra, nous viendrons, vous viendrez, ils viendront."
+  },
+  {
+   "id": "venir-futur-3s",
+   "conjugated": "elle viendra",
+   "sentence": "Demain, Léa ___ à la fête. (venir)",
+   "form": "viendra",
+   "infinitive": "venir",
+   "tense": "futur",
+   "table": "venir au futur",
+   "reminder": "venir au futur : je viendrai, tu viendras, il viendra, nous viendrons, vous viendrez, ils viendront."
+  },
+  {
+   "id": "venir-futur-1p",
+   "conjugated": "nous viendrons",
+   "sentence": "Demain, nous ___ à la fête. (venir)",
+   "form": "viendrons",
+   "infinitive": "venir",
+   "tense": "futur",
+   "table": "venir au futur",
+   "reminder": "venir au futur : je viendrai, tu viendras, il viendra, nous viendrons, vous viendrez, ils viendront."
+  },
+  {
+   "id": "venir-futur-2p",
+   "conjugated": "vous viendrez",
+   "sentence": "Demain, vous ___ à la fête. (venir)",
+   "form": "viendrez",
+   "infinitive": "venir",
+   "tense": "futur",
+   "table": "venir au futur",
+   "reminder": "venir au futur : je viendrai, tu viendras, il viendra, nous viendrons, vous viendrez, ils viendront."
+  },
+  {
+   "id": "venir-futur-3p",
+   "conjugated": "ils viendront",
+   "sentence": "Demain, les enfants ___ à la fête. (venir)",
+   "form": "viendront",
+   "infinitive": "venir",
+   "tense": "futur",
+   "table": "venir au futur",
+   "reminder": "venir au futur : je viendrai, tu viendras, il viendra, nous viendrons, vous viendrez, ils viendront."
+  },
+  {
+   "id": "voir-present-1s",
+   "conjugated": "je vois",
+   "sentence": "Aujourd'hui, je ___ la mer. (voir)",
+   "form": "vois",
+   "infinitive": "voir",
+   "tense": "présent",
+   "table": "voir au présent",
+   "reminder": "voir au présent : je vois, tu vois, il voit, nous voyons, vous voyez, ils voient."
+  },
+  {
+   "id": "voir-present-2s",
+   "conjugated": "tu vois",
+   "sentence": "Aujourd'hui, tu ___ la mer. (voir)",
+   "form": "vois",
+   "infinitive": "voir",
+   "tense": "présent",
+   "table": "voir au présent",
+   "reminder": "voir au présent : je vois, tu vois, il voit, nous voyons, vous voyez, ils voient."
+  },
+  {
+   "id": "voir-present-3s",
+   "conjugated": "elle voit",
+   "sentence": "Aujourd'hui, Léa ___ la mer. (voir)",
+   "form": "voit",
+   "infinitive": "voir",
+   "tense": "présent",
+   "table": "voir au présent",
+   "reminder": "voir au présent : je vois, tu vois, il voit, nous voyons, vous voyez, ils voient."
+  },
+  {
+   "id": "voir-present-1p",
+   "conjugated": "nous voyons",
+   "sentence": "Aujourd'hui, nous ___ la mer. (voir)",
+   "form": "voyons",
+   "infinitive": "voir",
+   "tense": "présent",
+   "table": "voir au présent",
+   "reminder": "voir au présent : je vois, tu vois, il voit, nous voyons, vous voyez, ils voient."
+  },
+  {
+   "id": "voir-present-2p",
+   "conjugated": "vous voyez",
+   "sentence": "Aujourd'hui, vous ___ la mer. (voir)",
+   "form": "voyez",
+   "infinitive": "voir",
+   "tense": "présent",
+   "table": "voir au présent",
+   "reminder": "voir au présent : je vois, tu vois, il voit, nous voyons, vous voyez, ils voient."
+  },
+  {
+   "id": "voir-present-3p",
+   "conjugated": "ils voient",
+   "sentence": "Aujourd'hui, les enfants ___ la mer. (voir)",
+   "form": "voient",
+   "infinitive": "voir",
+   "tense": "présent",
+   "table": "voir au présent",
+   "reminder": "voir au présent : je vois, tu vois, il voit, nous voyons, vous voyez, ils voient."
+  },
+  {
+   "id": "voir-futur-1s",
+   "conjugated": "je verrai",
+   "sentence": "Demain, je ___ la mer. (voir)",
+   "form": "verrai",
+   "infinitive": "voir",
+   "tense": "futur",
+   "table": "voir au futur",
+   "reminder": "voir au futur : je verrai, tu verras, il verra, nous verrons, vous verrez, ils verront."
+  },
+  {
+   "id": "voir-futur-2s",
+   "conjugated": "tu verras",
+   "sentence": "Demain, tu ___ la mer. (voir)",
+   "form": "verras",
+   "infinitive": "voir",
+   "tense": "futur",
+   "table": "voir au futur",
+   "reminder": "voir au futur : je verrai, tu verras, il verra, nous verrons, vous verrez, ils verront."
+  },
+  {
+   "id": "voir-futur-3s",
+   "conjugated": "elle verra",
+   "sentence": "Demain, Léa ___ la mer. (voir)",
+   "form": "verra",
+   "infinitive": "voir",
+   "tense": "futur",
+   "table": "voir au futur",
+   "reminder": "voir au futur : je verrai, tu verras, il verra, nous verrons, vous verrez, ils verront."
+  },
+  {
+   "id": "voir-futur-1p",
+   "conjugated": "nous verrons",
+   "sentence": "Demain, nous ___ la mer. (voir)",
+   "form": "verrons",
+   "infinitive": "voir",
+   "tense": "futur",
+   "table": "voir au futur",
+   "reminder": "voir au futur : je verrai, tu verras, il verra, nous verrons, vous verrez, ils verront."
+  },
+  {
+   "id": "voir-futur-2p",
+   "conjugated": "vous verrez",
+   "sentence": "Demain, vous ___ la mer. (voir)",
+   "form": "verrez",
+   "infinitive": "voir",
+   "tense": "futur",
+   "table": "voir au futur",
+   "reminder": "voir au futur : je verrai, tu verras, il verra, nous verrons, vous verrez, ils verront."
+  },
+  {
+   "id": "voir-futur-3p",
+   "conjugated": "ils verront",
+   "sentence": "Demain, les enfants ___ la mer. (voir)",
+   "form": "verront",
+   "infinitive": "voir",
+   "tense": "futur",
+   "table": "voir au futur",
+   "reminder": "voir au futur : je verrai, tu verras, il verra, nous verrons, vous verrez, ils verront."
+  },
+  {
+   "id": "vouloir-present-1s",
+   "conjugated": "je veux",
+   "sentence": "Aujourd'hui, je ___ un chien. (vouloir)",
+   "form": "veux",
+   "infinitive": "vouloir",
+   "tense": "présent",
+   "table": "vouloir au présent",
+   "reminder": "vouloir au présent : je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent."
+  },
+  {
+   "id": "vouloir-present-2s",
+   "conjugated": "tu veux",
+   "sentence": "Aujourd'hui, tu ___ un chien. (vouloir)",
+   "form": "veux",
+   "infinitive": "vouloir",
+   "tense": "présent",
+   "table": "vouloir au présent",
+   "reminder": "vouloir au présent : je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent."
+  },
+  {
+   "id": "vouloir-present-3s",
+   "conjugated": "elle veut",
+   "sentence": "Aujourd'hui, Léa ___ un chien. (vouloir)",
+   "form": "veut",
+   "infinitive": "vouloir",
+   "tense": "présent",
+   "table": "vouloir au présent",
+   "reminder": "vouloir au présent : je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent."
+  },
+  {
+   "id": "vouloir-present-1p",
+   "conjugated": "nous voulons",
+   "sentence": "Aujourd'hui, nous ___ un chien. (vouloir)",
+   "form": "voulons",
+   "infinitive": "vouloir",
+   "tense": "présent",
+   "table": "vouloir au présent",
+   "reminder": "vouloir au présent : je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent."
+  },
+  {
+   "id": "vouloir-present-2p",
+   "conjugated": "vous voulez",
+   "sentence": "Aujourd'hui, vous ___ un chien. (vouloir)",
+   "form": "voulez",
+   "infinitive": "vouloir",
+   "tense": "présent",
+   "table": "vouloir au présent",
+   "reminder": "vouloir au présent : je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent."
+  },
+  {
+   "id": "vouloir-present-3p",
+   "conjugated": "ils veulent",
+   "sentence": "Aujourd'hui, les enfants ___ un chien. (vouloir)",
+   "form": "veulent",
+   "infinitive": "vouloir",
+   "tense": "présent",
+   "table": "vouloir au présent",
+   "reminder": "vouloir au présent : je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent."
+  },
+  {
+   "id": "vouloir-futur-1s",
+   "conjugated": "je voudrai",
+   "sentence": "Demain, je ___ un chien. (vouloir)",
+   "form": "voudrai",
+   "infinitive": "vouloir",
+   "tense": "futur",
+   "table": "vouloir au futur",
+   "reminder": "vouloir au futur : je voudrai, tu voudras, il voudra, nous voudrons, vous voudrez, ils voudront."
+  },
+  {
+   "id": "vouloir-futur-2s",
+   "conjugated": "tu voudras",
+   "sentence": "Demain, tu ___ un chien. (vouloir)",
+   "form": "voudras",
+   "infinitive": "vouloir",
+   "tense": "futur",
+   "table": "vouloir au futur",
+   "reminder": "vouloir au futur : je voudrai, tu voudras, il voudra, nous voudrons, vous voudrez, ils voudront."
+  },
+  {
+   "id": "vouloir-futur-3s",
+   "conjugated": "elle voudra",
+   "sentence": "Demain, Léa ___ un chien. (vouloir)",
+   "form": "voudra",
+   "infinitive": "vouloir",
+   "tense": "futur",
+   "table": "vouloir au futur",
+   "reminder": "vouloir au futur : je voudrai, tu voudras, il voudra, nous voudrons, vous voudrez, ils voudront."
+  },
+  {
+   "id": "vouloir-futur-1p",
+   "conjugated": "nous voudrons",
+   "sentence": "Demain, nous ___ un chien. (vouloir)",
+   "form": "voudrons",
+   "infinitive": "vouloir",
+   "tense": "futur",
+   "table": "vouloir au futur",
+   "reminder": "vouloir au futur : je voudrai, tu voudras, il voudra, nous voudrons, vous voudrez, ils voudront."
+  },
+  {
+   "id": "vouloir-futur-2p",
+   "conjugated": "vous voudrez",
+   "sentence": "Demain, vous ___ un chien. (vouloir)",
+   "form": "voudrez",
+   "infinitive": "vouloir",
+   "tense": "futur",
+   "table": "vouloir au futur",
+   "reminder": "vouloir au futur : je voudrai, tu voudras, il voudra, nous voudrons, vous voudrez, ils voudront."
+  },
+  {
+   "id": "vouloir-futur-3p",
+   "conjugated": "ils voudront",
+   "sentence": "Demain, les enfants ___ un chien. (vouloir)",
+   "form": "voudront",
+   "infinitive": "vouloir",
+   "tense": "futur",
+   "table": "vouloir au futur",
+   "reminder": "vouloir au futur : je voudrai, tu voudras, il voudra, nous voudrons, vous voudrez, ils voudront."
+  }
+ ]
+}
