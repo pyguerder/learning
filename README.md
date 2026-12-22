@@ -17,7 +17,7 @@ Available datasets:
 | Grammaire CE2 (grammar) | `data/grammaire-ce2.fr.json` | CE1 notions, plus on/ont, ou/où, ces/ses, irregular adjectives, plurals in -al and -ou |
 | Grammaire CM1 (grammar) | `data/grammaire-cm1.fr.json` | Homophones (ce/se, c'est/s'est, mes/mais, leur/leurs, la/l'a/là, peu/peut/peux), -é/-er/-ez/-ait, subject-verb agreement, parts of speech (adverb, preposition, conjunction), functions, sentence types |
 | Grammaire CM2 (grammar) | `data/grammaire-cm2.fr.json` | Homophones (quelle/qu'elle, ni/n'y, sans/s'en, dans/d'en), futur vs conditionnel, past participle with être, functions, kinds of adverbials, noun phrase expansions, simple/complex sentences |
-| Vie marine (simple) (marine life) | `data/vie-marine-simple.fr.json` | 99 marine living things (animals, algae and plants) in 12 groups: name, photo, group, « Le savais-tu ? » (did you know?) |
+| Vie marine (enfants) (marine life) | `data/vie-marine-simple.fr.json` | 99 marine living things (animals, algae and plants) in 12 groups: name, photo, group, « Le savais-tu ? » (did you know?) |
 | Biologie marine (marine biology, diving course) | `data/biologie-marine.fr.json` | 15 groups (criterion, diving sign), their sub-groups and species (vernacular name, alias, photo); species lists provided by the author |
 
 ## Running the game
@@ -191,7 +191,7 @@ the language appears in the file name (`*.fr.json`) and in the `language` field.
   same verb, another form of the same adjective, the other homophone) or a rule.
 - **`"square": true` option** on an image attribute: displayed cropped to a square (photos).
 - **`wikidata`**: snapshot of the Wikidata values at generation time, compared every
-  week by the check script.
+  week by the check script (except the photo, P18, which may change freely).
 - The catalog `data/datasets.json` lists the datasets offered on the home screen.
 - During a question, images have neither alt text nor a visible credit, so as not to
   give away the answer. Credits are shown on the cards.

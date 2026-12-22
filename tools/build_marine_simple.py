@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the "Vie marine (simple)" (marine life) dataset: data/vie-marine-simple.fr.json.
+"""Build the "Vie marine (enfants)" (marine life) dataset: data/vie-marine-simple.fr.json.
 
 Items, their groups and the "Le savais-tu ?" facts are defined below.
 Photos come from Wikidata (P18) or, when missing or unsuitable, from a hand-picked
@@ -205,7 +205,7 @@ def main():
 
     dataset = {
         "id": "vie-marine-simple",
-        "title": "Vie marine",
+        "title": "Vie marine (enfants)",
         "description": "Animaux et algues de la mer : reconnaître et classer.",
         "language": "fr",
         "itemLabel": "êtres vivants",

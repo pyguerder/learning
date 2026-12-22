@@ -5,7 +5,7 @@ For each dataset listed in data/datasets.json, checks:
   1. the structure (attributes, question types, unique IDs, image credits and licenses);
   2. that every image is reachable (remote URL responds, or local file exists);
   3. that the Wikidata values stored in `item.wikidata` have not changed
-     (item deleted or merged, label, capital, flag, outline…).
+     (item deleted or merged, label, capital, flag, outline…), except the photo (P18).
 
 Usage: python3 tools/check_datasets.py [--no-urls] [--no-wikidata] [dataset_id ...]
 Exits with code 1 if any problem is found. If GITHUB_STEP_SUMMARY is set, a Markdown report is written to it.
@@ -26,6 +26,9 @@ import wikimedia as wm  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
+
+# Not compared: another photo on Wikidata does not make ours wrong (its URL is checked separately).
+IGNORED_WIKIDATA_KEYS = {"P18"}
 
 
 def check_structure(ds, problems):
@@ -149,7 +152,7 @@ def check_wikidata(ds, problems):
             problems.append(f"{label} ({it['id']}): Wikidata item merged into {ent.get('id')}")
         current = wm.wikidata_snapshot(ent, list(it["wikidata"]), ds.get("language", "fr"))
         for k, old in it["wikidata"].items():
-            if current[k] != old:
+            if k not in IGNORED_WIKIDATA_KEYS and current[k] != old:
                 problems.append(f"{label} ({it['id']}): {k} changed in Wikidata: {old} → {current[k]}")
     return len(items)
 

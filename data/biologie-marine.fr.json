@@ -389,7 +389,7 @@
    },
    "signHow": "Le signe « poisson » (main verticale, pouce en haut, qui ondule), puis la main verticale sur le front : l'aileron.",
    "trivia": "Les requins sont apparus il y a plus de 400 millions d'années, avant les premiers arbres.",
-   "summary": "Requins, raies et chimères ont un squelette en cartilage et non en os. Leur peau est couverte de minuscules écailles en forme de dents, les denticules. Ils n'ont ni opercule ni vessie natatoire : beaucoup doivent nager pour ne pas couler, tandis que les raies se posent sur le fond. Fécondation interne ; certains pondent des œufs protégés par une coque, comme la roussette, d'autres donnent naissance à des petits. Croissance lente et peu de jeunes : beaucoup d'espèces sont menacées."
+   "summary": "Requins, raies et chimères ont un squelette en cartilage et non en os. Leur peau est couverte de minuscules écailles en forme de dents, les denticules. Ils n'ont ni opercule ni vessie natatoire : beaucoup doivent nager pour ne pas couler, tandis que les raies se posent sur le fond. Sous le museau, des pores sensoriels, les ampoules de Lorenzini, captent les champs électriques des proies et le champ magnétique terrestre ; ils seraient aussi sensibles à la température et à la salinité. Certains requins ont une paupière, la membrane nictitante, qui protège l'œil au moment de l'attaque. Retourné sur le dos, un requin tombe dans un état d'immobilité, la catalepsie, ou immobilité tonique. Le mâle possède un organe reproducteur, les ptérygopodes, prolongements des nageoires pelviennes : la fécondation est interne. Beaucoup de requins sont ovovivipares : les œufs éclosent dans le ventre de la mère, qui donne naissance à des petits ; d'autres pondent des œufs protégés par une coque, comme la roussette. Croissance lente et peu de jeunes : beaucoup d'espèces sont menacées."
   },
   {
    "id": "g:poissons-osseux",
@@ -405,7 +405,7 @@
    },
    "signHow": "La main verticale, pouce en haut, qui ondule vers l'avant comme un poisson.",
    "trivia": "Avec plus de 30 000 espèces, les poissons osseux comptent à eux seuls environ la moitié des espèces de vertébrés connues.",
-   "summary": "Squelette en os, écailles fines et ouïes protégées par un opercule. La plupart ont une vessie natatoire qui leur permet de flotter sans effort. Ils occupent tous les milieux : pleine eau, roches, sable, herbiers. Le plus souvent, fécondation externe et ponte de très nombreux œufs ; certains changent de sexe au cours de leur vie, comme les mérous ou les girelles. Prédateurs : autres poissons, oiseaux et mammifères marins."
+   "summary": "Squelette en os, écailles fines et ouïes protégées par un opercule. Des narines pour l'odorat, très développé ; une bouche armée de dents ou d'un bec, comme chez le poisson-perroquet ; pas de paupières. La ligne latérale, le long du flanc, perçoit les vibrations et les courants. Nageoires dorsales, pectorales, pelviennes, anale et caudale ; la caudale peut être tronquée, arrondie, fourchue, en croissant (demi-lune)… Certains changent de couleur grâce à leurs chromatophores. Cœur, sang, aorte, reins. Beaucoup ont une vessie natatoire, une poche de gaz qui leur permet de flotter sans effort et de régler leur profondeur ; certains nageurs rapides de pleine eau, comme la bonite ou le maquereau, n'en ont pas et nagent sans arrêt. Ils communiquent par des substances chimiques, les phéromones, pour se reproduire ou signaler un danger. Ils occupent tous les milieux : pleine eau, roches, sable, herbiers. Le plus souvent, fécondation externe et ponte de très nombreux œufs. Certains changent de sexe selon leur taille ou leur âge : protogynie (d'abord femelle, puis mâle, comme le mérou ou les girelles), protandrie (d'abord mâle, puis femelle, comme la daurade), ou hermaphrodisme simultané, mâle et femelle à la fois, comme les serrans. Prédateurs : autres poissons, oiseaux et mammifères marins."
   },
   {
    "id": "g:vegetaux",
@@ -668,6 +668,26 @@
    "name": "Holothuries",
    "alias": "Concombres de mer",
    "group": "Échinodermes"
+  },
+  {
+   "id": "sg:requins",
+   "kind": "Sous-groupe",
+   "name": "Requins",
+   "alias": "Sélaciens",
+   "group": "Poissons cartilagineux"
+  },
+  {
+   "id": "sg:raies",
+   "kind": "Sous-groupe",
+   "name": "Raies",
+   "alias": "Batoïdes",
+   "group": "Poissons cartilagineux"
+  },
+  {
+   "id": "sg:chimeres",
+   "kind": "Sous-groupe",
+   "name": "Chimères",
+   "group": "Poissons cartilagineux"
   },
   {
    "id": "sg:algues-vertes",
@@ -1938,6 +1958,105 @@
    "commons": "https://commons.wikimedia.org/wiki/Category:Posidonia_oceanica"
   },
   {
+   "id": "e:zostere",
+   "kind": "Espèce",
+   "name": "Zostère",
+   "subgroup": "Plantes à fleurs",
+   "group": "Végétaux",
+   "sign": {
+    "url": "data/images/signes/vegetaux.webp",
+    "file": "vegetaux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Eelgrass.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Eelgrass.jpg",
+    "credit": "The original uploader was Menchi at English Wikipedia . — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Eelgrass.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Zostera"
+    ],
+    "P18": [
+     "Eelgrass.jpg"
+    ],
+    "P373": [
+     "Zostera"
+    ]
+   },
+   "scientific": "Zostera",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Zostera"
+  },
+  {
+   "id": "e:cymodocee",
+   "kind": "Espèce",
+   "name": "Cymodocée",
+   "subgroup": "Plantes à fleurs",
+   "group": "Végétaux",
+   "sign": {
+    "url": "data/images/signes/vegetaux.webp",
+    "file": "vegetaux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Cymodocea_nodosa.jpg/500px-Cymodocea_nodosa.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cymodocea_nodosa.jpg",
+    "credit": "Sylvain Le Bris — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Cymodocea nodosa.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Cymodocea nodosa"
+    ],
+    "P18": [
+     "Cymodocea nodosa.jpg"
+    ],
+    "P373": [
+     "Cymodocea nodosa"
+    ]
+   },
+   "scientific": "Cymodocea nodosa",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Cymodocea_nodosa"
+  },
+  {
+   "id": "e:herbe-a-tortue",
+   "kind": "Espèce",
+   "name": "Herbe à tortue",
+   "subgroup": "Plantes à fleurs",
+   "group": "Végétaux",
+   "sign": {
+    "url": "data/images/signes/vegetaux.webp",
+    "file": "vegetaux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Thalassia_testudinum_%28turtle_grass%29_%28South_Pigeon_Creek_estuary%2C_San_Salvador_Island%2C_Bahamas%29_3_%2815859724719%29.jpg/500px-Thalassia_testudinum_%28turtle_grass%29_%28South_Pigeon_Creek_estuary%2C_San_Salvador_Island%2C_Bahamas%29_3_%2815859724719%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Thalassia_testudinum_(turtle_grass)_(South_Pigeon_Creek_estuary,_San_Salvador_Island,_Bahamas)_3_(15859724719).jpg",
+    "credit": "James St. John — CC BY 2.0, via Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "file": "Thalassia testudinum (turtle grass) (South Pigeon Creek estuary, San Salvador Island, Bahamas) 3 (15859724719).jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Thalassia testudinum"
+    ],
+    "P18": [
+     "Seagrass Grahams Harbour.jpg"
+    ],
+    "P373": [
+     "Thalassia testudinum"
+    ]
+   },
+   "scientific": "Thalassia testudinum",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Thalassia_testudinum"
+  },
+  {
    "id": "e:padine",
    "kind": "Espèce",
    "name": "Padine",
@@ -2169,6 +2288,1304 @@
    },
    "scientific": "Thunnus thynnus",
    "commons": "https://commons.wikimedia.org/wiki/Category:Thunnus_thynnus"
+  },
+  {
+   "id": "e:vieille",
+   "kind": "Espèce",
+   "name": "Vieille",
+   "alias": "Vieille commune",
+   "group": "Poissons osseux",
+   "sign": {
+    "url": "data/images/signes/poissons-osseux.webp",
+    "file": "poissons-osseux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Maragota_%28Labrus_bergylta%29%2C_isla_de_Mouro%2C_Santander%2C_Espa%C3%B1a%2C_2019-08-15%2C_DD_55.jpg/500px-Maragota_%28Labrus_bergylta%29%2C_isla_de_Mouro%2C_Santander%2C_Espa%C3%B1a%2C_2019-08-15%2C_DD_55.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Maragota_(Labrus_bergylta),_isla_de_Mouro,_Santander,_Espa%C3%B1a,_2019-08-15,_DD_55.jpg",
+    "credit": "Diego Delso — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Maragota (Labrus bergylta), isla de Mouro, Santander, España, 2019-08-15, DD 55.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Labrus bergylta"
+    ],
+    "P18": [
+     "LabrusMaculatus.jpg",
+     "Maragota (Labrus bergylta), isla de Mouro, Santander, España, 2019-08-15, DD 55.jpg"
+    ],
+    "P373": [
+     "Labrus bergylta"
+    ]
+   },
+   "scientific": "Labrus bergylta",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Labrus_bergylta"
+  },
+  {
+   "id": "e:labre-vert",
+   "kind": "Espèce",
+   "name": "Labre vert",
+   "group": "Poissons osseux",
+   "sign": {
+    "url": "data/images/signes/poissons-osseux.webp",
+    "file": "poissons-osseux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Labrus_viridis_France.jpg/500px-Labrus_viridis_France.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Labrus_viridis_France.jpg",
+    "credit": "donalddavesne — CC BY 4.0, via Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "file": "Labrus viridis France.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Labrus viridis"
+    ],
+    "P18": [
+     "Labrus viridis France.jpg",
+     "Labrus viridis Ibiza.jpg"
+    ],
+    "P373": [
+     "Labrus viridis"
+    ]
+   },
+   "scientific": "Labrus viridis",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Labrus_viridis"
+  },
+  {
+   "id": "e:girelle-paon",
+   "kind": "Espèce",
+   "name": "Girelle paon",
+   "group": "Poissons osseux",
+   "sign": {
+    "url": "data/images/signes/poissons-osseux.webp",
+    "file": "poissons-osseux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Female_Thalassoma_pavo.JPG/500px-Female_Thalassoma_pavo.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Female_Thalassoma_pavo.JPG",
+    "credit": "This photo has been taken by Matthieu Sontag (User:Mirgolth) and released under the licenses stated below. You are fr… — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Female Thalassoma pavo.JPG"
+   },
+   "wikidata": {
+    "P225": [
+     "Thalassoma pavo"
+    ],
+    "P18": [
+     "Female Thalassoma pavo.JPG",
+     "Pez verde (Thalassoma pavo), Madeira, Portugal, 2019-05-31, DD 33.jpg"
+    ],
+    "P373": [
+     "Thalassoma pavo"
+    ]
+   },
+   "scientific": "Thalassoma pavo",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Thalassoma_pavo"
+  },
+  {
+   "id": "e:girelle-commune",
+   "kind": "Espèce",
+   "name": "Girelle commune",
+   "group": "Poissons osseux",
+   "sign": {
+    "url": "data/images/signes/poissons-osseux.webp",
+    "file": "poissons-osseux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Coris_julis_24-05-07_male.jpg/500px-Coris_julis_24-05-07_male.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coris_julis_24-05-07_male.jpg",
+    "credit": "Etrusko25 — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Coris julis 24-05-07 male.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Coris julis"
+    ],
+    "P18": [
+     "Coris julis 14-07-05 female.jpg",
+     "Coris julis 24-05-07 male.jpg"
+    ],
+    "P373": [
+     "Coris julis"
+    ]
+   },
+   "scientific": "Coris julis",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Coris_julis"
+  },
+  {
+   "id": "e:crenilabre",
+   "kind": "Espèce",
+   "name": "Crénilabre",
+   "group": "Poissons osseux",
+   "sign": {
+    "url": "data/images/signes/poissons-osseux.webp",
+    "file": "poissons-osseux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Symphodus_mediterraneus.jpg/500px-Symphodus_mediterraneus.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Symphodus_mediterraneus.jpg",
+    "credit": "albert kok — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Symphodus mediterraneus.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Symphodus"
+    ],
+    "P18": [
+     "Symphodus mediterraneus.jpg",
+     "Symphodus rostratus.jpg"
+    ],
+    "P373": [
+     "Symphodus"
+    ]
+   },
+   "scientific": "Symphodus",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Symphodus"
+  },
+  {
+   "id": "e:daurade",
+   "kind": "Espèce",
+   "name": "Daurade",
+   "alias": "Daurade royale",
+   "group": "Poissons osseux",
+   "sign": {
+    "url": "data/images/signes/poissons-osseux.webp",
+    "file": "poissons-osseux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/SardinianFish.jpg/500px-SardinianFish.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:SardinianFish.jpg",
+    "credit": "David Blaikie — CC BY 2.0, via Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "file": "SardinianFish.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Sparus aurata"
+    ],
+    "P18": [
+     "SardinianFish.jpg",
+     "Sparus aurata - Goldbrasse 167478208.jpg"
+    ],
+    "P373": [
+     "Sparus aurata"
+    ]
+   },
+   "scientific": "Sparus aurata",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Sparus_aurata"
+  },
+  {
+   "id": "e:sar",
+   "kind": "Espèce",
+   "name": "Sar",
+   "alias": "Sar commun",
+   "group": "Poissons osseux",
+   "sign": {
+    "url": "data/images/signes/poissons-osseux.webp",
+    "file": "poissons-osseux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Sargo_com%C3%BAn_%28Diplodus_sargus%29%2C_Madeira%2C_Portugal%2C_2019-05-31%2C_DD_29.jpg/500px-Sargo_com%C3%BAn_%28Diplodus_sargus%29%2C_Madeira%2C_Portugal%2C_2019-05-31%2C_DD_29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sargo_com%C3%BAn_(Diplodus_sargus),_Madeira,_Portugal,_2019-05-31,_DD_29.jpg",
+    "credit": "Diego Delso — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Sargo común (Diplodus sargus), Madeira, Portugal, 2019-05-31, DD 29.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Diplodus sargus"
+    ],
+    "P18": [
+     "Sargo común (Diplodus sargus), Madeira, Portugal, 2019-05-31, DD 29.jpg"
+    ],
+    "P373": [
+     "Diplodus sargus"
+    ]
+   },
+   "scientific": "Diplodus sargus",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Diplodus_sargus"
+  },
+  {
+   "id": "e:saupe",
+   "kind": "Espèce",
+   "name": "Saupe",
+   "group": "Poissons osseux",
+   "sign": {
+    "url": "data/images/signes/poissons-osseux.webp",
+    "file": "poissons-osseux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Salema_%28Sarpa_salpa%29%2C_Catania%2C_Sicilia%2C_Italia%2C_2025-04-04%2C_DD_90.jpg/500px-Salema_%28Sarpa_salpa%29%2C_Catania%2C_Sicilia%2C_Italia%2C_2025-04-04%2C_DD_90.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Salema_(Sarpa_salpa),_Catania,_Sicilia,_Italia,_2025-04-04,_DD_90.jpg",
+    "credit": "Diego Delso — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Salema (Sarpa salpa), Catania, Sicilia, Italia, 2025-04-04, DD 90.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Sarpa salpa"
+    ],
+    "P18": [
+     "Grupo de salemas (Sarpa salpa), Cabo de Palos, España, 2022-07-14, DD 78.jpg",
+     "Salema (Sarpa salpa), Catania, Sicilia, Italia, 2025-04-04, DD 90.jpg"
+    ],
+    "P373": [
+     "Sarpa salpa"
+    ]
+   },
+   "scientific": "Sarpa salpa",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Sarpa_salpa"
+  },
+  {
+   "id": "e:oblade",
+   "kind": "Espèce",
+   "name": "Oblade",
+   "group": "Poissons osseux",
+   "sign": {
+    "url": "data/images/signes/poissons-osseux.webp",
+    "file": "poissons-osseux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Oblada_%28Oblada_melanura%29%2C_%C4%8Airkewwa%2C_Malta%2C_Malta%2C_2021-08-24%2C_DD_26.jpg/500px-Oblada_%28Oblada_melanura%29%2C_%C4%8Airkewwa%2C_Malta%2C_Malta%2C_2021-08-24%2C_DD_26.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Oblada_(Oblada_melanura),_%C4%8Airkewwa,_Malta,_Malta,_2021-08-24,_DD_26.jpg",
+    "credit": "Diego Delso — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Oblada (Oblada melanura), Ċirkewwa, Malta, Malta, 2021-08-24, DD 26.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Oblada melanura"
+    ],
+    "P18": [
+     "Oblada (Oblada melanura), Ċirkewwa, Malta, Malta, 2021-08-24, DD 26.jpg"
+    ],
+    "P373": [
+     "Oblada melanura"
+    ]
+   },
+   "scientific": "Oblada melanura",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Oblada_melanura"
+  },
+  {
+   "id": "e:pagre",
+   "kind": "Espèce",
+   "name": "Pagre",
+   "group": "Poissons osseux",
+   "sign": {
+    "url": "data/images/signes/poissons-osseux.webp",
+    "file": "poissons-osseux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Pagrus_pagrus_20-10-06.jpg/500px-Pagrus_pagrus_20-10-06.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pagrus_pagrus_20-10-06.jpg",
+    "credit": "Etrusko25 — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Pagrus pagrus 20-10-06.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Pagrus pagrus"
+    ],
+    "P18": [
+     "Pagrus pagrus 20-10-06.jpg",
+     "Pagrus pagrus 314898931.jpg"
+    ],
+    "P373": [
+     "Pagrus pagrus"
+    ]
+   },
+   "scientific": "Pagrus pagrus",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Pagrus_pagrus"
+  },
+  {
+   "id": "e:denti",
+   "kind": "Espèce",
+   "name": "Denti",
+   "alias": "Denté",
+   "group": "Poissons osseux",
+   "sign": {
+    "url": "data/images/signes/poissons-osseux.webp",
+    "file": "poissons-osseux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Dentex_dentex_Canary.jpg/500px-Dentex_dentex_Canary.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dentex_dentex_Canary.jpg",
+    "credit": "michael_bommerer — CC BY 4.0, via Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "file": "Dentex dentex Canary.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Dentex dentex"
+    ],
+    "P18": [
+     "Dentex dentex Canary.jpg"
+    ],
+    "P373": [
+     "Dentex dentex"
+    ]
+   },
+   "scientific": "Dentex dentex",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Dentex_dentex"
+  },
+  {
+   "id": "e:serran-ecriture",
+   "kind": "Espèce",
+   "name": "Serran écriture",
+   "group": "Poissons osseux",
+   "sign": {
+    "url": "data/images/signes/poissons-osseux.webp",
+    "file": "poissons-osseux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Serranus_scriba_Greece.jpg/500px-Serranus_scriba_Greece.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Serranus_scriba_Greece.jpg",
+    "credit": "shaharchaikin — CC BY 4.0, via Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "file": "Serranus scriba Greece.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Serranus scriba"
+    ],
+    "P18": [
+     "Serranus scriba Greece.jpg"
+    ],
+    "P373": [
+     "Serranus scriba"
+    ]
+   },
+   "scientific": "Serranus scriba",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Serranus_scriba"
+  },
+  {
+   "id": "e:corb",
+   "kind": "Espèce",
+   "name": "Corb",
+   "group": "Poissons osseux",
+   "sign": {
+    "url": "data/images/signes/poissons-osseux.webp",
+    "file": "poissons-osseux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Corvinas_negras_%28Sciaena_umbra%29%2C_Cabo_de_Palos%2C_Espa%C3%B1a%2C_2022-07-14%2C_DD_52.jpg/500px-Corvinas_negras_%28Sciaena_umbra%29%2C_Cabo_de_Palos%2C_Espa%C3%B1a%2C_2022-07-14%2C_DD_52.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Corvinas_negras_(Sciaena_umbra),_Cabo_de_Palos,_Espa%C3%B1a,_2022-07-14,_DD_52.jpg",
+    "credit": "Diego Delso — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Corvinas negras (Sciaena umbra), Cabo de Palos, España, 2022-07-14, DD 52.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Sciaena umbra"
+    ],
+    "P18": [
+     "Corvinas negras (Sciaena umbra), Cabo de Palos, España, 2022-07-14, DD 52.jpg"
+    ],
+    "P373": [
+     "Sciaena umbra"
+    ]
+   },
+   "scientific": "Sciaena umbra",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Sciaena_umbra"
+  },
+  {
+   "id": "e:chapon",
+   "kind": "Espèce",
+   "name": "Chapon",
+   "alias": "Rascasse rouge",
+   "group": "Poissons osseux",
+   "sign": {
+    "url": "data/images/signes/poissons-osseux.webp",
+    "file": "poissons-osseux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Red_Scorpionfish.jpg/500px-Red_Scorpionfish.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Red_Scorpionfish.jpg",
+    "credit": "Vicmicallef — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Red Scorpionfish.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Scorpaena scrofa"
+    ],
+    "P18": [
+     "Red Scorpionfish.jpg"
+    ],
+    "P373": [
+     "Scorpaena scrofa"
+    ]
+   },
+   "scientific": "Scorpaena scrofa",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Scorpaena_scrofa"
+  },
+  {
+   "id": "e:rascasse",
+   "kind": "Espèce",
+   "name": "Rascasse",
+   "alias": "Rascasse brune",
+   "group": "Poissons osseux",
+   "sign": {
+    "url": "data/images/signes/poissons-osseux.webp",
+    "file": "poissons-osseux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Pez_escorpi%C3%B3n_negro_%28Scorpaena_porcus%29%2C_%C4%8Airkewwa%2C_Malta%2C_Malta%2C_2021-08-24%2C_DD_37.jpg/500px-Pez_escorpi%C3%B3n_negro_%28Scorpaena_porcus%29%2C_%C4%8Airkewwa%2C_Malta%2C_Malta%2C_2021-08-24%2C_DD_37.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pez_escorpi%C3%B3n_negro_(Scorpaena_porcus),_%C4%8Airkewwa,_Malta,_Malta,_2021-08-24,_DD_37.jpg",
+    "credit": "Diego Delso — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Pez escorpión negro (Scorpaena porcus), Ċirkewwa, Malta, Malta, 2021-08-24, DD 37.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Scorpaena porcus"
+    ],
+    "P18": [
+     "Escórpora (Scorpaena notata), Monte da Guia, isla de Fayal, Azores, Portugal, 2020-07-26, DD 03.jpg"
+    ],
+    "P373": [
+     "Scorpaena porcus"
+    ]
+   },
+   "scientific": "Scorpaena porcus",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Scorpaena_porcus"
+  },
+  {
+   "id": "e:apogon",
+   "kind": "Espèce",
+   "name": "Apogon",
+   "alias": "Roi des rougets",
+   "group": "Poissons osseux",
+   "sign": {
+    "url": "data/images/signes/poissons-osseux.webp",
+    "file": "poissons-osseux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/ApogonVithisma.jpg/500px-ApogonVithisma.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:ApogonVithisma.jpg",
+    "credit": "Giuseppe A. Ramirez — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "ApogonVithisma.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Apogon imberbis"
+    ],
+    "P18": [
+     "Pez cardenal (Apogon imberbis), franja marina Teno-Rasca, Tenerife, España, 2022-01-08, DD 96.jpg",
+     "Pez cardenal (Apogon imberbis), franja marina Teno-Rasca, Tenerife, España, 2022-01-08, DD 97.jpg"
+    ],
+    "P373": [
+     "Apogon imberbis"
+    ]
+   },
+   "scientific": "Apogon imberbis",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Apogon_imberbis"
+  },
+  {
+   "id": "e:blennie",
+   "kind": "Espèce",
+   "name": "Blennie",
+   "alias": "Blennie gattorugine",
+   "group": "Poissons osseux",
+   "sign": {
+    "url": "data/images/signes/poissons-osseux.webp",
+    "file": "poissons-osseux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Parablennius_gattorugine_Nice.jpg/500px-Parablennius_gattorugine_Nice.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Parablennius_gattorugine_Nice.jpg",
+    "credit": "jujurenoult — CC BY 4.0, via Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "file": "Parablennius gattorugine Nice.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Parablennius gattorugine"
+    ],
+    "P18": [
+     "Cabruza (Parablennius gattorugine), Parque natural de la Arrábida, Portugal, 2020-07-31, DD 75.jpg",
+     "Parablennius gattorugine Nice.jpg"
+    ],
+    "P373": [
+     "Parablennius gattorugine"
+    ]
+   },
+   "scientific": "Parablennius gattorugine",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Parablennius_gattorugine"
+  },
+  {
+   "id": "e:gobie",
+   "kind": "Espèce",
+   "name": "Gobie",
+   "alias": "Gobie à grosses lèvres",
+   "group": "Poissons osseux",
+   "sign": {
+    "url": "data/images/signes/poissons-osseux.webp",
+    "file": "poissons-osseux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Gobio_%28Gobius_cruentatus%29%2C_Parque_natural_de_la_Arr%C3%A1bida%2C_Portugal%2C_2021-09-10%2C_DD_62.jpg/500px-Gobio_%28Gobius_cruentatus%29%2C_Parque_natural_de_la_Arr%C3%A1bida%2C_Portugal%2C_2021-09-10%2C_DD_62.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gobio_(Gobius_cruentatus),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2021-09-10,_DD_62.jpg",
+    "credit": "Diego Delso — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Gobio (Gobius cruentatus), Parque natural de la Arrábida, Portugal, 2021-09-10, DD 62.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Gobius cruentatus"
+    ],
+    "P18": [
+     "Gobio (Gobius cruentatus), Parque natural de la Arrábida, Portugal, 2021-09-10, DD 62.jpg"
+    ],
+    "P373": [
+     "Gobius cruentatus"
+    ]
+   },
+   "scientific": "Gobius cruentatus",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Gobius_cruentatus"
+  },
+  {
+   "id": "e:tripterygion",
+   "kind": "Espèce",
+   "name": "Triptérygion",
+   "alias": "Triptérygion à bec rouge",
+   "group": "Poissons osseux",
+   "sign": {
+    "url": "data/images/signes/poissons-osseux.webp",
+    "file": "poissons-osseux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Tripterygion_tripteronotus_Rab.JPG/500px-Tripterygion_tripteronotus_Rab.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Tripterygion_tripteronotus_Rab.JPG",
+    "credit": "Roberto Pillon — CC BY 3.0, via Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "file": "Tripterygion tripteronotus Rab.JPG"
+   },
+   "wikidata": {
+    "P225": [
+     "Tripterygion tripteronotum"
+    ],
+    "P18": [
+     "Tripterygion tripteronotus Rab 3.JPG",
+     "Tripterygion tripteronotus Rab.JPG"
+    ],
+    "P373": [
+     "Tripterygion tripteronotum"
+    ]
+   },
+   "scientific": "Tripterygion tripteronotum",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Tripterygion_tripteronotum"
+  },
+  {
+   "id": "e:barracuda",
+   "kind": "Espèce",
+   "name": "Barracuda",
+   "alias": "Bécune",
+   "group": "Poissons osseux",
+   "sign": {
+    "url": "data/images/signes/poissons-osseux.webp",
+    "file": "poissons-osseux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Bicuda_%28Sphyraena_viridensis%29%2C_franja_marina_Teno-Rasca%2C_Tenerife%2C_Espa%C3%B1a%2C_2022-01-08%2C_DD_40.jpg/500px-Bicuda_%28Sphyraena_viridensis%29%2C_franja_marina_Teno-Rasca%2C_Tenerife%2C_Espa%C3%B1a%2C_2022-01-08%2C_DD_40.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bicuda_(Sphyraena_viridensis),_franja_marina_Teno-Rasca,_Tenerife,_Espa%C3%B1a,_2022-01-08,_DD_40.jpg",
+    "credit": "Diego Delso — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Bicuda (Sphyraena viridensis), franja marina Teno-Rasca, Tenerife, España, 2022-01-08, DD 40.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Sphyraena viridensis"
+    ],
+    "P18": [
+     "Bicuda (Sphyraena viridensis), franja marina Teno-Rasca, Tenerife, España, 2022-01-08, DD 40.jpg"
+    ],
+    "P373": [
+     "Sphyraena viridensis"
+    ]
+   },
+   "scientific": "Sphyraena viridensis",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Sphyraena_viridensis"
+  },
+  {
+   "id": "e:mendole",
+   "kind": "Espèce",
+   "name": "Mendole",
+   "group": "Poissons osseux",
+   "sign": {
+    "url": "data/images/signes/poissons-osseux.webp",
+    "file": "poissons-osseux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Spicara_maena_449181333.jpg/500px-Spicara_maena_449181333.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Spicara_maena_449181333.jpg",
+    "credit": "Julien Renoult — CC BY 4.0, via Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "file": "Spicara maena 449181333.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Spicara maena"
+    ],
+    "P18": [
+     "Spicara maena 449181333.jpg"
+    ],
+    "P373": [
+     "Spicara maena"
+    ]
+   },
+   "scientific": "Spicara maena",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Spicara_maena"
+  },
+  {
+   "id": "e:mostelle",
+   "kind": "Espèce",
+   "name": "Mostelle",
+   "group": "Poissons osseux",
+   "sign": {
+    "url": "data/images/signes/poissons-osseux.webp",
+    "file": "poissons-osseux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Br%C3%B3tola_de_roca_%28Phycis_phycis%29%2C_Parque_natural_de_la_Arr%C3%A1bida%2C_Portugal%2C_2023-07-27%2C_DD_22.jpg/500px-Br%C3%B3tola_de_roca_%28Phycis_phycis%29%2C_Parque_natural_de_la_Arr%C3%A1bida%2C_Portugal%2C_2023-07-27%2C_DD_22.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Br%C3%B3tola_de_roca_(Phycis_phycis),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2023-07-27,_DD_22.jpg",
+    "credit": "Diego Delso — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Brótola de roca (Phycis phycis), Parque natural de la Arrábida, Portugal, 2023-07-27, DD 22.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Phycis phycis"
+    ],
+    "P18": [
+     "Brótola de roca (Phycis phycis), Parque natural de la Arrábida, Portugal, 2023-07-27, DD 22.jpg"
+    ],
+    "P373": [
+     "Phycis phycis"
+    ]
+   },
+   "scientific": "Phycis phycis",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Phycis_phycis"
+  },
+  {
+   "id": "e:castagnole",
+   "kind": "Espèce",
+   "name": "Castagnole",
+   "group": "Poissons osseux",
+   "sign": {
+    "url": "data/images/signes/poissons-osseux.webp",
+    "file": "poissons-osseux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/School_of_chromis_%28and_mystery_fish%29.jpg/500px-School_of_chromis_%28and_mystery_fish%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:School_of_chromis_(and_mystery_fish).jpg",
+    "credit": "Roban Kramer — CC BY-SA 2.0, via Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "file": "School of chromis (and mystery fish).jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Chromis chromis"
+    ],
+    "P18": [
+     "Hal - Chromis chromis - 1.jpg"
+    ],
+    "P373": [
+     "Chromis chromis"
+    ]
+   },
+   "scientific": "Chromis chromis",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Chromis_chromis"
+  },
+  {
+   "id": "e:bonite",
+   "kind": "Espèce",
+   "name": "Bonite",
+   "group": "Poissons osseux",
+   "sign": {
+    "url": "data/images/signes/poissons-osseux.webp",
+    "file": "poissons-osseux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Sarda_sarda_Tenerife.jpg/500px-Sarda_sarda_Tenerife.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sarda_sarda_Tenerife.jpg",
+    "credit": "michael_bommerer — CC BY 4.0, via Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "file": "Sarda sarda Tenerife.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Sarda sarda"
+    ],
+    "P18": [
+     "Sarda sarda 1.jpg",
+     "Sasar u0.gif"
+    ],
+    "P373": [
+     "Sarda sarda"
+    ]
+   },
+   "scientific": "Sarda sarda",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Sarda_sarda"
+  },
+  {
+   "id": "e:rouget",
+   "kind": "Espèce",
+   "name": "Rouget",
+   "alias": "Rouget de roche",
+   "group": "Poissons osseux",
+   "sign": {
+    "url": "data/images/signes/poissons-osseux.webp",
+    "file": "poissons-osseux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Mullus_surmuletus%2C_Bouches-du-Rh%C3%B4ne%2C_Provence-Alpes-C%C3%B4te_d%27Azur%2C_FR_imported_from_iNaturalist_photo_277193780_%28cropped%29.jpg/500px-Mullus_surmuletus%2C_Bouches-du-Rh%C3%B4ne%2C_Provence-Alpes-C%C3%B4te_d%27Azur%2C_FR_imported_from_iNaturalist_photo_277193780_%28cropped%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mullus_surmuletus,_Bouches-du-Rh%C3%B4ne,_Provence-Alpes-C%C3%B4te_d%27Azur,_FR_imported_from_iNaturalist_photo_277193780_(cropped).jpg",
+    "credit": "(c) Julien Renoult, some rights reserved (CC BY) — CC BY 4.0, via Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "file": "Mullus surmuletus, Bouches-du-Rhône, Provence-Alpes-Côte d'Azur, FR imported from iNaturalist photo 277193780 (cropped).jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Mullus surmuletus"
+    ],
+    "P18": [
+     "Mullus surmuletus, Bouches-du-Rhône, Provence-Alpes-Côte d'Azur, FR imported from iNaturalist photo 277193780 (cropped).jpg",
+     "Mullus surmuletus.jpg"
+    ],
+    "P373": [
+     "Mullus surmuletus"
+    ]
+   },
+   "scientific": "Mullus surmuletus",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Mullus_surmuletus"
+  },
+  {
+   "id": "e:petite-roussette",
+   "kind": "Espèce",
+   "name": "Petite roussette",
+   "subgroup": "Requins",
+   "group": "Poissons cartilagineux",
+   "sign": {
+    "url": "data/images/signes/poissons-cartilagineux.webp",
+    "file": "poissons-cartilagineux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Kleingefleckter_Katzenhai.jpg/500px-Kleingefleckter_Katzenhai.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kleingefleckter_Katzenhai.jpg",
+    "credit": "No machine-readable author provided. Ernstla assumed (based on copyright claims). — CC BY-SA 2.5, via Wikimedia Commons",
+    "license": "CC BY-SA 2.5",
+    "file": "Kleingefleckter Katzenhai.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Scyliorhinus canicula"
+    ],
+    "P18": [
+     "Kleingefleckter Katzenhai.jpg",
+     "Scyliorhinus canicula.jpg"
+    ],
+    "P373": [
+     "Scyliorhinus canicula"
+    ]
+   },
+   "scientific": "Scyliorhinus canicula",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Scyliorhinus_canicula"
+  },
+  {
+   "id": "e:grande-roussette",
+   "kind": "Espèce",
+   "name": "Grande roussette",
+   "subgroup": "Requins",
+   "group": "Poissons cartilagineux",
+   "sign": {
+    "url": "data/images/signes/poissons-cartilagineux.webp",
+    "file": "poissons-cartilagineux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Katzenhai-01.jpg/500px-Katzenhai-01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Katzenhai-01.jpg",
+    "credit": "Petra Karstedt (User admin at tiermotive.de) — CC BY-SA 2.5, via Wikimedia Commons",
+    "license": "CC BY-SA 2.5",
+    "file": "Katzenhai-01.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Scyliorhinus stellaris"
+    ],
+    "P18": [
+     "Katzenhai-01.jpg"
+    ],
+    "P373": [
+     "Scyliorhinus stellaris"
+    ]
+   },
+   "scientific": "Scyliorhinus stellaris",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Scyliorhinus_stellaris"
+  },
+  {
+   "id": "e:requin-bleu",
+   "kind": "Espèce",
+   "name": "Requin bleu",
+   "alias": "Peau bleue",
+   "subgroup": "Requins",
+   "group": "Poissons cartilagineux",
+   "sign": {
+    "url": "data/images/signes/poissons-cartilagineux.webp",
+    "file": "poissons-cartilagineux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Tibur%C3%B3n_azul_%28Prionace_glauca%29%2C_canal_Fayal-Pico%2C_islas_Azores%2C_Portugal%2C_2020-07-27%2C_DD_14.jpg/500px-Tibur%C3%B3n_azul_%28Prionace_glauca%29%2C_canal_Fayal-Pico%2C_islas_Azores%2C_Portugal%2C_2020-07-27%2C_DD_14.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tibur%C3%B3n_azul_(Prionace_glauca),_canal_Fayal-Pico,_islas_Azores,_Portugal,_2020-07-27,_DD_14.jpg",
+    "credit": "Diego Delso — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Tiburón azul (Prionace glauca), canal Fayal-Pico, islas Azores, Portugal, 2020-07-27, DD 14.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Prionace glauca"
+    ],
+    "P18": [
+     "Tiburón azul (Prionace glauca), canal Fayal-Pico, islas Azores, Portugal, 2020-07-27, DD 14.jpg",
+     "Tiburón azul (Prionace glauca), canal Fayal-Pico, islas Azores, Portugal, 2020-07-27, DD 28.jpg"
+    ],
+    "P373": [
+     "Prionace glauca"
+    ]
+   },
+   "scientific": "Prionace glauca",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Prionace_glauca"
+  },
+  {
+   "id": "e:requin-pelerin",
+   "kind": "Espèce",
+   "name": "Requin pèlerin",
+   "subgroup": "Requins",
+   "group": "Poissons cartilagineux",
+   "sign": {
+    "url": "data/images/signes/poissons-cartilagineux.webp",
+    "file": "poissons-cartilagineux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Basking_Shark.jpg/500px-Basking_Shark.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Basking_Shark.jpg",
+    "credit": "Auteur inconnu — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Basking Shark.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Cetorhinus maximus"
+    ],
+    "P18": [
+     "202411 Cetorhinus maximus.svg",
+     "Basking Shark.jpg",
+     "Cetorhinus maximus by greg skomal.JPG"
+    ],
+    "P373": [
+     "Cetorhinus maximus"
+    ]
+   },
+   "scientific": "Cetorhinus maximus",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Cetorhinus_maximus"
+  },
+  {
+   "id": "e:grand-requin-blanc",
+   "kind": "Espèce",
+   "name": "Grand requin blanc",
+   "subgroup": "Requins",
+   "group": "Poissons cartilagineux",
+   "sign": {
+    "url": "data/images/signes/poissons-cartilagineux.webp",
+    "file": "poissons-cartilagineux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/White_shark.jpg/500px-White_shark.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:White_shark.jpg",
+    "credit": "Pterantula (Terry Goss) at en.wikipedia — CC BY 2.5, via Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "file": "White shark.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Carcharodon carcharias"
+    ],
+    "P18": [
+     "202410 Great white shark.svg",
+     "Carcharodon carcharias.jpg",
+     "White shark.jpg"
+    ],
+    "P373": [
+     "Carcharodon carcharias"
+    ]
+   },
+   "scientific": "Carcharodon carcharias",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Carcharodon_carcharias"
+  },
+  {
+   "id": "e:requin-baleine",
+   "kind": "Espèce",
+   "name": "Requin-baleine",
+   "subgroup": "Requins",
+   "group": "Poissons cartilagineux",
+   "sign": {
+    "url": "data/images/signes/poissons-cartilagineux.webp",
+    "file": "poissons-cartilagineux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Whale_shark_Georgia_aquarium.jpg/500px-Whale_shark_Georgia_aquarium.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Whale_shark_Georgia_aquarium.jpg",
+    "credit": "User:Zac Wolf (original), en:User:Stefan (cropping) — CC BY-SA 2.5, via Wikimedia Commons",
+    "license": "CC BY-SA 2.5",
+    "file": "Whale shark Georgia aquarium.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Rhincodon typus"
+    ],
+    "P18": [
+     "Whale shark Georgia aquarium.jpg"
+    ],
+    "P373": [
+     "Rhincodon typus"
+    ]
+   },
+   "scientific": "Rhincodon typus",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Rhincodon_typus"
+  },
+  {
+   "id": "e:requin-marteau",
+   "kind": "Espèce",
+   "name": "Requin-marteau",
+   "alias": "Requin-marteau halicorne",
+   "subgroup": "Requins",
+   "group": "Poissons cartilagineux",
+   "sign": {
+    "url": "data/images/signes/poissons-cartilagineux.webp",
+    "file": "poissons-cartilagineux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Corl0184_%2827688326114%29.jpg/500px-Corl0184_%2827688326114%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Corl0184_(27688326114).jpg",
+    "credit": "NOAA Photo Library — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Corl0184 (27688326114).jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Sphyrna lewini"
+    ],
+    "P18": [
+     "Corl0184 (27688326114).jpg"
+    ],
+    "P373": [
+     "Sphyrna lewini"
+    ]
+   },
+   "scientific": "Sphyrna lewini",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Sphyrna_lewini"
+  },
+  {
+   "id": "e:ange-de-mer",
+   "kind": "Espèce",
+   "name": "Ange de mer",
+   "subgroup": "Requins",
+   "group": "Poissons cartilagineux",
+   "sign": {
+    "url": "data/images/signes/poissons-cartilagineux.webp",
+    "file": "poissons-cartilagineux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Squatina_squatina_tenerife.jpg/500px-Squatina_squatina_tenerife.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Squatina_squatina_tenerife.jpg",
+    "credit": "Philippe Guillaume — CC BY 2.0, via Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "file": "Squatina squatina tenerife.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Squatina squatina"
+    ],
+    "P18": [
+     "Squatina squatina tenerife.jpg"
+    ],
+    "P373": [
+     "Squatina squatina"
+    ]
+   },
+   "scientific": "Squatina squatina",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Squatina_squatina"
+  },
+  {
+   "id": "e:pastenague",
+   "kind": "Espèce",
+   "name": "Pastenague",
+   "subgroup": "Raies",
+   "group": "Poissons cartilagineux",
+   "sign": {
+    "url": "data/images/signes/poissons-cartilagineux.webp",
+    "file": "poissons-cartilagineux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Black_sea_fauna_stingray_01.jpg/500px-Black_sea_fauna_stingray_01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_sea_fauna_stingray_01.jpg",
+    "credit": "Florin DUMITRESCU — Public domain, via Wikimedia Commons",
+    "license": "Public domain",
+    "file": "Black sea fauna stingray 01.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Dasyatis pastinaca"
+    ],
+    "P18": [
+     "Black sea fauna stingray 01.jpg"
+    ],
+    "P373": [
+     "Dasyatis pastinaca"
+    ]
+   },
+   "scientific": "Dasyatis pastinaca",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Dasyatis_pastinaca"
+  },
+  {
+   "id": "e:raie-bouclee",
+   "kind": "Espèce",
+   "name": "Raie bouclée",
+   "subgroup": "Raies",
+   "group": "Poissons cartilagineux",
+   "sign": {
+    "url": "data/images/signes/poissons-cartilagineux.webp",
+    "file": "poissons-cartilagineux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Raja_clavata_%28juv%29.jpg/500px-Raja_clavata_%28juv%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Raja_clavata_(juv).jpg",
+    "credit": "Hans Hillewaert — CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "file": "Raja clavata (juv).jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Raja clavata"
+    ],
+    "P18": [
+     "Raja clavata (juv).jpg"
+    ],
+    "P373": [
+     "Raja clavata"
+    ]
+   },
+   "scientific": "Raja clavata",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Raja_clavata"
+  },
+  {
+   "id": "e:torpille-marbree",
+   "kind": "Espèce",
+   "name": "Torpille marbrée",
+   "subgroup": "Raies",
+   "group": "Poissons cartilagineux",
+   "sign": {
+    "url": "data/images/signes/poissons-cartilagineux.webp",
+    "file": "poissons-cartilagineux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Torpedo_marmorata.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Torpedo_marmorata.jpg",
+    "credit": "Pino Bucca — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Torpedo marmorata.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Torpedo marmorata"
+    ],
+    "P18": [
+     "Torpedo marmorata.jpg",
+     "Torpedo marmorata2.jpg"
+    ],
+    "P373": [
+     "Torpedo marmorata"
+    ]
+   },
+   "scientific": "Torpedo marmorata",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Torpedo_marmorata"
+  },
+  {
+   "id": "e:aigle-de-mer",
+   "kind": "Espèce",
+   "name": "Aigle de mer",
+   "subgroup": "Raies",
+   "group": "Poissons cartilagineux",
+   "sign": {
+    "url": "data/images/signes/poissons-cartilagineux.webp",
+    "file": "poissons-cartilagineux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Myliobatis_aquila.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Myliobatis_aquila.jpg",
+    "credit": "riblje-oko.hr — CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "file": "Myliobatis aquila.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Myliobatis aquila"
+    ],
+    "P18": [
+     "Myliobatis aquila.jpg"
+    ],
+    "P373": [
+     "Myliobatis aquila"
+    ]
+   },
+   "scientific": "Myliobatis aquila",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Myliobatis_aquila"
+  },
+  {
+   "id": "e:raie-manta",
+   "kind": "Espèce",
+   "name": "Raie manta",
+   "subgroup": "Raies",
+   "group": "Poissons cartilagineux",
+   "sign": {
+    "url": "data/images/signes/poissons-cartilagineux.webp",
+    "file": "poissons-cartilagineux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Manta_birostris-Thailand3.jpg/500px-Manta_birostris-Thailand3.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Manta_birostris-Thailand3.jpg",
+    "credit": "jon hanson from london, UK — CC BY-SA 2.0, via Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "file": "Manta birostris-Thailand3.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Mobula birostris"
+    ],
+    "P18": [
+     "Manta birostris-Thailand3.jpg"
+    ],
+    "P373": [
+     "Mobula birostris"
+    ]
+   },
+   "scientific": "Mobula birostris",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Mobula_birostris"
+  },
+  {
+   "id": "e:chimere",
+   "kind": "Espèce",
+   "name": "Chimère",
+   "alias": "Chimère monstrueuse",
+   "subgroup": "Chimères",
+   "group": "Poissons cartilagineux",
+   "sign": {
+    "url": "data/images/signes/poissons-cartilagineux.webp",
+    "file": "poissons-cartilagineux.webp",
+    "credit": "Image générée par IA (Google Gemini)",
+    "license": "CC0"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/12499686_Chimaera_monstrosa.jpg/500px-12499686_Chimaera_monstrosa.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:12499686_Chimaera_monstrosa.jpg",
+    "credit": "Viktor V. Grøtan — CC BY 4.0, via Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "file": "12499686 Chimaera monstrosa.jpg"
+   },
+   "wikidata": {
+    "P225": [
+     "Chimaera monstrosa"
+    ],
+    "P18": [
+     "12499686 Chimaera monstrosa.jpg",
+     "Havmus (Chimaera monstrosa) over havbotn.jpg"
+    ],
+    "P373": [
+     "Chimaera monstrosa"
+    ]
+   },
+   "scientific": "Chimaera monstrosa",
+   "commons": "https://commons.wikimedia.org/wiki/Category:Chimaera_monstrosa"
   },
   {
    "id": "e:orque",

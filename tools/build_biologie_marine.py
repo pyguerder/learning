@@ -155,17 +155,33 @@ SUMMARY = {
                  "Chez les coloniales, de nombreux siphons inhalants et quelques siphons exhalants sont mis "
                  "en commun, parfois alignés. "
                  "Prédateurs\u00a0: quelques poissons, gastéropodes et vers plats.",
-    "Poissons cartilagineux": "Requins, raies et chimères ont un squelette en cartilage et non en os. Leur peau "
-                              "est couverte de minuscules écailles en forme de dents, les denticules. Ils n'ont ni "
-                              "opercule ni vessie natatoire : beaucoup doivent nager pour ne pas couler, tandis "
-                              "que les raies se posent sur le fond. Fécondation interne ; certains pondent des "
-                              "œufs protégés par une coque, comme la roussette, d'autres donnent naissance à des "
-                              "petits. Croissance lente et peu de jeunes : beaucoup d'espèces sont menacées.",
-    "Poissons osseux": "Squelette en os, écailles fines et ouïes protégées par un opercule. La plupart ont une "
-                       "vessie natatoire qui leur permet de flotter sans effort. Ils occupent tous les milieux : "
-                       "pleine eau, roches, sable, herbiers. Le plus souvent, fécondation externe et ponte de très "
-                       "nombreux œufs ; certains changent de sexe au cours de leur vie, comme les mérous ou les "
-                       "girelles. Prédateurs : autres poissons, oiseaux et mammifères marins.",
+    "Poissons cartilagineux": "Requins, raies et chimères ont un squelette en cartilage et non en os. Leur peau est couverte "
+                              "de minuscules écailles en forme de dents, les denticules. Ils n'ont ni opercule ni vessie "
+                              "natatoire : beaucoup doivent nager pour ne pas couler, tandis que les raies se posent sur le "
+                              "fond. Sous le museau, des pores sensoriels, les ampoules de Lorenzini, captent les champs "
+                              "électriques des proies et le champ magnétique terrestre ; ils seraient aussi sensibles à la "
+                              "température et à la salinité. Certains requins ont une paupière, la membrane nictitante, qui "
+                              "protège l'œil au moment de l'attaque. Retourné sur le dos, un requin tombe dans un état "
+                              "d'immobilité, la catalepsie, ou immobilité tonique. Le mâle possède un organe reproducteur, les "
+                              "ptérygopodes, prolongements des nageoires pelviennes : la fécondation est interne. Beaucoup de "
+                              "requins sont ovovivipares : les œufs éclosent dans le ventre de la mère, qui donne naissance à "
+                              "des petits ; d'autres pondent des œufs protégés par une coque, comme la roussette. Croissance "
+                              "lente et peu de jeunes : beaucoup d'espèces sont menacées.",
+    "Poissons osseux": "Squelette en os, écailles fines et ouïes protégées par un opercule. Des narines pour l'odorat, "
+                       "très développé ; une bouche armée de dents ou d'un bec, comme chez le poisson-perroquet ; pas "
+                       "de paupières. La ligne latérale, le long du flanc, perçoit les vibrations et les courants. "
+                       "Nageoires dorsales, pectorales, pelviennes, anale et caudale ; la caudale peut être tronquée, "
+                       "arrondie, fourchue, en croissant (demi-lune)… Certains changent de couleur grâce à leurs "
+                       "chromatophores. Cœur, sang, aorte, reins. Beaucoup ont une vessie natatoire, une poche de gaz "
+                       "qui leur permet de flotter sans effort et de régler leur profondeur ; certains nageurs rapides "
+                       "de pleine eau, comme la bonite ou le maquereau, n'en ont pas et nagent sans arrêt. Ils "
+                       "communiquent par des substances chimiques, les phéromones, pour se reproduire ou signaler un "
+                       "danger. Ils occupent tous les milieux : pleine eau, roches, sable, herbiers. Le plus souvent, "
+                       "fécondation externe et ponte de très nombreux œufs. Certains changent de sexe selon leur taille "
+                       "ou leur âge : protogynie (d'abord femelle, puis mâle, comme le mérou ou les girelles), "
+                       "protandrie (d'abord mâle, puis femelle, comme la daurade), ou hermaphrodisme simultané, mâle et "
+                       "femelle à la fois, comme les serrans. Prédateurs : autres poissons, oiseaux et mammifères "
+                       "marins.",
     "Végétaux": "Algues vertes, brunes et rouges, et plantes à fleurs marines comme la posidonie, qui ne vit "
                 "qu'en Méditerranée. Ils fabriquent leur matière par photosynthèse et produisent de l'oxygène : "
                 "on les trouve donc là où la lumière pénètre, surtout près de la surface. Les herbiers de "
@@ -285,6 +301,9 @@ SUBGROUPS = [
     ("Oursins", None, "Échinodermes"),
     ("Comatules", "Crinoïdes", "Échinodermes"),
     ("Holothuries", "Concombres de mer", "Échinodermes"),
+    ("Requins", "Sélaciens", "Poissons cartilagineux"),
+    ("Raies", "Batoïdes", "Poissons cartilagineux"),
+    ("Chimères", None, "Poissons cartilagineux"),
     ("Algues vertes", None, "Végétaux"),
     ("Algues brunes", None, "Végétaux"),
     ("Algues rouges", None, "Végétaux"),
@@ -350,6 +369,10 @@ SPECIES = [
     ("Acétabulaire", None, "Algues vertes", "Q991300",  # Acetabularia acetabulum, green alga
      "Acetabularia acetabulum 112232286.jpg"),
     ("Posidonie", None, "Plantes à fleurs", "Q544137", None),  # Posidonia oceanica, flowering plant
+    ("Zostère", None, "Plantes à fleurs", "Q157371", None),  # genus Zostera, flowering plant
+    ("Cymodocée", None, "Plantes à fleurs", "Q2294077", None),  # Cymodocea nodosa, flowering plant
+    ("Herbe à tortue", None, "Plantes à fleurs", "Q3519445",  # Thalassia testudinum: the P18 photo is blurry
+     "Thalassia testudinum (turtle grass) (South Pigeon Creek estuary, San Salvador Island, Bahamas) 3 (15859724719).jpg"),
     ("Padine", "Queue de paon", "Algues brunes", "Q512653", None),  # Padina pavonica
     ("Sargasse", None, "Algues brunes", "Q865061",  # genus Sargassum: the photo is a floating clump off Puerto Rico
      "Underwater Sargassum (oceanos2024loiacono-2059).jpg"),
@@ -362,6 +385,51 @@ SPECIES = [
      "Mero (Epinephelus marginatus), Cabo de Palos, España, 2022-07-15, DD 35.jpg"),
     ("Congre", None, "Poissons osseux", "Q212552", None),  # Conger conger
     ("Thon", "Thon rouge", "Poissons osseux", "Q214415", "Atlantic Bluefin Tuna.jpg"),  # Thunnus thynnus
+    ("Vieille", "Vieille commune", "Poissons osseux", "Q1417454",  # Labrus bergylta (first P18 is a drawing)
+     "Maragota (Labrus bergylta), isla de Mouro, Santander, España, 2019-08-15, DD 55.jpg"),
+    ("Labre vert", None, "Poissons osseux", "Q2470153", None),  # Labrus viridis
+    ("Girelle paon", None, "Poissons osseux", "Q2060811", None),  # Thalassoma pavo
+    ("Girelle commune", None, "Poissons osseux", "Q919271", "Coris julis 24-05-07 male.jpg"),  # Coris julis
+    ("Crénilabre", None, "Poissons osseux", "Q2019861", None),  # genus Symphodus
+    ("Daurade", "Daurade royale", "Poissons osseux", "Q237046", None),  # Sparus aurata
+    ("Sar", "Sar commun", "Poissons osseux", "Q1989807", None),  # Diplodus sargus
+    ("Saupe", None, "Poissons osseux", "Q1130118",  # Sarpa salpa
+     "Salema (Sarpa salpa), Catania, Sicilia, Italia, 2025-04-04, DD 90.jpg"),
+    ("Oblade", None, "Poissons osseux", "Q1771633", None),  # Oblada melanura
+    ("Pagre", None, "Poissons osseux", "Q946838", None),  # Pagrus pagrus
+    ("Denti", "Denté", "Poissons osseux", "Q143503", None),  # Dentex dentex
+    ("Serran écriture", None, "Poissons osseux", "Q2020774", None),  # Serranus scriba
+    ("Corb", None, "Poissons osseux", "Q1383737", None),  # Sciaena umbra
+    ("Chapon", "Rascasse rouge", "Poissons osseux", "Q850274", None),  # Scorpaena scrofa
+    ("Rascasse", "Rascasse brune", "Poissons osseux", "Q900949",  # Scorpaena porcus (P18 is S. notata)
+     "Pez escorpión negro (Scorpaena porcus), Ċirkewwa, Malta, Malta, 2021-08-24, DD 37.jpg"),
+    ("Apogon", "Roi des rougets", "Poissons osseux", "Q1402505", "ApogonVithisma.jpg"),  # Apogon imberbis
+    ("Blennie", "Blennie gattorugine", "Poissons osseux", "Q1419990",  # Parablennius gattorugine
+     "Parablennius gattorugine Nice.jpg"),
+    ("Gobie", "Gobie à grosses lèvres", "Poissons osseux", "Q1825479", None),  # Gobius cruentatus
+    ("Triptérygion", "Triptérygion à bec rouge", "Poissons osseux", "Q2547621",  # Tripterygion tripteronotus, red male
+     "Tripterygion tripteronotus Rab.JPG"),
+    ("Barracuda", "Bécune", "Poissons osseux", "Q2697585", None),  # Sphyraena viridensis
+    ("Mendole", None, "Poissons osseux", "Q2091291", None),  # Spicara maena
+    ("Mostelle", None, "Poissons osseux", "Q2334725", None),  # Phycis phycis
+    ("Castagnole", None, "Poissons osseux", "Q1307785", "School of chromis (and mystery fish).jpg"),  # Chromis chromis
+    ("Bonite", None, "Poissons osseux", "Q910363", "Sarda sarda Tenerife.jpg"),  # Sarda sarda
+    ("Rouget", "Rouget de roche", "Poissons osseux", "Q7119", None),  # Mullus surmuletus
+    # Poissons cartilagineux
+    ("Petite roussette", None, "Requins", "Q84822", None),  # Scyliorhinus canicula, lays egg cases
+    ("Grande roussette", None, "Requins", "Q141060", None),  # Scyliorhinus stellaris
+    ("Requin bleu", "Peau bleue", "Requins", "Q26337", None),  # Prionace glauca
+    ("Requin pèlerin", None, "Requins", "Q185260", "Basking Shark.jpg"),  # Cetorhinus maximus (first P18 is a drawing)
+    ("Grand requin blanc", None, "Requins", "Q129026", "White shark.jpg"),  # Carcharodon carcharias (first P18 is a drawing)
+    ("Requin-baleine", None, "Requins", "Q80378", None),  # Rhincodon typus
+    ("Requin-marteau", "Requin-marteau halicorne", "Requins", "Q873701", None),  # Sphyrna lewini
+    ("Ange de mer", None, "Requins", "Q578842", None),  # Squatina squatina, flattened shark
+    ("Pastenague", None, "Raies", "Q586594", None),  # Dasyatis pastinaca
+    ("Raie bouclée", None, "Raies", "Q641642", None),  # Raja clavata
+    ("Torpille marbrée", None, "Raies", "Q912073", None),  # Torpedo marmorata
+    ("Aigle de mer", None, "Raies", "Q926676", None),  # Myliobatis aquila
+    ("Raie manta", None, "Raies", "Q321976", None),  # Mobula birostris
+    ("Chimère", "Chimère monstrueuse", "Chimères", "Q1160972", None),  # Chimaera monstrosa
     # Mammifères
     ("Orque", "Épaulard", "Cétacés odontocètes", "Q26843", "Killerwhales jumping.jpg"),  # Orcinus orca
     ("Narval", None, "Cétacés odontocètes", "Q159426", None),  # Monodon monoceros
